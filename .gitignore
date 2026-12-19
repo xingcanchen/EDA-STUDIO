@@ -1,0 +1,24 @@
+# Virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+*.log
+
+# Large generated checkpoints & release artifacts (distributed via GitHub Releases)
+outputs/*.zip
+outputs/videos/*.mp4
+outputs/flagship_*/design_stage_*.json
+outputs/flagship_picorv32/picorv32_placed.json
+outputs/flagship_picorv32/picorv32.json
+outputs/benchmarks/exp_placement_pareto/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.user

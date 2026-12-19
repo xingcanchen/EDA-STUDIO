@@ -1,0 +1,3144 @@
+VERSION 5.8 ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN counter ;
+UNITS DISTANCE MICRONS 2000 ;
+
+DIEAREA ( 0 0 ) ( 58560 60800 ) ;
+
+ROW ROW_0 FreePDK45_38x28_10R_NP_162NW_34O 8000 8000 N DO 112 BY 1 STEP 380 0 ;
+ROW ROW_1 FreePDK45_38x28_10R_NP_162NW_34O 8000 10800 FS DO 112 BY 1 STEP 380 0 ;
+ROW ROW_2 FreePDK45_38x28_10R_NP_162NW_34O 8000 13600 N DO 112 BY 1 STEP 380 0 ;
+ROW ROW_3 FreePDK45_38x28_10R_NP_162NW_34O 8000 16400 FS DO 112 BY 1 STEP 380 0 ;
+ROW ROW_4 FreePDK45_38x28_10R_NP_162NW_34O 8000 19200 N DO 112 BY 1 STEP 380 0 ;
+ROW ROW_5 FreePDK45_38x28_10R_NP_162NW_34O 8000 22000 FS DO 112 BY 1 STEP 380 0 ;
+ROW ROW_6 FreePDK45_38x28_10R_NP_162NW_34O 8000 24800 N DO 112 BY 1 STEP 380 0 ;
+ROW ROW_7 FreePDK45_38x28_10R_NP_162NW_34O 8000 27600 FS DO 112 BY 1 STEP 380 0 ;
+ROW ROW_8 FreePDK45_38x28_10R_NP_162NW_34O 8000 30400 N DO 112 BY 1 STEP 380 0 ;
+ROW ROW_9 FreePDK45_38x28_10R_NP_162NW_34O 8000 33200 FS DO 112 BY 1 STEP 380 0 ;
+ROW ROW_10 FreePDK45_38x28_10R_NP_162NW_34O 8000 36000 N DO 112 BY 1 STEP 380 0 ;
+ROW ROW_11 FreePDK45_38x28_10R_NP_162NW_34O 8000 38800 FS DO 112 BY 1 STEP 380 0 ;
+ROW ROW_12 FreePDK45_38x28_10R_NP_162NW_34O 8000 41600 N DO 112 BY 1 STEP 380 0 ;
+ROW ROW_13 FreePDK45_38x28_10R_NP_162NW_34O 8000 44400 FS DO 112 BY 1 STEP 380 0 ;
+ROW ROW_14 FreePDK45_38x28_10R_NP_162NW_34O 8000 47200 N DO 112 BY 1 STEP 380 0 ;
+ROW ROW_15 FreePDK45_38x28_10R_NP_162NW_34O 8000 50000 FS DO 112 BY 1 STEP 380 0 ;
+
+TRACKS Y 190 DO 216 STEP 280 LAYER metal1 ;
+TRACKS X 190 DO 153 STEP 380 LAYER metal2 ;
+TRACKS Y 190 DO 216 STEP 280 LAYER metal3 ;
+TRACKS X 190 DO 104 STEP 560 LAYER metal4 ;
+TRACKS Y 190 DO 108 STEP 560 LAYER metal5 ;
+TRACKS X 190 DO 104 STEP 560 LAYER metal6 ;
+TRACKS Y 190 DO 37 STEP 1600 LAYER metal7 ;
+TRACKS X 190 DO 36 STEP 1600 LAYER metal8 ;
+TRACKS Y 190 DO 18 STEP 3200 LAYER metal9 ;
+TRACKS X 190 DO 18 STEP 3200 LAYER metal10 ;
+
+COMPONENTS 170 ;
+  - $abc$813$blif$813$0 INV_X1 + PLACED ( 37260 8000 ) N ;
+  - $abc$813$blif$813$1 INV_X1 + PLACED ( 17500 36000 ) N ;
+  - $abc$813$blif$813$10 INV_X1 + PLACED ( 37640 10800 ) FS ;
+  - $abc$813$blif$813$100 AOI22_X1 + PLACED ( 34220 8000 ) N ;
+  - $abc$813$blif$813$101 OAI21_X1 + PLACED ( 33840 13600 ) N ;
+  - $abc$813$blif$813$102 XNOR2_X1 + PLACED ( 23200 22000 ) FS ;
+  - $abc$813$blif$813$103 OAI21_X1 + PLACED ( 27380 22000 ) FS ;
+  - $abc$813$blif$813$104 OAI22_X1 + PLACED ( 25480 22000 ) FS ;
+  - $abc$813$blif$813$105 AOI222_X1 + PLACED ( 23200 19200 ) N ;
+  - $abc$813$blif$813$106 INV_X1 + PLACED ( 23960 13600 ) N ;
+  - $abc$813$blif$813$107 XNOR2_X1 + PLACED ( 21680 38800 ) FS ;
+  - $abc$813$blif$813$108 OAI21_X1 + PLACED ( 29280 30400 ) N ;
+  - $abc$813$blif$813$109 AOI21_X1 + PLACED ( 27760 30400 ) N ;
+  - $abc$813$blif$813$11 INV_X1 + PLACED ( 30800 19200 ) N ;
+  - $abc$813$blif$813$110 AOI21_X1 + PLACED ( 23200 33200 ) FS ;
+  - $abc$813$blif$813$111 AOI22_X1 + PLACED ( 30800 30400 ) N ;
+  - $abc$813$blif$813$112 OAI21_X1 + PLACED ( 21680 33200 ) FS ;
+  - $abc$813$blif$813$113 XOR2_X1 + PLACED ( 12180 30400 ) N ;
+  - $abc$813$blif$813$114 AOI21_X1 + PLACED ( 24720 33200 ) FS ;
+  - $abc$813$blif$813$115 NOR3_X1 + PLACED ( 20160 33200 ) FS ;
+  - $abc$813$blif$813$116 AOI21_X1 + PLACED ( 14460 33200 ) FS ;
+  - $abc$813$blif$813$117 AOI22_X1 + PLACED ( 8000 41600 ) N ;
+  - $abc$813$blif$813$118 OAI21_X1 + PLACED ( 8760 38800 ) FS ;
+  - $abc$813$blif$813$119 OAI21_X1 + PLACED ( 21300 30400 ) N ;
+  - $abc$813$blif$813$12 INV_X1 + PLACED ( 34980 24800 ) N ;
+  - $abc$813$blif$813$120 XNOR2_X1 + PLACED ( 16360 27600 ) FS ;
+  - $abc$813$blif$813$121 OAI22_X1 + PLACED ( 18640 27600 ) FS ;
+  - $abc$813$blif$813$122 AOI222_X1 + PLACED ( 17500 24800 ) N ;
+  - $abc$813$blif$813$123 INV_X1 + PLACED ( 16740 30400 ) N ;
+  - $abc$813$blif$813$124 OAI21_X1 + PLACED ( 27000 27600 ) FS ;
+  - $abc$813$blif$813$125 XNOR2_X1 + PLACED ( 20540 24800 ) N ;
+  - $abc$813$blif$813$126 OAI22_X1 + PLACED ( 24340 24800 ) N ;
+  - $abc$813$blif$813$127 AOI222_X1 + PLACED ( 8000 27600 ) FS ;
+  - $abc$813$blif$813$128 INV_X1 + PLACED ( 11040 27600 ) FS ;
+  - $abc$813$blif$813$129 OAI21_X1 + PLACED ( 34600 16400 ) FS ;
+  - $abc$813$blif$813$13 INV_X1 + PLACED ( 20540 30400 ) N ;
+  - $abc$813$blif$813$130 NOR2_X1 + PLACED ( 36880 13600 ) N ;
+  - $abc$813$blif$813$131 XNOR2_X1 + PLACED ( 23200 16400 ) FS ;
+  - $abc$813$blif$813$132 AOI21_X1 + PLACED ( 24720 13600 ) N ;
+  - $abc$813$blif$813$133 AOI22_X1 + PLACED ( 23200 10800 ) FS ;
+  - $abc$813$blif$813$134 OAI21_X1 + PLACED ( 23200 8000 ) N ;
+  - $abc$813$blif$813$135 OAI21_X1 + PLACED ( 37260 16400 ) FS ;
+  - $abc$813$blif$813$136 XNOR2_X1 + PLACED ( 34600 19200 ) N ;
+  - $abc$813$blif$813$137 OAI22_X1 + PLACED ( 36880 19200 ) N ;
+  - $abc$813$blif$813$138 AOI222_X1 + PLACED ( 15980 33200 ) FS ;
+  - $abc$813$blif$813$139 INV_X1 + PLACED ( 19020 33200 ) FS ;
+  - $abc$813$blif$813$14 INV_X1 + PLACED ( 27000 30400 ) N ;
+  - $abc$813$blif$813$140 NOR2_X1 + PLACED ( 38780 19200 ) N ;
+  - $abc$813$blif$813$141 NAND2_X1 + PLACED ( 41820 19200 ) N ;
+  - $abc$813$blif$813$142 XNOR2_X1 + PLACED ( 39160 10800 ) FS ;
+  - $abc$813$blif$813$143 OAI22_X1 + PLACED ( 39920 19200 ) N ;
+  - $abc$813$blif$813$144 NAND2_X1 + PLACED ( 36120 16400 ) FS ;
+  - $abc$813$blif$813$145 AOI22_X1 + PLACED ( 31560 16400 ) FS ;
+  - $abc$813$blif$813$146 NAND2_X1 + PLACED ( 33460 16400 ) FS ;
+  - $abc$813$blif$813$15 INV_X1 + PLACED ( 38400 10800 ) FS ;
+  - $abc$813$blif$813$16 NOR2_X1 + PLACED ( 24720 36000 ) N ;
+  - $abc$813$blif$813$17 NOR4_X1 + PLACED ( 26620 36000 ) N ;
+  - $abc$813$blif$813$18 NAND2_X1 + PLACED ( 28520 36000 ) N ;
+  - $abc$813$blif$813$19 NOR3_X1 + PLACED ( 33080 19200 ) N ;
+  - $abc$813$blif$813$2 INV_X1 + PLACED ( 19400 38800 ) FS ;
+  - $abc$813$blif$813$20 NOR4_X1 + PLACED ( 30800 24800 ) N ;
+  - $abc$813$blif$813$21 NOR4_X1 + PLACED ( 29660 16400 ) FS ;
+  - $abc$813$blif$813$22 NAND3_X1 + PLACED ( 31560 19200 ) N ;
+  - $abc$813$blif$813$23 NOR4_X1 + PLACED ( 22820 30400 ) N ;
+  - $abc$813$blif$813$24 NAND3_X1 + PLACED ( 23200 36000 ) N ;
+  - $abc$813$blif$813$25 NOR3_X1 + PLACED ( 34220 10800 ) FS ;
+  - $abc$813$blif$813$26 NOR4_X1 + PLACED ( 22060 27600 ) FS ;
+  - $abc$813$blif$813$27 NOR4_X1 + PLACED ( 27760 16400 ) FS ;
+  - $abc$813$blif$813$28 NAND3_X1 + PLACED ( 28900 27600 ) FS ;
+  - $abc$813$blif$813$29 OAI22_X1 + PLACED ( 29660 36000 ) N ;
+  - $abc$813$blif$813$3 INV_X1 + PLACED ( 35740 10800 ) FS ;
+  - $abc$813$blif$813$30 AND2_X1 + PLACED ( 18260 36000 ) N ;
+  - $abc$813$blif$813$31 AND2_X1 + PLACED ( 13700 38800 ) FS ;
+  - $abc$813$blif$813$32 AND2_X1 + PLACED ( 15220 38800 ) FS ;
+  - $abc$813$blif$813$33 AND2_X1 + PLACED ( 26620 38800 ) FS ;
+  - $abc$813$blif$813$34 AND3_X1 + PLACED ( 31180 22000 ) FS ;
+  - $abc$813$blif$813$35 AND2_X1 + PLACED ( 27760 24800 ) N ;
+  - $abc$813$blif$813$36 AND3_X1 + PLACED ( 27380 33200 ) FS ;
+  - $abc$813$blif$813$37 AND2_X1 + PLACED ( 23960 27600 ) FS ;
+  - $abc$813$blif$813$38 AND2_X1 + PLACED ( 26240 24800 ) N ;
+  - $abc$813$blif$813$39 AND2_X1 + PLACED ( 38020 13600 ) N ;
+  - $abc$813$blif$813$4 INV_X1 + PLACED ( 32700 24800 ) N ;
+  - $abc$813$blif$813$40 AND2_X1 + PLACED ( 38780 16400 ) FS ;
+  - $abc$813$blif$813$41 NAND2_X1 + PLACED ( 41060 16400 ) FS ;
+  - $abc$813$blif$813$42 XOR2_X1 + PLACED ( 41060 13600 ) N ;
+  - $abc$813$blif$813$43 AOI21_X1 + PLACED ( 29280 24800 ) N ;
+  - $abc$813$blif$813$44 OAI21_X1 + PLACED ( 29280 19200 ) N ;
+  - $abc$813$blif$813$45 AOI21_X1 + PLACED ( 26240 19200 ) N ;
+  - $abc$813$blif$813$46 OAI21_X1 + PLACED ( 33460 24800 ) N ;
+  - $abc$813$blif$813$47 AOI21_X1 + PLACED ( 33080 27600 ) FS ;
+  - $abc$813$blif$813$48 OAI21_X1 + PLACED ( 38780 24800 ) N ;
+  - $abc$813$blif$813$49 AOI21_X1 + PLACED ( 22820 24800 ) N ;
+  - $abc$813$blif$813$5 INV_X1 + PLACED ( 40300 24800 ) N ;
+  - $abc$813$blif$813$50 OAI21_X1 + PLACED ( 17880 38800 ) FS ;
+  - $abc$813$blif$813$51 AOI21_X1 + PLACED ( 17500 30400 ) N ;
+  - $abc$813$blif$813$52 OAI21_X1 + PLACED ( 19020 30400 ) N ;
+  - $abc$813$blif$813$53 AOI21_X1 + PLACED ( 20540 27600 ) FS ;
+  - $abc$813$blif$813$54 OAI21_X1 + PLACED ( 25480 30400 ) N ;
+  - $abc$813$blif$813$55 AOI21_X1 + PLACED ( 35360 13600 ) N ;
+  - $abc$813$blif$813$56 OAI21_X1 + PLACED ( 38020 8000 ) N ;
+  - $abc$813$blif$813$57 XNOR2_X1 + PLACED ( 39540 8000 ) N ;
+  - $abc$813$blif$813$58 MUX2_X1 + PLACED ( 41440 10800 ) FS ;
+  - $abc$813$blif$813$59 NOR2_X1 + PLACED ( 36500 10800 ) FS ;
+  - $abc$813$blif$813$6 INV_X1 + PLACED ( 28520 19200 ) N ;
+  - $abc$813$blif$813$60 INV_X1 + PLACED ( 12180 27600 ) FS ;
+  - $abc$813$blif$813$61 NOR2_X1 + PLACED ( 36120 8000 ) N ;
+  - $abc$813$blif$813$62 AOI22_X1 + PLACED ( 24720 8000 ) N ;
+  - $abc$813$blif$813$63 OAI21_X1 + PLACED ( 25100 10800 ) FS ;
+  - $abc$813$blif$813$64 AOI222_X1 + PLACED ( 8760 10800 ) FS ;
+  - $abc$813$blif$813$65 INV_X1 + PLACED ( 8000 10800 ) FS ;
+  - $abc$813$blif$813$66 XOR2_X1 + PLACED ( 9900 30400 ) N ;
+  - $abc$813$blif$813$67 NOR3_X1 + PLACED ( 19780 36000 ) N ;
+  - $abc$813$blif$813$68 AOI21_X1 + PLACED ( 11420 36000 ) N ;
+  - $abc$813$blif$813$69 AOI22_X1 + PLACED ( 8000 36000 ) N ;
+  - $abc$813$blif$813$7 INV_X1 + PLACED ( 38020 24800 ) N ;
+  - $abc$813$blif$813$70 OAI21_X1 + PLACED ( 9900 36000 ) N ;
+  - $abc$813$blif$813$71 XNOR2_X1 + PLACED ( 28900 22000 ) FS ;
+  - $abc$813$blif$813$72 OAI21_X1 + PLACED ( 12180 38800 ) FS ;
+  - $abc$813$blif$813$73 OAI22_X1 + PLACED ( 10280 38800 ) FS ;
+  - $abc$813$blif$813$74 NAND2_X1 + PLACED ( 26240 33200 ) FS ;
+  - $abc$813$blif$813$75 AOI22_X1 + PLACED ( 11040 33200 ) FS ;
+  - $abc$813$blif$813$76 NAND2_X1 + PLACED ( 9900 33200 ) FS ;
+  - $abc$813$blif$813$77 XOR2_X1 + PLACED ( 25480 16400 ) FS ;
+  - $abc$813$blif$813$78 OAI21_X1 + PLACED ( 23960 38800 ) FS ;
+  - $abc$813$blif$813$79 NOR2_X1 + PLACED ( 25480 38800 ) FS ;
+  - $abc$813$blif$813$8 INV_X1 + PLACED ( 20160 38800 ) FS ;
+  - $abc$813$blif$813$80 AOI21_X1 + PLACED ( 25480 27600 ) FS ;
+  - $abc$813$blif$813$81 AOI22_X1 + PLACED ( 12940 27600 ) FS ;
+  - $abc$813$blif$813$82 OAI21_X1 + PLACED ( 14840 27600 ) FS ;
+  - $abc$813$blif$813$83 OAI21_X1 + PLACED ( 15600 41600 ) N ;
+  - $abc$813$blif$813$84 NOR2_X1 + PLACED ( 16740 38800 ) FS ;
+  - $abc$813$blif$813$85 XNOR2_X1 + PLACED ( 14460 30400 ) N ;
+  - $abc$813$blif$813$86 AOI21_X1 + PLACED ( 15980 36000 ) N ;
+  - $abc$813$blif$813$87 AOI22_X1 + PLACED ( 21300 36000 ) N ;
+  - $abc$813$blif$813$88 OAI21_X1 + PLACED ( 14460 36000 ) N ;
+  - $abc$813$blif$813$89 XOR2_X1 + PLACED ( 30800 27600 ) FS ;
+  - $abc$813$blif$813$9 INV_X1 + PLACED ( 24720 30400 ) N ;
+  - $abc$813$blif$813$90 OAI21_X1 + PLACED ( 11420 41600 ) N ;
+  - $abc$813$blif$813$91 AOI21_X1 + PLACED ( 9900 41600 ) N ;
+  - $abc$813$blif$813$92 AOI21_X1 + PLACED ( 12940 36000 ) N ;
+  - $abc$813$blif$813$93 AOI22_X1 + PLACED ( 8000 33200 ) FS ;
+  - $abc$813$blif$813$94 OAI21_X1 + PLACED ( 12940 33200 ) FS ;
+  - $abc$813$blif$813$95 XNOR2_X1 + PLACED ( 35740 24800 ) N ;
+  - $abc$813$blif$813$96 NOR2_X1 + PLACED ( 37260 22000 ) FS ;
+  - $abc$813$blif$813$97 AOI21_X1 + PLACED ( 33080 22000 ) FS ;
+  - $abc$813$blif$813$98 OAI21_X1 + PLACED ( 34600 22000 ) FS ;
+  - $abc$813$blif$813$99 NAND2_X1 + PLACED ( 36120 22000 ) FS ;
+  - $auto$ff.cc:337:slice$188 DFFR_X1 + PLACED ( 8000 8000 ) N ;
+  - $auto$ff.cc:337:slice$189 DFFR_X1 + PLACED ( 8000 19200 ) N ;
+  - $auto$ff.cc:337:slice$190 DFFR_X1 + PLACED ( 8760 13600 ) N ;
+  - $auto$ff.cc:337:slice$191 DFFR_X1 + PLACED ( 15600 19200 ) N ;
+  - $auto$ff.cc:337:slice$192 DFFR_X1 + PLACED ( 8000 16400 ) FS ;
+  - $auto$ff.cc:337:slice$193 DFFR_X1 + PLACED ( 15600 22000 ) FS ;
+  - $auto$ff.cc:337:slice$194 DFFR_X1 + PLACED ( 26240 13600 ) N ;
+  - $auto$ff.cc:337:slice$195 DFFR_X1 + PLACED ( 16360 13600 ) N ;
+  - $auto$ff.cc:337:slice$196 DFFR_X1 + PLACED ( 17120 41600 ) N ;
+  - $auto$ff.cc:337:slice$197 DFFR_X1 + PLACED ( 8000 22000 ) FS ;
+  - $auto$ff.cc:337:slice$198 DFFR_X1 + PLACED ( 15600 10800 ) FS ;
+  - $auto$ff.cc:337:slice$199 DFFR_X1 + PLACED ( 9900 24800 ) N ;
+  - $auto$ff.cc:337:slice$200 DFFR_X1 + PLACED ( 15600 8000 ) N ;
+  - $auto$ff.cc:337:slice$201 DFFR_X1 + PLACED ( 15600 16400 ) FS ;
+  - $auto$ff.cc:337:slice$202 DFFR_X1 + PLACED ( 26620 10800 ) FS ;
+  - $auto$ff.cc:337:slice$203 DFFR_X1 + PLACED ( 26620 8000 ) N ;
+  - cts_buf_0 CLKBUF_X1 + PLACED ( 11800 10800 ) FS ;
+  - cts_buf_1 CLKBUF_X1 + PLACED ( 8760 19200 ) N ;
+  - cts_buf_2 CLKBUF_X1 + PLACED ( 10280 16400 ) FS ;
+  - cts_buf_3 CLKBUF_X1 + PLACED ( 21300 10800 ) FS ;
+  - cts_buf_4 CLKBUF_X1 + PLACED ( 16360 27600 ) FS ;
+  - cts_buf_5 CLKBUF_X1 + PLACED ( 19020 19200 ) N ;
+  - cts_buf_6 CLKBUF_X1 + PLACED ( 14460 16400 ) FS ;
+END COMPONENTS
+
+PINS 38 ;
+  - clk + NET clk + DIRECTION INPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 5856 60800 ) S ;
+  - count[0] + NET count[0] + DIRECTION OUTPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 58560 6080 ) W ;
+  - count[1] + NET count[1] + DIRECTION OUTPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 58560 30400 ) W ;
+  - count[2] + NET count[2] + DIRECTION OUTPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 29280 60800 ) S ;
+  - count[3] + NET count[3] + DIRECTION OUTPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 58560 36480 ) W ;
+  - count[4] + NET count[4] + DIRECTION OUTPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 35136 60800 ) S ;
+  - count[5] + NET count[5] + DIRECTION OUTPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 58560 42560 ) W ;
+  - count[6] + NET count[6] + DIRECTION OUTPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 40992 60800 ) S ;
+  - count[7] + NET count[7] + DIRECTION OUTPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 58560 48640 ) W ;
+  - count[8] + NET count[8] + DIRECTION OUTPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 46848 60800 ) S ;
+  - count[9] + NET count[9] + DIRECTION OUTPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 58560 54720 ) W ;
+  - count[10] + NET count[10] + DIRECTION OUTPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 58560 12160 ) W ;
+  - count[11] + NET count[11] + DIRECTION OUTPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 11712 60800 ) S ;
+  - count[12] + NET count[12] + DIRECTION OUTPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 58560 18240 ) W ;
+  - count[13] + NET count[13] + DIRECTION OUTPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 17568 60800 ) S ;
+  - count[14] + NET count[14] + DIRECTION OUTPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 58560 24320 ) W ;
+  - count[15] + NET count[15] + DIRECTION OUTPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 23424 60800 ) S ;
+  - data_in[0] + NET data_in[0] + DIRECTION INPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 5323 0 ) N ;
+  - data_in[1] + NET data_in[1] + DIRECTION INPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 0 22109 ) E ;
+  - data_in[2] + NET data_in[2] + DIRECTION INPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 26618 0 ) N ;
+  - data_in[3] + NET data_in[3] + DIRECTION INPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 0 27636 ) E ;
+  - data_in[4] + NET data_in[4] + DIRECTION INPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 31941 0 ) N ;
+  - data_in[5] + NET data_in[5] + DIRECTION INPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 0 33163 ) E ;
+  - data_in[6] + NET data_in[6] + DIRECTION INPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 37265 0 ) N ;
+  - data_in[7] + NET data_in[7] + DIRECTION INPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 0 38690 ) E ;
+  - data_in[8] + NET data_in[8] + DIRECTION INPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 42589 0 ) N ;
+  - data_in[9] + NET data_in[9] + DIRECTION INPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 0 44218 ) E ;
+  - data_in[10] + NET data_in[10] + DIRECTION INPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 0 5527 ) E ;
+  - data_in[11] + NET data_in[11] + DIRECTION INPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 10647 0 ) N ;
+  - data_in[12] + NET data_in[12] + DIRECTION INPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 0 11054 ) E ;
+  - data_in[13] + NET data_in[13] + DIRECTION INPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 15970 0 ) N ;
+  - data_in[14] + NET data_in[14] + DIRECTION INPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 0 16581 ) E ;
+  - data_in[15] + NET data_in[15] + DIRECTION INPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 21294 0 ) N ;
+  - en + NET en + DIRECTION INPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 47912 0 ) N ;
+  - load + NET load + DIRECTION INPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 0 49745 ) E ;
+  - rst_n + NET rst_n + DIRECTION INPUT + LAYER metal2 ( 0 0 ) ( 140 140 ) + PLACED ( 0 55272 ) E ;
+  - tc + NET tc + DIRECTION OUTPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 52704 60800 ) S ;
+  - up_down + NET up_down + DIRECTION INPUT + LAYER metal3 ( 0 0 ) ( 140 140 ) + PLACED ( 53236 0 ) N ;
+END PINS
+
+NETS 200 ;
+  - clk ( PIN clk ) ( $auto$ff.cc:337:slice$188 CK ) ( $auto$ff.cc:337:slice$189 CK ) ( $auto$ff.cc:337:slice$190 CK ) ( $auto$ff.cc:337:slice$191 CK ) ( $auto$ff.cc:337:slice$192 CK ) ( $auto$ff.cc:337:slice$193 CK ) ( $auto$ff.cc:337:slice$194 CK ) ( $auto$ff.cc:337:slice$195 CK ) ( $auto$ff.cc:337:slice$196 CK ) ( $auto$ff.cc:337:slice$197 CK ) ( $auto$ff.cc:337:slice$198 CK ) ( $auto$ff.cc:337:slice$199 CK ) ( $auto$ff.cc:337:slice$200 CK ) ( $auto$ff.cc:337:slice$201 CK ) ( $auto$ff.cc:337:slice$202 CK ) ( $auto$ff.cc:337:slice$203 CK ) + USE CLOCK
+    + ROUTED metal5 ( 5860 60800 ) ( 15030 60800 )
+      NEW metal4 ( 15030 60800 ) ( 15030 17800 )
+      NEW metal5 ( 15030 17800 ) ( 10850 17800 )
+      NEW metal5 ( 15030 17800 ) ( 19590 17800 )
+      NEW metal4 ( 19590 17800 ) ( 19590 20600 )
+      NEW metal5 ( 19590 20600 ) ( 21870 20600 )
+      NEW metal4 ( 21870 20600 ) ( 21870 12200 )
+      NEW metal5 ( 19590 20600 ) ( 16930 20600 )
+      NEW metal4 ( 16930 20600 ) ( 16930 29000 )
+      NEW metal5 ( 16930 29000 ) ( 16100 29000 )
+      NEW metal4 ( 16100 29000 ) ( 16100 18220 )
+      NEW metal5 ( 16930 29000 ) ( 16100 29000 )
+      NEW metal4 ( 16100 29000 ) ( 16100 20180 )
+      NEW metal5 ( 16930 29000 ) ( 16100 29000 )
+      NEW metal4 ( 16100 29000 ) ( 16100 23820 )
+      NEW metal5 ( 16930 29000 ) ( 17620 29000 )
+      NEW metal4 ( 17620 29000 ) ( 17620 42580 )
+      NEW metal5 ( 21870 12200 ) ( 27120 12200 )
+      NEW metal4 ( 27120 12200 ) ( 27120 8980 )
+      NEW metal5 ( 21870 12200 ) ( 27120 12200 )
+      NEW metal4 ( 27120 12200 ) ( 27120 12620 )
+      NEW metal5 ( 21870 12200 ) ( 16860 12200 )
+      NEW metal4 ( 16860 12200 ) ( 16860 14580 )
+      NEW metal5 ( 21870 12200 ) ( 26740 12200 )
+      NEW metal4 ( 26740 12200 ) ( 26740 14580 )
+      NEW metal5 ( 10850 17800 ) ( 12370 17800 )
+      NEW metal4 ( 12370 17800 ) ( 12370 12200 )
+      NEW metal5 ( 10850 17800 ) ( 9330 17800 )
+      NEW metal4 ( 9330 17800 ) ( 9330 20600 )
+      NEW metal5 ( 9330 20600 ) ( 8500 20600 )
+      NEW metal4 ( 8500 20600 ) ( 8500 18220 )
+      NEW metal5 ( 9330 20600 ) ( 8500 20600 )
+      NEW metal4 ( 8500 20600 ) ( 8500 20180 )
+      NEW metal5 ( 9330 20600 ) ( 8500 20600 )
+      NEW metal4 ( 8500 20600 ) ( 8500 23820 )
+      NEW metal5 ( 9330 20600 ) ( 10400 20600 )
+      NEW metal4 ( 10400 20600 ) ( 10400 25780 )
+      NEW metal5 ( 12370 12200 ) ( 8500 12200 )
+      NEW metal4 ( 8500 12200 ) ( 8500 8980 )
+      NEW metal5 ( 12370 12200 ) ( 16100 12200 )
+      NEW metal4 ( 16100 12200 ) ( 16100 8980 )
+      NEW metal5 ( 12370 12200 ) ( 16100 12200 )
+      NEW metal4 ( 16100 12200 ) ( 16100 12620 )
+      NEW metal5 ( 12370 12200 ) ( 9260 12200 )
+      NEW metal4 ( 9260 12200 ) ( 9260 14580 )
+      NEW metal3 ( 5860 60800 ) via3
+      NEW metal4 ( 5860 60800 ) via4
+      NEW metal1 ( 8500 8980 ) via1
+      NEW metal2 ( 8500 8980 ) via2
+      NEW metal3 ( 8500 8980 ) via3
+      NEW metal4 ( 8500 8980 ) via4
+      NEW metal1 ( 8500 20180 ) via1
+      NEW metal2 ( 8500 20180 ) via2
+      NEW metal3 ( 8500 20180 ) via3
+      NEW metal4 ( 8500 20180 ) via4
+      NEW metal1 ( 9260 14580 ) via1
+      NEW metal2 ( 9260 14580 ) via2
+      NEW metal3 ( 9260 14580 ) via3
+      NEW metal4 ( 9260 14580 ) via4
+      NEW metal1 ( 16100 20180 ) via1
+      NEW metal2 ( 16100 20180 ) via2
+      NEW metal3 ( 16100 20180 ) via3
+      NEW metal4 ( 16100 20180 ) via4
+      NEW metal1 ( 8500 18220 ) via1
+      NEW metal2 ( 8500 18220 ) via2
+      NEW metal3 ( 8500 18220 ) via3
+      NEW metal4 ( 8500 18220 ) via4
+      NEW metal1 ( 16100 23820 ) via1
+      NEW metal2 ( 16100 23820 ) via2
+      NEW metal3 ( 16100 23820 ) via3
+      NEW metal4 ( 16100 23820 ) via4
+      NEW metal1 ( 26740 14580 ) via1
+      NEW metal2 ( 26740 14580 ) via2
+      NEW metal3 ( 26740 14580 ) via3
+      NEW metal4 ( 26740 14580 ) via4
+      NEW metal1 ( 16860 14580 ) via1
+      NEW metal2 ( 16860 14580 ) via2
+      NEW metal3 ( 16860 14580 ) via3
+      NEW metal4 ( 16860 14580 ) via4
+      NEW metal1 ( 17620 42580 ) via1
+      NEW metal2 ( 17620 42580 ) via2
+      NEW metal3 ( 17620 42580 ) via3
+      NEW metal4 ( 17620 42580 ) via4
+      NEW metal1 ( 8500 23820 ) via1
+      NEW metal2 ( 8500 23820 ) via2
+      NEW metal3 ( 8500 23820 ) via3
+      NEW metal4 ( 8500 23820 ) via4
+      NEW metal1 ( 16100 12620 ) via1
+      NEW metal2 ( 16100 12620 ) via2
+      NEW metal3 ( 16100 12620 ) via3
+      NEW metal4 ( 16100 12620 ) via4
+      NEW metal1 ( 10400 25780 ) via1
+      NEW metal2 ( 10400 25780 ) via2
+      NEW metal3 ( 10400 25780 ) via3
+      NEW metal4 ( 10400 25780 ) via4
+      NEW metal1 ( 16100 8980 ) via1
+      NEW metal2 ( 16100 8980 ) via2
+      NEW metal3 ( 16100 8980 ) via3
+      NEW metal4 ( 16100 8980 ) via4
+      NEW metal1 ( 16100 18220 ) via1
+      NEW metal2 ( 16100 18220 ) via2
+      NEW metal3 ( 16100 18220 ) via3
+      NEW metal4 ( 16100 18220 ) via4
+      NEW metal1 ( 27120 12620 ) via1
+      NEW metal2 ( 27120 12620 ) via2
+      NEW metal3 ( 27120 12620 ) via3
+      NEW metal4 ( 27120 12620 ) via4
+      NEW metal1 ( 27120 8980 ) via1
+      NEW metal2 ( 27120 8980 ) via2
+      NEW metal3 ( 27120 8980 ) via3
+      NEW metal4 ( 27120 8980 ) via4
+      NEW metal4 ( 15030 60800 ) via4
+      NEW metal4 ( 15030 17800 ) via4
+      NEW metal4 ( 19590 17800 ) via4
+      NEW metal4 ( 19590 20600 ) via4
+      NEW metal4 ( 21870 20600 ) via4
+      NEW metal4 ( 16930 20600 ) via4
+      NEW metal4 ( 16930 29000 ) via4
+      NEW metal4 ( 16100 29000 ) via4
+      NEW metal4 ( 16100 29000 ) via4
+      NEW metal4 ( 16100 29000 ) via4
+      NEW metal4 ( 17620 29000 ) via4
+      NEW metal4 ( 21870 12200 ) via4
+      NEW metal4 ( 27120 12200 ) via4
+      NEW metal4 ( 27120 12200 ) via4
+      NEW metal4 ( 16860 12200 ) via4
+      NEW metal4 ( 26740 12200 ) via4
+      NEW metal4 ( 10850 17800 ) via4
+      NEW metal4 ( 12370 17800 ) via4
+      NEW metal4 ( 9330 17800 ) via4
+      NEW metal4 ( 9330 20600 ) via4
+      NEW metal4 ( 8500 20600 ) via4
+      NEW metal4 ( 8500 20600 ) via4
+      NEW metal4 ( 8500 20600 ) via4
+      NEW metal4 ( 10400 20600 ) via4
+      NEW metal4 ( 12370 12200 ) via4
+      NEW metal4 ( 8500 12200 ) via4
+      NEW metal4 ( 16100 12200 ) via4
+      NEW metal4 ( 16100 12200 ) via4
+      NEW metal4 ( 9260 12200 ) via4 ;
+  - count[0] ( PIN count[0] ) ( $abc$813$blif$813$16 A1 ) ( $abc$813$blif$813$30 A1 ) ( $abc$813$blif$813$43 B2 ) ( $abc$813$blif$813$64 C2 ) ( $abc$813$blif$813$66 A ) ( $auto$ff.cc:337:slice$188 Q )
+    + ROUTED metal1 ( 15300 8100 ) ( 43650 8100 )
+      NEW metal1 ( 43650 8550 ) ( 58500 8550 )
+      NEW metal1 ( 9000 13050 ) ( 9450 13050 )
+      NEW metal1 ( 29700 26550 ) ( 30150 26550 )
+      NEW metal1 ( 10800 31050 ) ( 11250 31050 )
+      NEW metal1 ( 10800 32850 ) ( 18450 32850 )
+      NEW metal1 ( 26550 36450 ) ( 30600 36450 )
+      NEW metal1 ( 24750 36900 ) ( 26550 36900 )
+      NEW metal2 ( 30150 28800 ) ( 30600 28800 )
+      NEW metal3 ( 9450 12600 ) ( 15300 12600 )
+      NEW metal3 ( 18450 37350 ) ( 24750 37350 )
+      NEW metal1 ( 9000 12600 ) ( 9000 13050 )
+      NEW metal1 ( 10800 31050 ) ( 10800 32850 )
+      NEW metal1 ( 26550 36450 ) ( 26550 36900 )
+      NEW metal1 ( 29700 26100 ) ( 29700 26550 )
+      NEW metal1 ( 43650 8100 ) ( 43650 8550 )
+      NEW metal2 ( 9450 12600 ) ( 9450 13050 )
+      NEW metal2 ( 11250 12600 ) ( 11250 31050 )
+      NEW metal2 ( 15300 8100 ) ( 15300 12600 )
+      NEW metal2 ( 18450 32850 ) ( 18450 37350 )
+      NEW metal2 ( 24750 36900 ) ( 24750 37350 )
+      NEW metal2 ( 30150 26550 ) ( 30150 28800 )
+      NEW metal2 ( 30600 28800 ) ( 30600 36450 )
+      NEW metal2 ( 58500 6300 ) ( 58500 8550 )
+      NEW metal2 ( 58560 6080 ) ( 58500 6080 )
+      NEW metal2 ( 58500 6080 ) ( 58500 6300 )
+      NEW metal1 ( 25620 37230 ) ( 25200 37230 )
+      NEW metal1 ( 25200 37230 ) ( 25200 36900 )
+      NEW metal1 ( 18510 37230 ) ( 18450 37230 )
+      NEW metal1 ( 18450 37230 ) ( 18450 37350 )
+      NEW metal1 ( 29540 26030 ) ( 29700 26030 )
+      NEW metal1 ( 29700 26030 ) ( 29700 26100 )
+      NEW metal1 ( 9040 12380 ) ( 9000 12380 )
+      NEW metal1 ( 9000 12380 ) ( 9000 12600 )
+      NEW metal1 ( 10830 31730 ) ( 10800 31730 )
+      NEW metal1 ( 10800 31730 ) ( 10800 31950 )
+      NEW metal1 ( 15400 9440 ) ( 15300 9440 )
+      NEW metal1 ( 15300 9440 ) ( 15300 9450 )
+      NEW metal1 ( 15300 9450 ) via1
+      NEW metal1 ( 15300 8100 ) via1
+      NEW metal1 ( 58500 8550 ) via1
+      NEW metal1 ( 9450 13050 ) via1
+      NEW metal2 ( 9450 12600 ) via2
+      NEW metal2 ( 15300 12600 ) via2
+      NEW metal1 ( 11250 31050 ) via1
+      NEW metal2 ( 11250 12600 ) via2
+      NEW metal1 ( 18450 37350 ) via1
+      NEW metal1 ( 18450 32850 ) via1
+      NEW metal1 ( 24750 36900 ) via1
+      NEW metal2 ( 24750 37350 ) via2
+      NEW metal2 ( 18450 37350 ) via2
+      NEW metal1 ( 30150 26550 ) via1
+      NEW metal1 ( 30600 36450 ) via1 ;
+  - count[1] ( PIN count[1] ) ( $abc$813$blif$813$16 A2 ) ( $abc$813$blif$813$30 A2 ) ( $abc$813$blif$813$43 A ) ( $abc$813$blif$813$69 B2 ) ( $auto$ff.cc:337:slice$189 Q )
+    + ROUTED metal1 ( 15300 22050 ) ( 26100 22050 )
+      NEW metal1 ( 26100 27450 ) ( 58500 27450 )
+      NEW metal1 ( 18900 36900 ) ( 19350 36900 )
+      NEW metal1 ( 24750 37350 ) ( 25200 37350 )
+      NEW metal1 ( 8100 37800 ) ( 9000 37800 )
+      NEW metal2 ( 25650 30600 ) ( 26100 30600 )
+      NEW metal2 ( 25200 37350 ) ( 25650 37350 )
+      NEW metal3 ( 9000 36900 ) ( 25200 36900 )
+      NEW metal1 ( 8100 37350 ) ( 8100 37800 )
+      NEW metal1 ( 18900 36900 ) ( 18900 37350 )
+      NEW metal1 ( 30600 26100 ) ( 30600 27450 )
+      NEW metal2 ( 9000 36900 ) ( 9000 37800 )
+      NEW metal2 ( 15300 20700 ) ( 15300 22050 )
+      NEW metal2 ( 25200 36900 ) ( 25200 37350 )
+      NEW metal2 ( 25650 30600 ) ( 25650 37350 )
+      NEW metal2 ( 26100 22050 ) ( 26100 30600 )
+      NEW metal2 ( 58500 27450 ) ( 58500 30600 )
+      NEW metal2 ( 58560 30400 ) ( 58500 30400 )
+      NEW metal2 ( 58500 30400 ) ( 58500 30600 )
+      NEW metal1 ( 24970 37230 ) ( 24750 37230 )
+      NEW metal1 ( 24750 37230 ) ( 24750 37350 )
+      NEW metal1 ( 18890 37230 ) ( 18900 37230 )
+      NEW metal1 ( 18900 37230 ) ( 18900 37350 )
+      NEW metal1 ( 30560 26030 ) ( 30600 26030 )
+      NEW metal1 ( 30600 26030 ) ( 30600 26100 )
+      NEW metal1 ( 8250 37230 ) ( 8100 37230 )
+      NEW metal1 ( 8100 37230 ) ( 8100 37350 )
+      NEW metal1 ( 15400 20640 ) ( 15300 20640 )
+      NEW metal1 ( 15300 20640 ) ( 15300 20700 )
+      NEW metal1 ( 58500 27450 ) via1
+      NEW metal1 ( 25200 37350 ) via1
+      NEW metal1 ( 26100 27450 ) via1
+      NEW metal1 ( 19350 36900 ) via1
+      NEW metal2 ( 19350 36900 ) via2
+      NEW metal2 ( 25200 36900 ) via2
+      NEW metal1 ( 9000 37800 ) via1
+      NEW metal2 ( 9000 36900 ) via2
+      NEW metal1 ( 15300 20700 ) via1
+      NEW metal1 ( 15300 22050 ) via1
+      NEW metal1 ( 26100 22050 ) via1 ;
+  - count[2] ( PIN count[2] ) ( $abc$813$blif$813$11 A ) ( $abc$813$blif$813$21 A2 ) ( $abc$813$blif$813$31 A1 ) ( $abc$813$blif$813$72 B1 ) ( $abc$813$blif$813$75 A1 ) ( $auto$ff.cc:337:slice$190 Q )
+    + ROUTED metal1 ( 14400 14850 ) ( 16200 14850 )
+      NEW metal2 ( 12150 37800 ) ( 13050 37800 )
+      NEW metal2 ( 13050 40500 ) ( 13950 40500 )
+      NEW metal3 ( 13950 18900 ) ( 30150 18900 )
+      NEW metal3 ( 30150 19800 ) ( 31050 19800 )
+      NEW metal3 ( 12150 35100 ) ( 13950 35100 )
+      NEW metal3 ( 13950 60300 ) ( 23850 60300 )
+      NEW metal3 ( 23850 60750 ) ( 29250 60750 )
+      NEW metal2 ( 12150 35100 ) ( 12150 37800 )
+      NEW metal2 ( 13050 37800 ) ( 13050 40500 )
+      NEW metal2 ( 13950 40500 ) ( 13950 60300 )
+      NEW metal2 ( 14400 14850 ) ( 14400 18900 )
+      NEW metal2 ( 30150 17550 ) ( 30150 19800 )
+      NEW metal3 ( 23850 60300 ) ( 23850 60750 )
+      NEW metal3 ( 31050 19800 ) ( 31050 20250 )
+      NEW metal4 ( 13950 18900 ) ( 13950 35100 )
+      NEW metal3 ( 29280 60800 ) ( 29250 60800 )
+      NEW metal3 ( 29250 60800 ) ( 29250 60750 )
+      NEW metal1 ( 31030 20430 ) ( 31050 20430 )
+      NEW metal1 ( 31050 20430 ) ( 31050 20250 )
+      NEW metal1 ( 30670 17980 ) ( 30150 17980 )
+      NEW metal1 ( 30150 17980 ) ( 30150 17550 )
+      NEW metal1 ( 13950 40380 ) ( 13950 40500 )
+      NEW metal1 ( 13080 40380 ) ( 13050 40380 )
+      NEW metal1 ( 13050 40380 ) ( 13050 40500 )
+      NEW metal1 ( 12320 34920 ) ( 12150 34920 )
+      NEW metal1 ( 12150 34920 ) ( 12150 35100 )
+      NEW metal1 ( 16160 15040 ) ( 16200 15040 )
+      NEW metal1 ( 16200 15040 ) ( 16200 14850 )
+      NEW metal1 ( 13950 40500 ) via1
+      NEW metal2 ( 13950 60300 ) via2
+      NEW metal1 ( 13050 40500 ) via1
+      NEW metal1 ( 12150 35100 ) via1
+      NEW metal1 ( 14400 14850 ) via1
+      NEW metal2 ( 14400 18900 ) via2
+      NEW metal3 ( 13950 18900 ) via3
+      NEW metal3 ( 13950 35100 ) via3
+      NEW metal2 ( 12150 35100 ) via2
+      NEW metal1 ( 30150 17550 ) via1
+      NEW metal2 ( 30150 18900 ) via2
+      NEW metal1 ( 31050 20250 ) via1
+      NEW metal2 ( 31050 20250 ) via2
+      NEW metal2 ( 30150 19800 ) via2 ;
+  - count[3] ( PIN count[3] ) ( $abc$813$blif$813$21 A3 ) ( $abc$813$blif$813$32 A1 ) ( $abc$813$blif$813$45 A ) ( $abc$813$blif$813$78 B1 ) ( $abc$813$blif$813$81 B2 ) ( $auto$ff.cc:337:slice$191 Q )
+    + ROUTED metal1 ( 27900 19350 ) ( 30150 19350 )
+      NEW metal1 ( 27450 20250 ) ( 27900 20250 )
+      NEW metal1 ( 13050 30150 ) ( 13950 30150 )
+      NEW metal1 ( 24750 39600 ) ( 28350 39600 )
+      NEW metal1 ( 28350 40050 ) ( 58500 40050 )
+      NEW metal3 ( 20250 22050 ) ( 27900 22050 )
+      NEW metal3 ( 13950 30150 ) ( 20250 30150 )
+      NEW metal3 ( 15300 39600 ) ( 24750 39600 )
+      NEW metal1 ( 13050 29250 ) ( 13050 30150 )
+      NEW metal1 ( 28350 39600 ) ( 28350 40050 )
+      NEW metal1 ( 30150 18000 ) ( 30150 19350 )
+      NEW metal2 ( 15300 39600 ) ( 15300 40500 )
+      NEW metal2 ( 22950 20700 ) ( 22950 22050 )
+      NEW metal2 ( 24750 39600 ) ( 24750 40500 )
+      NEW metal2 ( 27900 19350 ) ( 27900 22050 )
+      NEW metal2 ( 58500 36450 ) ( 58500 40050 )
+      NEW metal4 ( 15750 30150 ) ( 15750 39600 )
+      NEW metal4 ( 20250 22050 ) ( 20250 30150 )
+      NEW metal2 ( 58560 36480 ) ( 58500 36480 )
+      NEW metal2 ( 58500 36480 ) ( 58500 36450 )
+      NEW metal1 ( 30290 17980 ) ( 30150 17980 )
+      NEW metal1 ( 30150 17980 ) ( 30150 18000 )
+      NEW metal1 ( 15470 40380 ) ( 15300 40380 )
+      NEW metal1 ( 15300 40380 ) ( 15300 40500 )
+      NEW metal1 ( 27520 20430 ) ( 27450 20430 )
+      NEW metal1 ( 27450 20430 ) ( 27450 20250 )
+      NEW metal1 ( 24860 40380 ) ( 24750 40380 )
+      NEW metal1 ( 24750 40380 ) ( 24750 40500 )
+      NEW metal1 ( 13190 29180 ) ( 13050 29180 )
+      NEW metal1 ( 13050 29180 ) ( 13050 29250 )
+      NEW metal1 ( 23000 20640 ) ( 22950 20640 )
+      NEW metal1 ( 22950 20640 ) ( 22950 20700 )
+      NEW metal1 ( 24750 40500 ) via1
+      NEW metal1 ( 24750 39600 ) via1
+      NEW metal1 ( 58500 40050 ) via1
+      NEW metal1 ( 15300 40500 ) via1
+      NEW metal2 ( 15300 39600 ) via2
+      NEW metal2 ( 24750 39600 ) via2
+      NEW metal1 ( 13950 30150 ) via1
+      NEW metal2 ( 13950 30150 ) via2
+      NEW metal3 ( 15750 30150 ) via3
+      NEW metal3 ( 15750 39600 ) via3
+      NEW metal1 ( 22950 20700 ) via1
+      NEW metal2 ( 22950 22050 ) via2
+      NEW metal3 ( 20250 22050 ) via3
+      NEW metal3 ( 20250 30150 ) via3
+      NEW metal1 ( 27900 20250 ) via1
+      NEW metal2 ( 27900 22050 ) via2
+      NEW metal1 ( 27900 19350 ) via1 ;
+  - count[4] ( PIN count[4] ) ( $abc$813$blif$813$12 A ) ( $abc$813$blif$813$21 A4 ) ( $abc$813$blif$813$33 A1 ) ( $abc$813$blif$813$83 B1 ) ( $abc$813$blif$813$87 B2 ) ( $auto$ff.cc:337:slice$192 Q )
+    + ROUTED metal1 ( 15300 17550 ) ( 15750 17550 )
+      NEW metal1 ( 21600 40950 ) ( 35100 40950 )
+      NEW metal1 ( 16650 42300 ) ( 21600 42300 )
+      NEW metal3 ( 15750 18450 ) ( 29700 18450 )
+      NEW metal3 ( 29700 24300 ) ( 35100 24300 )
+      NEW metal3 ( 29700 60750 ) ( 35100 60750 )
+      NEW metal1 ( 16650 42300 ) ( 16650 42750 )
+      NEW metal1 ( 27000 40500 ) ( 27000 40950 )
+      NEW metal2 ( 15750 17550 ) ( 15750 18450 )
+      NEW metal2 ( 21600 37350 ) ( 21600 42300 )
+      NEW metal2 ( 29700 40950 ) ( 29700 60750 )
+      NEW metal2 ( 35100 24300 ) ( 35100 40950 )
+      NEW metal4 ( 29700 18000 ) ( 29700 24300 )
+      NEW metal3 ( 35140 60800 ) ( 35100 60800 )
+      NEW metal3 ( 35100 60800 ) ( 35100 60750 )
+      NEW metal1 ( 35210 26030 ) ( 35100 26030 )
+      NEW metal1 ( 35100 26030 ) ( 35100 26100 )
+      NEW metal1 ( 29910 17980 ) ( 29700 17980 )
+      NEW metal1 ( 29700 17980 ) ( 29700 18000 )
+      NEW metal1 ( 26870 40380 ) ( 27000 40380 )
+      NEW metal1 ( 27000 40380 ) ( 27000 40500 )
+      NEW metal1 ( 16500 42830 ) ( 16650 42830 )
+      NEW metal1 ( 16650 42830 ) ( 16650 42750 )
+      NEW metal1 ( 21550 37230 ) ( 21600 37230 )
+      NEW metal1 ( 21600 37230 ) ( 21600 37350 )
+      NEW metal1 ( 15400 17770 ) ( 15300 17770 )
+      NEW metal1 ( 15300 17770 ) ( 15300 17550 )
+      NEW metal1 ( 29700 40950 ) via1
+      NEW metal2 ( 29700 60750 ) via2
+      NEW metal1 ( 21600 37350 ) via1
+      NEW metal1 ( 21600 40950 ) via1
+      NEW metal1 ( 21600 42300 ) via1
+      NEW metal1 ( 35100 26100 ) via1
+      NEW metal1 ( 35100 40950 ) via1
+      NEW metal1 ( 29700 18000 ) via1
+      NEW metal2 ( 29700 18000 ) via2
+      NEW metal3 ( 29700 18000 ) via3
+      NEW metal3 ( 29700 24300 ) via3
+      NEW metal2 ( 35100 24300 ) via2
+      NEW metal1 ( 15750 17550 ) via1
+      NEW metal2 ( 15750 18450 ) via2
+      NEW metal3 ( 29700 18450 ) via3 ;
+  - count[5] ( PIN count[5] ) ( $abc$813$blif$813$20 A1 ) ( $abc$813$blif$813$34 A2 ) ( $abc$813$blif$813$47 A ) ( $abc$813$blif$813$90 B1 ) ( $abc$813$blif$813$91 B2 ) ( $abc$813$blif$813$93 B2 ) ( $abc$813$blif$813$97 B1 ) ( $auto$ff.cc:337:slice$193 Q ) ;
+  - count[6] ( PIN count[6] ) ( $abc$813$blif$813$100 B2 ) ( $abc$813$blif$813$21 A1 ) ( $abc$813$blif$813$34 A1 ) ( $abc$813$blif$813$5 A ) ( $abc$813$blif$813$97 A ) ( $auto$ff.cc:337:slice$194 Q )
+    + ROUTED metal1 ( 34200 9900 ) ( 34650 9900 )
+      NEW metal1 ( 31500 22950 ) ( 33300 22950 )
+      NEW metal2 ( 33750 12600 ) ( 34200 12600 )
+      NEW metal3 ( 31500 14850 ) ( 33750 14850 )
+      NEW metal3 ( 33300 23850 ) ( 40500 23850 )
+      NEW metal3 ( 40500 60750 ) ( 40950 60750 )
+      NEW metal1 ( 31500 22950 ) ( 31500 23400 )
+      NEW metal1 ( 34650 9450 ) ( 34650 9900 )
+      NEW metal2 ( 31500 14850 ) ( 31500 22950 )
+      NEW metal2 ( 33300 22950 ) ( 33300 23850 )
+      NEW metal2 ( 33750 12600 ) ( 33750 14850 )
+      NEW metal2 ( 34200 9900 ) ( 34200 12600 )
+      NEW metal2 ( 34200 23400 ) ( 34200 23850 )
+      NEW metal2 ( 40500 23850 ) ( 40500 60750 )
+      NEW metal3 ( 40990 60800 ) ( 40950 60800 )
+      NEW metal3 ( 40950 60800 ) ( 40950 60750 )
+      NEW metal1 ( 34470 9230 ) ( 34650 9230 )
+      NEW metal1 ( 34650 9230 ) ( 34650 9450 )
+      NEW metal1 ( 31320 17980 ) ( 31500 17980 )
+      NEW metal1 ( 31500 17980 ) ( 31500 18000 )
+      NEW metal1 ( 31430 23580 ) ( 31500 23580 )
+      NEW metal1 ( 31500 23580 ) ( 31500 23400 )
+      NEW metal1 ( 40530 26030 ) ( 40500 26030 )
+      NEW metal1 ( 40500 26030 ) ( 40500 26100 )
+      NEW metal1 ( 34360 23580 ) ( 34200 23580 )
+      NEW metal1 ( 34200 23580 ) ( 34200 23400 )
+      NEW metal1 ( 33640 15040 ) ( 33750 15040 )
+      NEW metal1 ( 33750 15040 ) ( 33750 14850 )
+      NEW metal1 ( 40500 26100 ) via1
+      NEW metal2 ( 40500 60750 ) via2
+      NEW metal1 ( 34200 23400 ) via1
+      NEW metal2 ( 34200 23850 ) via2
+      NEW metal2 ( 40500 23850 ) via2
+      NEW metal1 ( 33300 22950 ) via1
+      NEW metal2 ( 33300 23850 ) via2
+      NEW metal1 ( 31500 18000 ) via1
+      NEW metal1 ( 31500 22950 ) via1
+      NEW metal1 ( 33750 14850 ) via1
+      NEW metal2 ( 33750 14850 ) via2
+      NEW metal2 ( 31500 14850 ) via2
+      NEW metal1 ( 34200 9900 ) via1 ;
+  - count[7] ( PIN count[7] ) ( $abc$813$blif$813$103 B1 ) ( $abc$813$blif$813$105 C2 ) ( $abc$813$blif$813$17 A4 ) ( $abc$813$blif$813$35 A1 ) ( $abc$813$blif$813$49 A ) ( $auto$ff.cc:337:slice$195 Q ) ;
+  - count[8] ( PIN count[8] ) ( $abc$813$blif$813$108 B2 ) ( $abc$813$blif$813$109 B2 ) ( $abc$813$blif$813$111 B2 ) ( $abc$813$blif$813$114 B2 ) ( $abc$813$blif$813$17 A1 ) ( $abc$813$blif$813$2 A ) ( $abc$813$blif$813$36 A1 ) ( $auto$ff.cc:337:slice$196 Q ) ;
+  - count[9] ( PIN count[9] ) ( $abc$813$blif$813$114 A ) ( $abc$813$blif$813$117 B2 ) ( $abc$813$blif$813$20 A2 ) ( $abc$813$blif$813$36 A2 ) ( $abc$813$blif$813$51 A ) ( $auto$ff.cc:337:slice$197 Q )
+    + ROUTED metal1 ( 31050 25650 ) ( 31500 25650 )
+      NEW metal1 ( 26100 35100 ) ( 27900 35100 )
+      NEW metal1 ( 7650 42750 ) ( 8100 42750 )
+      NEW metal1 ( 27900 49050 ) ( 58500 49050 )
+      NEW metal2 ( 27900 29700 ) ( 28350 29700 )
+      NEW metal3 ( 28350 25200 ) ( 31050 25200 )
+      NEW metal3 ( 7650 31500 ) ( 27900 31500 )
+      NEW metal1 ( 26100 34650 ) ( 26100 35100 )
+      NEW metal2 ( 7650 31500 ) ( 7650 42750 )
+      NEW metal2 ( 15300 23400 ) ( 15300 31500 )
+      NEW metal2 ( 27900 29700 ) ( 27900 49050 )
+      NEW metal2 ( 28350 25200 ) ( 28350 29700 )
+      NEW metal2 ( 31050 25200 ) ( 31050 25650 )
+      NEW metal2 ( 58500 49050 ) ( 58500 54900 )
+      NEW metal2 ( 58560 54720 ) ( 58500 54720 )
+      NEW metal2 ( 58500 54720 ) ( 58500 54900 )
+      NEW metal1 ( 26000 34780 ) ( 26100 34780 )
+      NEW metal1 ( 26100 34780 ) ( 26100 34650 )
+      NEW metal1 ( 8250 42830 ) ( 8100 42830 )
+      NEW metal1 ( 8100 42830 ) ( 8100 42750 )
+      NEW metal1 ( 31810 26030 ) ( 31500 26030 )
+      NEW metal1 ( 31500 26030 ) ( 31500 25650 )
+      NEW metal1 ( 28010 34780 ) ( 27900 34780 )
+      NEW metal1 ( 27900 34780 ) ( 27900 34650 )
+      NEW metal1 ( 18780 31630 ) ( 18900 31630 )
+      NEW metal1 ( 18900 31630 ) ( 18900 31500 )
+      NEW metal1 ( 15400 23370 ) ( 15300 23370 )
+      NEW metal1 ( 15300 23370 ) ( 15300 23400 )
+      NEW metal1 ( 27900 34650 ) via1
+      NEW metal1 ( 27900 49050 ) via1
+      NEW metal1 ( 58500 49050 ) via1
+      NEW metal1 ( 27900 35100 ) via1
+      NEW metal1 ( 18900 31500 ) via1
+      NEW metal2 ( 18900 31500 ) via2
+      NEW metal2 ( 27900 31500 ) via2
+      NEW metal1 ( 15300 23400 ) via1
+      NEW metal2 ( 15300 31500 ) via2
+      NEW metal1 ( 31050 25650 ) via1
+      NEW metal2 ( 31050 25200 ) via2
+      NEW metal2 ( 28350 25200 ) via2
+      NEW metal1 ( 7650 42750 ) via1
+      NEW metal2 ( 7650 31500 ) via2 ;
+  - count[10] ( PIN count[10] ) ( $abc$813$blif$813$119 B1 ) ( $abc$813$blif$813$122 C2 ) ( $abc$813$blif$813$13 A ) ( $abc$813$blif$813$20 A3 ) ( $abc$813$blif$813$37 A1 ) ( $auto$ff.cc:337:slice$198 Q )
+    + ROUTED metal1 ( 22950 12150 ) ( 23400 12150 )
+      NEW metal1 ( 23850 28800 ) ( 24300 28800 )
+      NEW metal1 ( 20700 31050 ) ( 23850 31050 )
+      NEW metal2 ( 23400 22950 ) ( 23850 22950 )
+      NEW metal3 ( 23400 11700 ) ( 43200 11700 )
+      NEW metal3 ( 43200 12150 ) ( 58500 12150 )
+      NEW metal3 ( 23850 25650 ) ( 31500 25650 )
+      NEW metal3 ( 18000 26100 ) ( 23850 26100 )
+      NEW metal1 ( 20700 31050 ) ( 20700 31500 )
+      NEW metal1 ( 22050 31050 ) ( 22050 31500 )
+      NEW metal1 ( 24300 28800 ) ( 24300 29250 )
+      NEW metal2 ( 23400 11700 ) ( 23400 22950 )
+      NEW metal2 ( 23850 22950 ) ( 23850 31050 )
+      NEW metal2 ( 31500 25650 ) ( 31500 26100 )
+      NEW metal3 ( 43200 11700 ) ( 43200 12150 )
+      NEW metal2 ( 58560 12160 ) ( 58500 12160 )
+      NEW metal2 ( 58500 12160 ) ( 58500 12150 )
+      NEW metal1 ( 22200 31630 ) ( 22050 31630 )
+      NEW metal1 ( 22050 31630 ) ( 22050 31500 )
+      NEW metal1 ( 17780 26030 ) ( 18000 26030 )
+      NEW metal1 ( 18000 26030 ) ( 18000 26100 )
+      NEW metal1 ( 20770 31630 ) ( 20700 31630 )
+      NEW metal1 ( 20700 31630 ) ( 20700 31500 )
+      NEW metal1 ( 31430 26030 ) ( 31500 26030 )
+      NEW metal1 ( 31500 26030 ) ( 31500 26100 )
+      NEW metal1 ( 24210 29180 ) ( 24300 29180 )
+      NEW metal1 ( 24300 29180 ) ( 24300 29250 )
+      NEW metal1 ( 23000 12170 ) ( 22950 12170 )
+      NEW metal1 ( 22950 12170 ) ( 22950 12150 )
+      NEW metal1 ( 23400 12150 ) via1
+      NEW metal2 ( 23400 11700 ) via2
+      NEW metal2 ( 58500 12150 ) via2
+      NEW metal1 ( 23850 28800 ) via1
+      NEW metal1 ( 23850 31050 ) via1
+      NEW metal1 ( 18000 26100 ) via1
+      NEW metal2 ( 18000 26100 ) via2
+      NEW metal2 ( 23850 26100 ) via2
+      NEW metal1 ( 31500 26100 ) via1
+      NEW metal2 ( 31500 25650 ) via2
+      NEW metal2 ( 23850 25650 ) via2 ;
+  - count[11] ( PIN count[11] ) ( $abc$813$blif$813$124 B1 ) ( $abc$813$blif$813$127 C2 ) ( $abc$813$blif$813$20 A4 ) ( $abc$813$blif$813$38 A1 ) ( $abc$813$blif$813$53 A ) ( $auto$ff.cc:337:slice$199 Q )
+    + ROUTED metal1 ( 13950 26100 ) ( 17100 26100 )
+      NEW metal1 ( 8100 26550 ) ( 13950 26550 )
+      NEW metal1 ( 17100 28350 ) ( 27450 28350 )
+      NEW metal2 ( 27450 29250 ) ( 27900 29250 )
+      NEW metal3 ( 26550 26100 ) ( 31050 26100 )
+      NEW metal3 ( 8100 60750 ) ( 11700 60750 )
+      NEW metal1 ( 13950 26100 ) ( 13950 26550 )
+      NEW metal1 ( 21150 28350 ) ( 21150 28800 )
+      NEW metal2 ( 8100 26550 ) ( 8100 60750 )
+      NEW metal2 ( 17100 26100 ) ( 17100 28350 )
+      NEW metal2 ( 26550 26100 ) ( 26550 28350 )
+      NEW metal2 ( 27450 28350 ) ( 27450 29250 )
+      NEW metal3 ( 11710 60800 ) ( 11700 60800 )
+      NEW metal3 ( 11700 60800 ) ( 11700 60750 )
+      NEW metal1 ( 27900 29180 ) ( 27900 29250 )
+      NEW metal1 ( 8280 29180 ) ( 8100 29180 )
+      NEW metal1 ( 8100 29180 ) ( 8100 29250 )
+      NEW metal1 ( 31050 26030 ) ( 31050 26100 )
+      NEW metal1 ( 26490 26030 ) ( 26550 26030 )
+      NEW metal1 ( 26550 26030 ) ( 26550 26100 )
+      NEW metal1 ( 21820 29180 ) ( 21150 29180 )
+      NEW metal1 ( 21150 29180 ) ( 21150 28800 )
+      NEW metal1 ( 17300 26240 ) ( 17100 26240 )
+      NEW metal1 ( 17100 26240 ) ( 17100 26100 )
+      NEW metal1 ( 8100 29250 ) via1
+      NEW metal2 ( 8100 60750 ) via2
+      NEW metal1 ( 8100 26550 ) via1
+      NEW metal1 ( 17100 28350 ) via1
+      NEW metal1 ( 17100 26100 ) via1
+      NEW metal1 ( 27900 29250 ) via1
+      NEW metal1 ( 27450 28350 ) via1
+      NEW metal1 ( 26550 26100 ) via1
+      NEW metal1 ( 26550 28350 ) via1
+      NEW metal1 ( 31050 26100 ) via1
+      NEW metal2 ( 31050 26100 ) via2
+      NEW metal2 ( 26550 26100 ) via2 ;
+  - count[12] ( PIN count[12] ) ( $abc$813$blif$813$129 B1 ) ( $abc$813$blif$813$133 B2 ) ( $abc$813$blif$813$14 A ) ( $abc$813$blif$813$19 A1 ) ( $abc$813$blif$813$39 A1 ) ( $auto$ff.cc:337:slice$200 Q )
+    + ROUTED metal1 ( 22950 12600 ) ( 23400 12600 )
+      NEW metal1 ( 35550 18900 ) ( 58500 18900 )
+      NEW metal1 ( 33750 19800 ) ( 35550 19800 )
+      NEW metal1 ( 27450 30600 ) ( 33300 30600 )
+      NEW metal2 ( 33300 26550 ) ( 33750 26550 )
+      NEW metal3 ( 22950 13050 ) ( 38250 13050 )
+      NEW metal1 ( 27450 30600 ) ( 27450 31500 )
+      NEW metal2 ( 22950 9450 ) ( 22950 13050 )
+      NEW metal2 ( 33300 26550 ) ( 33300 30600 )
+      NEW metal2 ( 33750 19800 ) ( 33750 26550 )
+      NEW metal2 ( 35550 18000 ) ( 35550 19800 )
+      NEW metal2 ( 38250 13050 ) ( 38250 18900 )
+      NEW metal2 ( 58500 18450 ) ( 58500 18900 )
+      NEW metal2 ( 58560 18240 ) ( 58500 18240 )
+      NEW metal2 ( 58500 18240 ) ( 58500 18450 )
+      NEW metal1 ( 35500 17980 ) ( 35550 17980 )
+      NEW metal1 ( 35550 17980 ) ( 35550 18000 )
+      NEW metal1 ( 23450 12380 ) ( 23400 12380 )
+      NEW metal1 ( 23400 12380 ) ( 23400 12600 )
+      NEW metal1 ( 27230 31630 ) ( 27450 31630 )
+      NEW metal1 ( 27450 31630 ) ( 27450 31500 )
+      NEW metal1 ( 34070 20430 ) ( 33750 20430 )
+      NEW metal1 ( 33750 20430 ) ( 33750 19800 )
+      NEW metal1 ( 38270 14830 ) ( 38250 14830 )
+      NEW metal1 ( 38250 14830 ) ( 38250 14850 )
+      NEW metal1 ( 23000 9440 ) ( 22950 9440 )
+      NEW metal1 ( 22950 9440 ) ( 22950 9450 )
+      NEW metal1 ( 35550 18000 ) via1
+      NEW metal1 ( 35550 18900 ) via1
+      NEW metal1 ( 58500 18900 ) via1
+      NEW metal1 ( 35550 19800 ) via1
+      NEW metal1 ( 38250 14850 ) via1
+      NEW metal1 ( 38250 18900 ) via1
+      NEW metal1 ( 22950 12600 ) via1
+      NEW metal2 ( 22950 13050 ) via2
+      NEW metal2 ( 38250 13050 ) via2
+      NEW metal1 ( 22950 9450 ) via1
+      NEW metal1 ( 33300 30600 ) via1
+      NEW metal1 ( 33750 19800 ) via1 ;
+  - count[13] ( PIN count[13] ) ( $abc$813$blif$813$135 B1 ) ( $abc$813$blif$813$138 C2 ) ( $abc$813$blif$813$19 A2 ) ( $abc$813$blif$813$40 A1 ) ( $abc$813$blif$813$55 A ) ( $auto$ff.cc:337:slice$201 Q ) ;
+  - count[14] ( PIN count[14] ) ( $abc$813$blif$813$140 A1 ) ( $abc$813$blif$813$145 B2 ) ( $abc$813$blif$813$15 A ) ( $abc$813$blif$813$19 A3 ) ( $abc$813$blif$813$41 A1 ) ( $auto$ff.cc:337:slice$202 Q )
+    + ROUTED metal1 ( 33750 11700 ) ( 38250 11700 )
+      NEW metal1 ( 38250 12600 ) ( 38700 12600 )
+      NEW metal1 ( 38700 13050 ) ( 41400 13050 )
+      NEW metal1 ( 31950 18900 ) ( 33300 18900 )
+      NEW metal1 ( 39600 21600 ) ( 58500 21600 )
+      NEW metal3 ( 33300 20250 ) ( 39600 20250 )
+      NEW metal1 ( 31950 18000 ) ( 31950 18900 )
+      NEW metal1 ( 38700 12600 ) ( 38700 13050 )
+      NEW metal2 ( 33300 18900 ) ( 33300 20250 )
+      NEW metal2 ( 38250 11700 ) ( 38250 12600 )
+      NEW metal2 ( 39600 20250 ) ( 39600 21600 )
+      NEW metal2 ( 41400 13050 ) ( 41400 21600 )
+      NEW metal2 ( 58500 21600 ) ( 58500 24300 )
+      NEW metal2 ( 58560 24320 ) ( 58500 24320 )
+      NEW metal2 ( 58500 24320 ) ( 58500 24300 )
+      NEW metal1 ( 39680 20430 ) ( 39600 20430 )
+      NEW metal1 ( 39600 20430 ) ( 39600 20250 )
+      NEW metal1 ( 31810 17980 ) ( 31950 17980 )
+      NEW metal1 ( 31950 17980 ) ( 31950 18000 )
+      NEW metal1 ( 38630 12380 ) ( 38700 12380 )
+      NEW metal1 ( 38700 12380 ) ( 38700 12600 )
+      NEW metal1 ( 33320 20430 ) ( 33300 20430 )
+      NEW metal1 ( 33300 20430 ) ( 33300 20250 )
+      NEW metal1 ( 41960 17980 ) ( 41400 17980 )
+      NEW metal1 ( 41400 17980 ) ( 41400 17550 )
+      NEW metal1 ( 34020 12170 ) ( 33750 12170 )
+      NEW metal1 ( 33750 12170 ) ( 33750 11700 )
+      NEW metal1 ( 39600 20250 ) via1
+      NEW metal1 ( 39600 21600 ) via1
+      NEW metal1 ( 58500 21600 ) via1
+      NEW metal1 ( 41400 17550 ) via1
+      NEW metal1 ( 41400 21600 ) via1
+      NEW metal1 ( 33300 20250 ) via1
+      NEW metal2 ( 33300 20250 ) via2
+      NEW metal2 ( 39600 20250 ) via2
+      NEW metal1 ( 33300 18900 ) via1
+      NEW metal1 ( 41400 13050 ) via1
+      NEW metal1 ( 38250 11700 ) via1
+      NEW metal1 ( 38250 12600 ) via1 ;
+  - count[15] ( PIN count[15] ) ( $abc$813$blif$813$17 A3 ) ( $abc$813$blif$813$42 A ) ( $abc$813$blif$813$62 B1 ) ( $auto$ff.cc:337:slice$203 Q ) ;
+  - data_in[0] ( PIN data_in[0] ) ( $abc$813$blif$813$64 A2 )
+    + ROUTED metal2 ( 10350 12600 ) ( 10800 12600 )
+      NEW metal3 ( 5400 0 ) ( 10350 0 )
+      NEW metal2 ( 10350 0 ) ( 10350 12600 )
+      NEW metal3 ( 5320 0 ) ( 5400 0 )
+      NEW metal1 ( 10840 12380 ) ( 10800 12380 )
+      NEW metal1 ( 10800 12380 ) ( 10800 12600 )
+      NEW metal1 ( 10800 12600 ) via1
+      NEW metal2 ( 10350 0 ) via2 ;
+  - data_in[1] ( PIN data_in[1] ) ( $abc$813$blif$813$69 A2 )
+    + ROUTED metal1 ( 450 36900 ) ( 9450 36900 )
+      NEW metal2 ( 0 27000 ) ( 450 27000 )
+      NEW metal2 ( 0 22050 ) ( 0 27000 )
+      NEW metal2 ( 450 27000 ) ( 450 36900 )
+      NEW metal2 ( 0 22110 ) ( 0 22050 )
+      NEW metal1 ( 9660 37080 ) ( 9450 37080 )
+      NEW metal1 ( 9450 37080 ) ( 9450 36900 )
+      NEW metal1 ( 450 36900 ) via1 ;
+  - data_in[2] ( PIN data_in[2] ) ( $abc$813$blif$813$74 A2 ) ;
+  - data_in[3] ( PIN data_in[3] ) ( $abc$813$blif$813$81 A2 )
+    + ROUTED metal1 ( 0 28350 ) ( 14400 28350 )
+      NEW metal1 ( 14400 28350 ) ( 14400 29250 )
+      NEW metal2 ( 0 27450 ) ( 0 28350 )
+      NEW metal2 ( 0 27640 ) ( 0 27450 )
+      NEW metal1 ( 14600 29320 ) ( 14400 29320 )
+      NEW metal1 ( 14400 29320 ) ( 14400 29250 )
+      NEW metal1 ( 0 28350 ) via1 ;
+  - data_in[4] ( PIN data_in[4] ) ( $abc$813$blif$813$87 A2 )
+    + ROUTED metal1 ( 22950 36450 ) ( 23850 36450 )
+      NEW metal3 ( 27000 0 ) ( 31950 0 )
+      NEW metal3 ( 23850 17100 ) ( 27000 17100 )
+      NEW metal1 ( 22950 36450 ) ( 22950 36900 )
+      NEW metal2 ( 27000 0 ) ( 27000 17100 )
+      NEW metal4 ( 23850 17100 ) ( 23850 36450 )
+      NEW metal3 ( 31940 0 ) ( 31950 0 )
+      NEW metal1 ( 22960 37080 ) ( 22950 37080 )
+      NEW metal1 ( 22950 37080 ) ( 22950 36900 )
+      NEW metal1 ( 23850 36450 ) via1
+      NEW metal2 ( 23850 36450 ) via2
+      NEW metal3 ( 23850 36450 ) via3
+      NEW metal3 ( 23850 17100 ) via3
+      NEW metal2 ( 27000 17100 ) via2
+      NEW metal2 ( 27000 0 ) via2 ;
+  - data_in[5] ( PIN data_in[5] ) ( $abc$813$blif$813$93 A2 )
+    + ROUTED metal1 ( 0 35100 ) ( 9450 35100 )
+      NEW metal2 ( 0 33300 ) ( 0 35100 )
+      NEW metal2 ( 0 33160 ) ( 0 33300 )
+      NEW metal1 ( 9660 34920 ) ( 9450 34920 )
+      NEW metal1 ( 9450 34920 ) ( 9450 35100 )
+      NEW metal1 ( 0 35100 ) via1 ;
+  - data_in[6] ( PIN data_in[6] ) ( $abc$813$blif$813$100 A2 )
+    + ROUTED metal3 ( 36000 0 ) ( 37350 0 )
+      NEW metal2 ( 36000 0 ) ( 36000 9000 )
+      NEW metal3 ( 37270 0 ) ( 37350 0 )
+      NEW metal1 ( 35880 9080 ) ( 36000 9080 )
+      NEW metal1 ( 36000 9080 ) ( 36000 9000 )
+      NEW metal1 ( 36000 9000 ) via1
+      NEW metal2 ( 36000 0 ) via2 ;
+  - data_in[7] ( PIN data_in[7] ) ( $abc$813$blif$813$105 A2 )
+    + ROUTED metal1 ( 25200 20250 ) ( 25650 20250 )
+      NEW metal1 ( 8550 21600 ) ( 25650 21600 )
+      NEW metal1 ( 0 35550 ) ( 8550 35550 )
+      NEW metal2 ( 0 35550 ) ( 0 38700 )
+      NEW metal2 ( 8550 21600 ) ( 8550 35550 )
+      NEW metal2 ( 25650 20250 ) ( 25650 21600 )
+      NEW metal2 ( 0 38690 ) ( 0 38700 )
+      NEW metal1 ( 25280 20430 ) ( 25200 20430 )
+      NEW metal1 ( 25200 20430 ) ( 25200 20250 )
+      NEW metal1 ( 25650 20250 ) via1
+      NEW metal1 ( 25650 21600 ) via1
+      NEW metal1 ( 8550 21600 ) via1
+      NEW metal1 ( 8550 35550 ) via1
+      NEW metal1 ( 0 35550 ) via1 ;
+  - data_in[8] ( PIN data_in[8] ) ( $abc$813$blif$813$111 A2 )
+    + ROUTED metal1 ( 32400 31500 ) ( 33300 31500 )
+      NEW metal3 ( 37800 0 ) ( 42750 0 )
+      NEW metal3 ( 33300 31500 ) ( 37800 31500 )
+      NEW metal4 ( 37800 0 ) ( 37800 31500 )
+      NEW metal3 ( 42590 0 ) ( 42750 0 )
+      NEW metal1 ( 32460 31480 ) ( 32400 31480 )
+      NEW metal1 ( 32400 31480 ) ( 32400 31500 )
+      NEW metal1 ( 33300 31500 ) via1
+      NEW metal2 ( 33300 31500 ) via2
+      NEW metal3 ( 37800 31500 ) via3
+      NEW metal3 ( 37800 0 ) via3 ;
+  - data_in[9] ( PIN data_in[9] ) ( $abc$813$blif$813$117 A2 )
+    + ROUTED metal1 ( 0 43200 ) ( 9450 43200 )
+      NEW metal1 ( 9450 42750 ) ( 9450 43200 )
+      NEW metal2 ( 0 43200 ) ( 0 44100 )
+      NEW metal2 ( 0 44220 ) ( 0 44100 )
+      NEW metal1 ( 9660 42680 ) ( 9450 42680 )
+      NEW metal1 ( 9450 42680 ) ( 9450 42750 )
+      NEW metal1 ( 0 43200 ) via1 ;
+  - data_in[10] ( PIN data_in[10] ) ( $abc$813$blif$813$122 A2 )
+    + ROUTED metal1 ( 0 10800 ) ( 19800 10800 )
+      NEW metal2 ( 0 5400 ) ( 0 10800 )
+      NEW metal2 ( 19800 10800 ) ( 19800 26100 )
+      NEW metal2 ( 0 5530 ) ( 0 5400 )
+      NEW metal1 ( 19580 26030 ) ( 19800 26030 )
+      NEW metal1 ( 19800 26030 ) ( 19800 26100 )
+      NEW metal1 ( 19800 26100 ) via1
+      NEW metal1 ( 19800 10800 ) via1
+      NEW metal1 ( 0 10800 ) via1 ;
+  - data_in[11] ( PIN data_in[11] ) ( $abc$813$blif$813$127 A2 ) ;
+  - data_in[12] ( PIN data_in[12] ) ( $abc$813$blif$813$133 A2 )
+    + ROUTED metal1 ( 0 11250 ) ( 24750 11250 )
+      NEW metal1 ( 24750 11250 ) ( 24750 12600 )
+      NEW metal2 ( 0 11050 ) ( 0 11250 )
+      NEW metal1 ( 24860 12520 ) ( 24750 12520 )
+      NEW metal1 ( 24750 12520 ) ( 24750 12600 )
+      NEW metal1 ( 0 11250 ) via1 ;
+  - data_in[13] ( PIN data_in[13] ) ( $abc$813$blif$813$138 A2 )
+    + ROUTED metal1 ( 17550 34200 ) ( 18000 34200 )
+      NEW metal3 ( 15750 0 ) ( 17100 0 )
+      NEW metal3 ( 17100 25650 ) ( 18450 25650 )
+      NEW metal3 ( 18000 34200 ) ( 18450 34200 )
+      NEW metal2 ( 17100 0 ) ( 17100 25650 )
+      NEW metal4 ( 18450 25650 ) ( 18450 34200 )
+      NEW metal3 ( 15970 0 ) ( 15750 0 )
+      NEW metal1 ( 18060 34780 ) ( 17550 34780 )
+      NEW metal1 ( 17550 34780 ) ( 17550 34200 )
+      NEW metal1 ( 18000 34200 ) via1
+      NEW metal2 ( 18000 34200 ) via2
+      NEW metal3 ( 18450 34200 ) via3
+      NEW metal3 ( 18450 25650 ) via3
+      NEW metal2 ( 17100 25650 ) via2
+      NEW metal2 ( 17100 0 ) via2 ;
+  - data_in[14] ( PIN data_in[14] ) ( $abc$813$blif$813$145 A2 )
+    + ROUTED metal1 ( 21600 16650 ) ( 33300 16650 )
+      NEW metal1 ( 0 17100 ) ( 21600 17100 )
+      NEW metal1 ( 21600 16650 ) ( 21600 17100 )
+      NEW metal2 ( 0 16650 ) ( 0 17100 )
+      NEW metal2 ( 33300 16650 ) ( 33300 18000 )
+      NEW metal2 ( 0 16580 ) ( 0 16650 )
+      NEW metal1 ( 33220 18120 ) ( 33300 18120 )
+      NEW metal1 ( 33300 18120 ) ( 33300 18000 )
+      NEW metal1 ( 33300 18000 ) via1
+      NEW metal1 ( 33300 16650 ) via1
+      NEW metal1 ( 0 17100 ) via1 ;
+  - data_in[15] ( PIN data_in[15] ) ( $abc$813$blif$813$62 A2 )
+    + ROUTED metal1 ( 26100 8550 ) ( 26550 8550 )
+      NEW metal3 ( 21150 0 ) ( 26100 0 )
+      NEW metal1 ( 26550 8550 ) ( 26550 9000 )
+      NEW metal2 ( 26100 0 ) ( 26100 8550 )
+      NEW metal3 ( 21290 0 ) ( 21150 0 )
+      NEW metal1 ( 26380 9080 ) ( 26550 9080 )
+      NEW metal1 ( 26550 9080 ) ( 26550 9000 )
+      NEW metal1 ( 26100 8550 ) via1
+      NEW metal2 ( 26100 0 ) via2 ;
+  - en ( PIN en ) ( $abc$813$blif$813$0 A ) ( $abc$813$blif$813$61 A1 )
+    + ROUTED metal1 ( 37350 8550 ) ( 43200 8550 )
+      NEW metal1 ( 36900 9450 ) ( 37350 9450 )
+      NEW metal3 ( 43200 0 ) ( 47700 0 )
+      NEW metal1 ( 37350 8550 ) ( 37350 9450 )
+      NEW metal2 ( 43200 0 ) ( 43200 8550 )
+      NEW metal3 ( 47910 0 ) ( 47700 0 )
+      NEW metal1 ( 37490 9230 ) ( 37350 9230 )
+      NEW metal1 ( 37350 9230 ) ( 37350 9450 )
+      NEW metal1 ( 37020 9230 ) ( 36900 9230 )
+      NEW metal1 ( 36900 9230 ) ( 36900 9450 )
+      NEW metal1 ( 43200 8550 ) via1
+      NEW metal2 ( 43200 0 ) via2 ;
+  - load ( PIN load ) ( $abc$813$blif$813$100 A1 ) ( $abc$813$blif$813$105 A1 ) ( $abc$813$blif$813$111 A1 ) ( $abc$813$blif$813$117 A1 ) ( $abc$813$blif$813$122 A1 ) ( $abc$813$blif$813$127 A1 ) ( $abc$813$blif$813$133 A1 ) ( $abc$813$blif$813$138 A1 ) ( $abc$813$blif$813$145 A1 ) ( $abc$813$blif$813$59 A2 ) ( $abc$813$blif$813$61 A2 ) ( $abc$813$blif$813$62 A1 ) ( $abc$813$blif$813$64 A1 ) ( $abc$813$blif$813$69 A1 ) ( $abc$813$blif$813$74 A1 ) ( $abc$813$blif$813$81 A1 ) ( $abc$813$blif$813$87 A1 ) ( $abc$813$blif$813$93 A1 )
+    + ROUTED metal1 ( 35100 8550 ) ( 36450 8550 )
+      NEW metal1 ( 36450 12600 ) ( 36900 12600 )
+      NEW metal1 ( 11700 13500 ) ( 36450 13500 )
+      NEW metal1 ( 9900 33750 ) ( 10800 33750 )
+      NEW metal1 ( 20250 33750 ) ( 31500 33750 )
+      NEW metal1 ( 18900 34200 ) ( 20250 34200 )
+      NEW metal1 ( 9450 34650 ) ( 9900 34650 )
+      NEW metal1 ( 8550 36450 ) ( 9900 36450 )
+      NEW metal1 ( 20250 36450 ) ( 22500 36450 )
+      NEW metal1 ( 450 42300 ) ( 9000 42300 )
+      NEW metal2 ( 0 44550 ) ( 450 44550 )
+      NEW metal3 ( 29700 19350 ) ( 32400 19350 )
+      NEW metal3 ( 20250 20250 ) ( 29700 20250 )
+      NEW metal3 ( 10800 28800 ) ( 20250 28800 )
+      NEW metal1 ( 9900 33750 ) ( 9900 36450 )
+      NEW metal1 ( 11700 12600 ) ( 11700 13500 )
+      NEW metal1 ( 18900 34200 ) ( 18900 34650 )
+      NEW metal1 ( 22500 36450 ) ( 22500 36900 )
+      NEW metal1 ( 26550 33750 ) ( 26550 34200 )
+      NEW metal2 ( 0 44550 ) ( 0 49950 )
+      NEW metal2 ( 450 42300 ) ( 450 44550 )
+      NEW metal2 ( 8550 36450 ) ( 8550 42300 )
+      NEW metal2 ( 10800 28800 ) ( 10800 33750 )
+      NEW metal2 ( 20250 20250 ) ( 20250 36450 )
+      NEW metal2 ( 23850 12150 ) ( 23850 13500 )
+      NEW metal2 ( 26100 9000 ) ( 26100 13500 )
+      NEW metal2 ( 31500 31050 ) ( 31500 33750 )
+      NEW metal2 ( 32400 13500 ) ( 32400 19350 )
+      NEW metal2 ( 36450 8550 ) ( 36450 13500 )
+      NEW metal3 ( 29700 19350 ) ( 29700 20250 )
+      NEW metal2 ( 0 49750 ) ( 0 49950 )
+      NEW metal1 ( 35500 9080 ) ( 35100 9080 )
+      NEW metal1 ( 35100 9080 ) ( 35100 8550 )
+      NEW metal1 ( 25980 20430 ) ( 26100 20430 )
+      NEW metal1 ( 26100 20430 ) ( 26100 20250 )
+      NEW metal1 ( 32080 31480 ) ( 31500 31480 )
+      NEW metal1 ( 31500 31480 ) ( 31500 31050 )
+      NEW metal1 ( 9280 42680 ) ( 9000 42680 )
+      NEW metal1 ( 9000 42680 ) ( 9000 42300 )
+      NEW metal1 ( 20280 26030 ) ( 20250 26030 )
+      NEW metal1 ( 20250 26030 ) ( 20250 26100 )
+      NEW metal1 ( 10780 29180 ) ( 10800 29180 )
+      NEW metal1 ( 10800 29180 ) ( 10800 29250 )
+      NEW metal1 ( 24480 12520 ) ( 23850 12520 )
+      NEW metal1 ( 23850 12520 ) ( 23850 12150 )
+      NEW metal1 ( 18760 34780 ) ( 18900 34780 )
+      NEW metal1 ( 18900 34780 ) ( 18900 34650 )
+      NEW metal1 ( 32840 18120 ) ( 32400 18120 )
+      NEW metal1 ( 32400 18120 ) ( 32400 17550 )
+      NEW metal1 ( 36750 12380 ) ( 36900 12380 )
+      NEW metal1 ( 36900 12380 ) ( 36900 12600 )
+      NEW metal1 ( 36370 9230 ) ( 36450 9230 )
+      NEW metal1 ( 36450 9230 ) ( 36450 9450 )
+      NEW metal1 ( 26000 9080 ) ( 26100 9080 )
+      NEW metal1 ( 26100 9080 ) ( 26100 9000 )
+      NEW metal1 ( 11540 12380 ) ( 11700 12380 )
+      NEW metal1 ( 11700 12380 ) ( 11700 12600 )
+      NEW metal1 ( 9280 37080 ) ( 9000 37080 )
+      NEW metal1 ( 9000 37080 ) ( 9000 36450 )
+      NEW metal1 ( 27140 34780 ) ( 26550 34780 )
+      NEW metal1 ( 26550 34780 ) ( 26550 34200 )
+      NEW metal1 ( 14220 29320 ) ( 13950 29320 )
+      NEW metal1 ( 13950 29320 ) ( 13950 28800 )
+      NEW metal1 ( 22580 37080 ) ( 22500 37080 )
+      NEW metal1 ( 22500 37080 ) ( 22500 36900 )
+      NEW metal1 ( 9280 34920 ) ( 9450 34920 )
+      NEW metal1 ( 9450 34920 ) ( 9450 34650 )
+      NEW metal1 ( 450 42300 ) via1
+      NEW metal1 ( 8550 36450 ) via1
+      NEW metal1 ( 8550 42300 ) via1
+      NEW metal1 ( 10800 29250 ) via1
+      NEW metal1 ( 10800 33750 ) via1
+      NEW metal1 ( 13950 28800 ) via1
+      NEW metal2 ( 13950 28800 ) via2
+      NEW metal2 ( 10800 28800 ) via2
+      NEW metal1 ( 20250 26100 ) via1
+      NEW metal2 ( 20250 28800 ) via2
+      NEW metal1 ( 20250 34200 ) via1
+      NEW metal1 ( 20250 36450 ) via1
+      NEW metal1 ( 20250 33750 ) via1
+      NEW metal1 ( 31500 31050 ) via1
+      NEW metal1 ( 31500 33750 ) via1
+      NEW metal1 ( 26100 20250 ) via1
+      NEW metal2 ( 26100 20250 ) via2
+      NEW metal2 ( 20250 20250 ) via2
+      NEW metal1 ( 32400 17550 ) via1
+      NEW metal2 ( 32400 19350 ) via2
+      NEW metal1 ( 36450 12600 ) via1
+      NEW metal1 ( 36450 13500 ) via1
+      NEW metal1 ( 32400 13500 ) via1
+      NEW metal1 ( 36450 9450 ) via1
+      NEW metal1 ( 36450 8550 ) via1
+      NEW metal1 ( 26100 9000 ) via1
+      NEW metal1 ( 26100 13500 ) via1
+      NEW metal1 ( 23850 12150 ) via1
+      NEW metal1 ( 23850 13500 ) via1 ;
+  - rst_n ( PIN rst_n ) ( $auto$ff.cc:337:slice$188 RN ) ( $auto$ff.cc:337:slice$189 RN ) ( $auto$ff.cc:337:slice$190 RN ) ( $auto$ff.cc:337:slice$191 RN ) ( $auto$ff.cc:337:slice$192 RN ) ( $auto$ff.cc:337:slice$193 RN ) ( $auto$ff.cc:337:slice$194 RN ) ( $auto$ff.cc:337:slice$195 RN ) ( $auto$ff.cc:337:slice$196 RN ) ( $auto$ff.cc:337:slice$197 RN ) ( $auto$ff.cc:337:slice$198 RN ) ( $auto$ff.cc:337:slice$199 RN ) ( $auto$ff.cc:337:slice$200 RN ) ( $auto$ff.cc:337:slice$201 RN ) ( $auto$ff.cc:337:slice$202 RN ) ( $auto$ff.cc:337:slice$203 RN ) + USE RESET
+    + ROUTED metal1 ( 12600 9900 ) ( 19800 9900 )
+      NEW metal1 ( 30150 9900 ) ( 31050 9900 )
+      NEW metal1 ( 19800 10350 ) ( 20700 10350 )
+      NEW metal1 ( 19800 11700 ) ( 20700 11700 )
+      NEW metal1 ( 30150 11700 ) ( 31050 11700 )
+      NEW metal1 ( 30150 15300 ) ( 30600 15300 )
+      NEW metal1 ( 12600 17550 ) ( 13050 17550 )
+      NEW metal1 ( 19800 17550 ) ( 20700 17550 )
+      NEW metal1 ( 12600 21150 ) ( 13050 21150 )
+      NEW metal1 ( 19800 21150 ) ( 20700 21150 )
+      NEW metal1 ( 12600 22950 ) ( 13050 22950 )
+      NEW metal1 ( 19800 22950 ) ( 20700 22950 )
+      NEW metal1 ( 13050 27000 ) ( 14400 27000 )
+      NEW metal1 ( 0 50400 ) ( 21600 50400 )
+      NEW metal3 ( 20700 15300 ) ( 30150 15300 )
+      NEW metal3 ( 20700 42750 ) ( 21600 42750 )
+      NEW metal1 ( 14400 26550 ) ( 14400 27000 )
+      NEW metal1 ( 19800 9900 ) ( 19800 10350 )
+      NEW metal2 ( 0 50400 ) ( 0 55350 )
+      NEW metal2 ( 13050 9900 ) ( 13050 27000 )
+      NEW metal2 ( 20700 10350 ) ( 20700 22950 )
+      NEW metal2 ( 21600 42750 ) ( 21600 50400 )
+      NEW metal2 ( 30150 9900 ) ( 30150 15300 )
+      NEW metal4 ( 20700 22950 ) ( 20700 42750 )
+      NEW metal2 ( 0 55270 ) ( 0 55350 )
+      NEW metal1 ( 12390 9810 ) ( 12600 9810 )
+      NEW metal1 ( 12600 9810 ) ( 12600 9900 )
+      NEW metal1 ( 12390 21010 ) ( 12600 21010 )
+      NEW metal1 ( 12600 21010 ) ( 12600 21150 )
+      NEW metal1 ( 13150 15410 ) ( 13050 15410 )
+      NEW metal1 ( 13050 15410 ) ( 13050 15300 )
+      NEW metal1 ( 19990 21010 ) ( 19800 21010 )
+      NEW metal1 ( 19800 21010 ) ( 19800 21150 )
+      NEW metal1 ( 12390 17390 ) ( 12600 17390 )
+      NEW metal1 ( 12600 17390 ) ( 12600 17550 )
+      NEW metal1 ( 19990 22990 ) ( 19800 22990 )
+      NEW metal1 ( 19800 22990 ) ( 19800 22950 )
+      NEW metal1 ( 30630 15410 ) ( 30600 15410 )
+      NEW metal1 ( 30600 15410 ) ( 30600 15300 )
+      NEW metal1 ( 20750 15410 ) ( 20700 15410 )
+      NEW metal1 ( 20700 15410 ) ( 20700 15300 )
+      NEW metal1 ( 21510 43410 ) ( 21600 43410 )
+      NEW metal1 ( 21600 43410 ) ( 21600 43200 )
+      NEW metal1 ( 12390 22990 ) ( 12600 22990 )
+      NEW metal1 ( 12600 22990 ) ( 12600 22950 )
+      NEW metal1 ( 19990 11790 ) ( 19800 11790 )
+      NEW metal1 ( 19800 11790 ) ( 19800 11700 )
+      NEW metal1 ( 14290 26610 ) ( 14400 26610 )
+      NEW metal1 ( 14400 26610 ) ( 14400 26550 )
+      NEW metal1 ( 19990 9810 ) ( 19800 9810 )
+      NEW metal1 ( 19800 9810 ) ( 19800 9900 )
+      NEW metal1 ( 19990 17390 ) ( 19800 17390 )
+      NEW metal1 ( 19800 17390 ) ( 19800 17550 )
+      NEW metal1 ( 31010 11790 ) ( 31050 11790 )
+      NEW metal1 ( 31050 11790 ) ( 31050 11700 )
+      NEW metal1 ( 31010 9810 ) ( 31050 9810 )
+      NEW metal1 ( 31050 9810 ) ( 31050 9900 )
+      NEW metal1 ( 21600 43200 ) via1
+      NEW metal1 ( 21600 50400 ) via1
+      NEW metal1 ( 0 50400 ) via1
+      NEW metal1 ( 20700 22950 ) via1
+      NEW metal2 ( 20700 22950 ) via2
+      NEW metal3 ( 20700 22950 ) via3
+      NEW metal3 ( 20700 42750 ) via3
+      NEW metal2 ( 21600 42750 ) via2
+      NEW metal1 ( 20700 21150 ) via1
+      NEW metal1 ( 20700 17550 ) via1
+      NEW metal1 ( 20700 15300 ) via1
+      NEW metal1 ( 20700 11700 ) via1
+      NEW metal1 ( 20700 10350 ) via1
+      NEW metal1 ( 13050 15300 ) via1
+      NEW metal1 ( 13050 9900 ) via1
+      NEW metal1 ( 13050 17550 ) via1
+      NEW metal1 ( 13050 21150 ) via1
+      NEW metal1 ( 13050 22950 ) via1
+      NEW metal1 ( 13050 27000 ) via1
+      NEW metal1 ( 30150 15300 ) via1
+      NEW metal2 ( 30150 15300 ) via2
+      NEW metal2 ( 20700 15300 ) via2
+      NEW metal1 ( 30150 11700 ) via1
+      NEW metal1 ( 30150 9900 ) via1 ;
+  - tc ( PIN tc ) ( $abc$813$blif$813$29 ZN )
+    + ROUTED metal3 ( 30600 60300 ) ( 47250 60300 )
+      NEW metal3 ( 47250 60750 ) ( 52650 60750 )
+      NEW metal2 ( 30600 36900 ) ( 30600 60300 )
+      NEW metal3 ( 47250 60300 ) ( 47250 60750 )
+      NEW metal3 ( 52700 60800 ) ( 52650 60800 )
+      NEW metal3 ( 52650 60800 ) ( 52650 60750 )
+      NEW metal1 ( 30830 37440 ) ( 30600 37440 )
+      NEW metal1 ( 30600 37440 ) ( 30600 36900 )
+      NEW metal1 ( 30600 36900 ) via1
+      NEW metal2 ( 30600 60300 ) via2 ;
+  - up_down ( PIN up_down ) ( $abc$813$blif$813$103 A ) ( $abc$813$blif$813$104 A1 ) ( $abc$813$blif$813$108 A ) ( $abc$813$blif$813$119 A ) ( $abc$813$blif$813$121 B2 ) ( $abc$813$blif$813$124 A ) ( $abc$813$blif$813$126 B2 ) ( $abc$813$blif$813$129 A ) ( $abc$813$blif$813$135 A ) ( $abc$813$blif$813$137 B2 ) ( $abc$813$blif$813$141 A1 ) ( $abc$813$blif$813$143 B2 ) ( $abc$813$blif$813$17 A2 ) ( $abc$813$blif$813$24 A2 ) ( $abc$813$blif$813$3 A ) ( $abc$813$blif$813$72 A ) ( $abc$813$blif$813$73 A1 ) ( $abc$813$blif$813$78 A ) ( $abc$813$blif$813$83 A ) ( $abc$813$blif$813$90 A ) ( $abc$813$blif$813$96 A1 ) ( $abc$813$blif$813$98 A ) ;
+  - $abc$813$new_n69 ( $abc$813$blif$813$0 ZN ) ( $abc$813$blif$813$59 A1 )
+    + ROUTED metal2 ( 37350 12600 ) ( 37800 12600 )
+      NEW metal2 ( 37800 9450 ) ( 37800 12600 )
+      NEW metal1 ( 37820 9400 ) ( 37800 9400 )
+      NEW metal1 ( 37800 9400 ) ( 37800 9450 )
+      NEW metal1 ( 37400 12380 ) ( 37350 12380 )
+      NEW metal1 ( 37350 12380 ) ( 37350 12600 )
+      NEW metal1 ( 37350 12600 ) via1
+      NEW metal1 ( 37800 9450 ) via1 ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[10] ( $abc$813$blif$813$1 A ) ( $auto$ff.cc:337:slice$198 QN )
+    + ROUTED metal1 ( 21150 12150 ) ( 22050 12150 )
+      NEW metal3 ( 19800 21600 ) ( 21150 21600 )
+      NEW metal3 ( 17550 35100 ) ( 19800 35100 )
+      NEW metal2 ( 17550 35100 ) ( 17550 37350 )
+      NEW metal2 ( 21150 12150 ) ( 21150 21600 )
+      NEW metal4 ( 19800 21600 ) ( 19800 35100 )
+      NEW metal1 ( 17730 37230 ) ( 17550 37230 )
+      NEW metal1 ( 17550 37230 ) ( 17550 37350 )
+      NEW metal1 ( 22250 11950 ) ( 22050 11950 )
+      NEW metal1 ( 22050 11950 ) ( 22050 12150 )
+      NEW metal1 ( 21150 12150 ) via1
+      NEW metal2 ( 21150 21600 ) via2
+      NEW metal3 ( 19800 21600 ) via3
+      NEW metal3 ( 19800 35100 ) via3
+      NEW metal2 ( 17550 35100 ) via2
+      NEW metal1 ( 17550 37350 ) via1 ;
+  - $abc$813$new_n70 ( $abc$813$blif$813$1 ZN ) ( $abc$813$blif$813$120 A ) ( $abc$813$blif$813$24 A1 ) ( $abc$813$blif$813$52 B2 )
+    + ROUTED metal1 ( 17550 29250 ) ( 18000 29250 )
+      NEW metal1 ( 18000 31950 ) ( 19350 31950 )
+      NEW metal1 ( 18000 37800 ) ( 23850 37800 )
+      NEW metal1 ( 18000 37350 ) ( 18000 37800 )
+      NEW metal1 ( 19350 31500 ) ( 19350 31950 )
+      NEW metal2 ( 18000 29250 ) ( 18000 31950 )
+      NEW metal2 ( 18900 31950 ) ( 18900 37800 )
+      NEW metal2 ( 23850 36900 ) ( 23850 37800 )
+      NEW metal1 ( 18060 37400 ) ( 18000 37400 )
+      NEW metal1 ( 18000 37400 ) ( 18000 37350 )
+      NEW metal1 ( 17360 29390 ) ( 17550 29390 )
+      NEW metal1 ( 17550 29390 ) ( 17550 29250 )
+      NEW metal1 ( 24180 37230 ) ( 23850 37230 )
+      NEW metal1 ( 23850 37230 ) ( 23850 36900 )
+      NEW metal1 ( 19270 31630 ) ( 19350 31630 )
+      NEW metal1 ( 19350 31630 ) ( 19350 31500 )
+      NEW metal1 ( 23850 36900 ) via1
+      NEW metal1 ( 23850 37800 ) via1
+      NEW metal1 ( 18900 31950 ) via1
+      NEW metal1 ( 18900 37800 ) via1
+      NEW metal1 ( 18000 29250 ) via1
+      NEW metal1 ( 18000 31950 ) via1 ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[14] ( $abc$813$blif$813$10 A ) ( $abc$813$blif$813$25 A2 ) ( $auto$ff.cc:337:slice$202 QN )
+    + ROUTED metal1 ( 33300 12600 ) ( 34650 12600 )
+      NEW metal1 ( 34650 13050 ) ( 37800 13050 )
+      NEW metal1 ( 33300 12150 ) ( 33300 12600 )
+      NEW metal1 ( 34650 12600 ) ( 34650 13050 )
+      NEW metal1 ( 37800 12600 ) ( 37800 13050 )
+      NEW metal1 ( 37870 12380 ) ( 37800 12380 )
+      NEW metal1 ( 37800 12380 ) ( 37800 12600 )
+      NEW metal1 ( 34850 12380 ) ( 34650 12380 )
+      NEW metal1 ( 34650 12380 ) ( 34650 12600 )
+      NEW metal1 ( 33270 11950 ) ( 33300 11950 )
+      NEW metal1 ( 33300 11950 ) ( 33300 12150 ) ;
+  - $abc$813$new_n79 ( $abc$813$blif$813$10 ZN ) ( $abc$813$blif$813$142 A ) ( $abc$813$blif$813$56 B2 )
+    + ROUTED metal1 ( 38250 12150 ) ( 38700 12150 )
+      NEW metal1 ( 39150 12600 ) ( 40050 12600 )
+      NEW metal2 ( 38250 9450 ) ( 38700 9450 )
+      NEW metal2 ( 38700 12600 ) ( 39150 12600 )
+      NEW metal2 ( 38700 9450 ) ( 38700 12600 )
+      NEW metal1 ( 38200 12200 ) ( 38250 12200 )
+      NEW metal1 ( 38250 12200 ) ( 38250 12150 )
+      NEW metal1 ( 40160 12590 ) ( 40050 12590 )
+      NEW metal1 ( 40050 12590 ) ( 40050 12600 )
+      NEW metal1 ( 38270 9230 ) ( 38250 9230 )
+      NEW metal1 ( 38250 9230 ) ( 38250 9450 )
+      NEW metal1 ( 39150 12600 ) via1
+      NEW metal1 ( 38700 12150 ) via1
+      NEW metal1 ( 38250 9450 ) via1 ;
+  - $abc$813$new_n130 ( $abc$813$blif$813$100 B1 ) ( $abc$813$blif$813$105 C1 ) ( $abc$813$blif$813$111 B1 ) ( $abc$813$blif$813$117 B1 ) ( $abc$813$blif$813$122 C1 ) ( $abc$813$blif$813$127 C1 ) ( $abc$813$blif$813$133 B1 ) ( $abc$813$blif$813$138 C1 ) ( $abc$813$blif$813$145 B1 ) ( $abc$813$blif$813$61 ZN ) ( $abc$813$blif$813$62 B2 ) ( $abc$813$blif$813$64 C1 ) ( $abc$813$blif$813$69 B1 ) ( $abc$813$blif$813$75 A2 ) ( $abc$813$blif$813$81 B1 ) ( $abc$813$blif$813$87 B1 ) ( $abc$813$blif$813$93 B1 ) ;
+  - $abc$813$new_n169 ( $abc$813$blif$813$100 ZN ) ( $abc$813$blif$813$101 A )
+    + ROUTED metal1 ( 35100 9000 ) ( 35550 9000 )
+      NEW metal2 ( 35100 9000 ) ( 35100 14850 )
+      NEW metal1 ( 35350 9160 ) ( 35550 9160 )
+      NEW metal1 ( 35550 9160 ) ( 35550 9000 )
+      NEW metal1 ( 35120 14830 ) ( 35100 14830 )
+      NEW metal1 ( 35100 14830 ) ( 35100 14850 )
+      NEW metal1 ( 35100 14850 ) via1
+      NEW metal1 ( 35100 9000 ) via1 ;
+  - $abc$813$new_n168 ( $abc$813$blif$813$101 B1 ) ( $abc$813$blif$813$99 ZN )
+    + ROUTED metal1 ( 34650 22500 ) ( 36900 22500 )
+      NEW metal1 ( 36900 22500 ) ( 36900 23400 )
+      NEW metal2 ( 34650 14850 ) ( 34650 22500 )
+      NEW metal1 ( 34740 14830 ) ( 34650 14830 )
+      NEW metal1 ( 34650 14830 ) ( 34650 14850 )
+      NEW metal1 ( 36870 23400 ) ( 36900 23400 )
+      NEW metal1 ( 34650 22500 ) via1
+      NEW metal1 ( 34650 14850 ) via1 ;
+  - $abc$813$new_n165 ( $abc$813$blif$813$101 B2 ) ( $abc$813$blif$813$96 ZN )
+    + ROUTED metal3 ( 34200 22950 ) ( 37800 22950 )
+      NEW metal2 ( 34200 14850 ) ( 34200 22950 )
+      NEW metal2 ( 37800 22950 ) ( 37800 23400 )
+      NEW metal1 ( 34090 14830 ) ( 34200 14830 )
+      NEW metal1 ( 34200 14830 ) ( 34200 14850 )
+      NEW metal1 ( 38010 23400 ) ( 37800 23400 )
+      NEW metal1 ( 37800 23400 ) via1
+      NEW metal2 ( 37800 22950 ) via2
+      NEW metal2 ( 34200 22950 ) via2
+      NEW metal1 ( 34200 14850 ) via1 ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$766 ( $abc$813$blif$813$101 ZN ) ( $auto$ff.cc:337:slice$194 D )
+    + ROUTED metal1 ( 27450 14850 ) ( 33300 14850 )
+      NEW metal1 ( 33300 15300 ) ( 34650 15300 )
+      NEW metal1 ( 33300 14850 ) ( 33300 15300 )
+      NEW metal1 ( 34600 15140 ) ( 34650 15140 )
+      NEW metal1 ( 34650 15140 ) ( 34650 15300 )
+      NEW metal1 ( 27560 14910 ) ( 27450 14910 )
+      NEW metal1 ( 27450 14910 ) ( 27450 14850 ) ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[7] ( $abc$813$blif$813$102 A ) ( $abc$813$blif$813$27 A4 ) ( $abc$813$blif$813$49 B1 ) ( $auto$ff.cc:337:slice$195 QN )
+    + ROUTED metal1 ( 22950 15750 ) ( 24300 15750 )
+      NEW metal1 ( 23850 26550 ) ( 24300 26550 )
+      NEW metal3 ( 24300 18000 ) ( 27900 18000 )
+      NEW metal1 ( 22950 15300 ) ( 22950 15750 )
+      NEW metal1 ( 23850 26100 ) ( 23850 26550 )
+      NEW metal2 ( 24300 15750 ) ( 24300 26550 )
+      NEW metal1 ( 24200 23790 ) ( 24300 23790 )
+      NEW metal1 ( 24300 23790 ) ( 24300 23850 )
+      NEW metal1 ( 28010 17980 ) ( 27900 17980 )
+      NEW metal1 ( 27900 17980 ) ( 27900 18000 )
+      NEW metal1 ( 23730 26030 ) ( 23850 26030 )
+      NEW metal1 ( 23850 26030 ) ( 23850 26100 )
+      NEW metal1 ( 23010 15250 ) ( 22950 15250 )
+      NEW metal1 ( 22950 15250 ) ( 22950 15300 )
+      NEW metal1 ( 24300 26550 ) via1
+      NEW metal1 ( 24300 23850 ) via1
+      NEW metal1 ( 27900 18000 ) via1
+      NEW metal2 ( 27900 18000 ) via2
+      NEW metal2 ( 24300 18000 ) via2
+      NEW metal1 ( 24300 15750 ) via1 ;
+  - $abc$813$new_n117 ( $abc$813$blif$813$102 B ) ( $abc$813$blif$813$48 ZN ) ( $abc$813$blif$813$49 B2 )
+    + ROUTED metal1 ( 23400 23400 ) ( 24300 23400 )
+      NEW metal1 ( 23400 25200 ) ( 39600 25200 )
+      NEW metal1 ( 22950 25650 ) ( 23400 25650 )
+      NEW metal1 ( 22950 25650 ) ( 22950 26100 )
+      NEW metal2 ( 23400 23400 ) ( 23400 25650 )
+      NEW metal2 ( 39600 25200 ) ( 39600 26550 )
+      NEW metal1 ( 24520 23300 ) ( 24300 23300 )
+      NEW metal1 ( 24300 23300 ) ( 24300 23400 )
+      NEW metal1 ( 39540 26340 ) ( 39600 26340 )
+      NEW metal1 ( 39600 26340 ) ( 39600 26550 )
+      NEW metal1 ( 23080 26030 ) ( 22950 26030 )
+      NEW metal1 ( 22950 26030 ) ( 22950 26100 )
+      NEW metal1 ( 23400 25650 ) via1
+      NEW metal1 ( 23400 23400 ) via1
+      NEW metal1 ( 39600 26550 ) via1
+      NEW metal1 ( 39600 25200 ) via1
+      NEW metal1 ( 23400 25200 ) via1 ;
+  - $abc$813$new_n171 ( $abc$813$blif$813$102 ZN ) ( $abc$813$blif$813$104 A2 )
+    + ROUTED metal1 ( 24750 23400 ) ( 25200 23400 )
+      NEW metal3 ( 25200 23400 ) ( 27000 23400 )
+      NEW metal1 ( 24930 23260 ) ( 24750 23260 )
+      NEW metal1 ( 24750 23260 ) ( 24750 23400 )
+      NEW metal1 ( 27140 23580 ) ( 27000 23580 )
+      NEW metal1 ( 27000 23580 ) ( 27000 23400 )
+      NEW metal1 ( 27000 23400 ) via1
+      NEW metal2 ( 27000 23400 ) via2
+      NEW metal2 ( 25200 23400 ) via2
+      NEW metal1 ( 25200 23400 ) via1 ;
+  - $abc$813$new_n103 ( $abc$813$blif$813$103 B2 ) ( $abc$813$blif$813$34 ZN ) ( $abc$813$blif$813$35 A2 ) ( $abc$813$blif$813$98 B1 )
+    + ROUTED metal1 ( 27450 25650 ) ( 28350 25650 )
+      NEW metal3 ( 27450 23400 ) ( 35100 23400 )
+      NEW metal1 ( 28350 25650 ) ( 28350 26100 )
+      NEW metal2 ( 27450 23400 ) ( 27450 25650 )
+      NEW metal2 ( 35100 22950 ) ( 35100 23400 )
+      NEW metal1 ( 27630 23580 ) ( 27450 23580 )
+      NEW metal1 ( 27450 23580 ) ( 27450 23400 )
+      NEW metal1 ( 32870 23400 ) ( 32850 23400 )
+      NEW metal1 ( 28390 26030 ) ( 28350 26030 )
+      NEW metal1 ( 28350 26030 ) ( 28350 26100 )
+      NEW metal1 ( 35500 23580 ) ( 35100 23580 )
+      NEW metal1 ( 35100 23580 ) ( 35100 22950 )
+      NEW metal1 ( 27450 25650 ) via1
+      NEW metal1 ( 27450 23400 ) via1
+      NEW metal1 ( 32850 23400 ) via1
+      NEW metal2 ( 32850 23400 ) via2
+      NEW metal2 ( 27450 23400 ) via2
+      NEW metal1 ( 35100 22950 ) via1
+      NEW metal2 ( 35100 23400 ) via2 ;
+  - $abc$813$new_n172 ( $abc$813$blif$813$103 ZN ) ( $abc$813$blif$813$104 B1 )
+    + ROUTED metal1 ( 27900 23400 ) ( 28350 23400 )
+      NEW metal1 ( 26100 23850 ) ( 27900 23850 )
+      NEW metal1 ( 26100 23400 ) ( 26100 23850 )
+      NEW metal1 ( 27900 23400 ) ( 27900 23850 )
+      NEW metal1 ( 28140 23270 ) ( 28350 23270 )
+      NEW metal1 ( 28350 23270 ) ( 28350 23400 )
+      NEW metal1 ( 26110 23580 ) ( 26100 23580 )
+      NEW metal1 ( 26100 23580 ) ( 26100 23400 ) ;
+  - $abc$813$new_n104 ( $abc$813$blif$813$104 B2 ) ( $abc$813$blif$813$108 B1 ) ( $abc$813$blif$813$109 B1 ) ( $abc$813$blif$813$114 B1 ) ( $abc$813$blif$813$35 ZN ) ( $abc$813$blif$813$36 A3 )
+    + ROUTED metal1 ( 25650 24300 ) ( 28800 24300 )
+      NEW metal1 ( 28800 26100 ) ( 29250 26100 )
+      NEW metal1 ( 28800 31050 ) ( 30150 31050 )
+      NEW metal1 ( 28350 34650 ) ( 28800 34650 )
+      NEW metal3 ( 25200 34200 ) ( 28800 34200 )
+      NEW metal1 ( 25650 23400 ) ( 25650 24300 )
+      NEW metal1 ( 30150 31050 ) ( 30150 31500 )
+      NEW metal2 ( 28800 24300 ) ( 28800 34650 )
+      NEW metal1 ( 25730 23580 ) ( 25650 23580 )
+      NEW metal1 ( 25650 23580 ) ( 25650 23400 )
+      NEW metal1 ( 30180 31630 ) ( 30150 31630 )
+      NEW metal1 ( 30150 31630 ) ( 30150 31500 )
+      NEW metal1 ( 28670 31630 ) ( 28800 31630 )
+      NEW metal1 ( 28800 31630 ) ( 28800 31500 )
+      NEW metal1 ( 25630 34780 ) ( 25200 34780 )
+      NEW metal1 ( 25200 34780 ) ( 25200 34200 )
+      NEW metal1 ( 29070 26240 ) ( 29250 26240 )
+      NEW metal1 ( 29250 26240 ) ( 29250 26100 )
+      NEW metal1 ( 28390 34780 ) ( 28350 34780 )
+      NEW metal1 ( 28350 34780 ) ( 28350 34650 )
+      NEW metal1 ( 28800 26100 ) via1
+      NEW metal1 ( 28800 24300 ) via1
+      NEW metal1 ( 28800 31500 ) via1
+      NEW metal1 ( 28800 31050 ) via1
+      NEW metal1 ( 28800 34650 ) via1
+      NEW metal1 ( 25200 34200 ) via1
+      NEW metal2 ( 25200 34200 ) via2
+      NEW metal2 ( 28800 34200 ) via2 ;
+  - $abc$813$new_n173 ( $abc$813$blif$813$104 ZN ) ( $abc$813$blif$813$105 B2 )
+    + ROUTED metal1 ( 24750 21150 ) ( 26550 21150 )
+      NEW metal1 ( 24750 20250 ) ( 24750 21150 )
+      NEW metal2 ( 26550 21150 ) ( 26550 23400 )
+      NEW metal1 ( 26650 23360 ) ( 26550 23360 )
+      NEW metal1 ( 26550 23360 ) ( 26550 23400 )
+      NEW metal1 ( 24930 20430 ) ( 24750 20430 )
+      NEW metal1 ( 24750 20430 ) ( 24750 20250 )
+      NEW metal1 ( 26550 21150 ) via1
+      NEW metal1 ( 26550 23400 ) via1 ;
+  - $abc$813$new_n128 ( $abc$813$blif$813$105 B1 ) ( $abc$813$blif$813$122 B1 ) ( $abc$813$blif$813$127 B1 ) ( $abc$813$blif$813$138 B1 ) ( $abc$813$blif$813$144 A1 ) ( $abc$813$blif$813$59 ZN ) ( $abc$813$blif$813$60 A ) ( $abc$813$blif$813$64 B1 ) ( $abc$813$blif$813$75 B2 ) ( $abc$813$blif$813$99 A1 )
+    + ROUTED metal1 ( 36900 12150 ) ( 37350 12150 )
+      NEW metal1 ( 9900 19800 ) ( 26100 19800 )
+      NEW metal1 ( 11700 29250 ) ( 12600 29250 )
+      NEW metal1 ( 9450 29700 ) ( 11700 29700 )
+      NEW metal1 ( 13050 35100 ) ( 17100 35100 )
+      NEW metal1 ( 11250 35550 ) ( 13050 35550 )
+      NEW metal3 ( 36450 12600 ) ( 36900 12600 )
+      NEW metal3 ( 26100 17550 ) ( 36450 17550 )
+      NEW metal3 ( 12150 29250 ) ( 18900 29250 )
+      NEW metal1 ( 9450 29250 ) ( 9450 29700 )
+      NEW metal1 ( 11250 34650 ) ( 11250 35550 )
+      NEW metal1 ( 11700 29250 ) ( 11700 29700 )
+      NEW metal1 ( 17100 34650 ) ( 17100 35100 )
+      NEW metal2 ( 9900 12600 ) ( 9900 19800 )
+      NEW metal2 ( 13050 29250 ) ( 13050 35550 )
+      NEW metal2 ( 18900 19800 ) ( 18900 29250 )
+      NEW metal2 ( 26100 17550 ) ( 26100 19800 )
+      NEW metal2 ( 36450 22500 ) ( 36450 22950 )
+      NEW metal2 ( 36900 12150 ) ( 36900 12600 )
+      NEW metal4 ( 36450 12600 ) ( 36450 22500 )
+      NEW metal1 ( 24540 20430 ) ( 24300 20430 )
+      NEW metal1 ( 24300 20430 ) ( 24300 19800 )
+      NEW metal1 ( 18840 26030 ) ( 18900 26030 )
+      NEW metal1 ( 18900 26030 ) ( 18900 26100 )
+      NEW metal1 ( 9340 29180 ) ( 9450 29180 )
+      NEW metal1 ( 9450 29180 ) ( 9450 29250 )
+      NEW metal1 ( 17320 34780 ) ( 17100 34780 )
+      NEW metal1 ( 17100 34780 ) ( 17100 34650 )
+      NEW metal1 ( 37020 17980 ) ( 36450 17980 )
+      NEW metal1 ( 36450 17980 ) ( 36450 17550 )
+      NEW metal1 ( 37250 12200 ) ( 37350 12200 )
+      NEW metal1 ( 37350 12200 ) ( 37350 12150 )
+      NEW metal1 ( 12410 29180 ) ( 12600 29180 )
+      NEW metal1 ( 12600 29180 ) ( 12600 29250 )
+      NEW metal1 ( 10100 12380 ) ( 9900 12380 )
+      NEW metal1 ( 9900 12380 ) ( 9900 12600 )
+      NEW metal1 ( 11290 34780 ) ( 11250 34780 )
+      NEW metal1 ( 11250 34780 ) ( 11250 34650 )
+      NEW metal1 ( 37020 23580 ) ( 36450 23580 )
+      NEW metal1 ( 36450 23580 ) ( 36450 22950 )
+      NEW metal1 ( 18900 26100 ) via1
+      NEW metal1 ( 18900 19800 ) via1
+      NEW metal1 ( 12150 29250 ) via1
+      NEW metal2 ( 12150 29250 ) via2
+      NEW metal2 ( 18900 29250 ) via2
+      NEW metal1 ( 13050 35550 ) via1
+      NEW metal2 ( 13050 29250 ) via2
+      NEW metal1 ( 13050 35100 ) via1
+      NEW metal1 ( 36450 17550 ) via1
+      NEW metal2 ( 36450 17550 ) via2
+      NEW metal2 ( 26100 17550 ) via2
+      NEW metal1 ( 26100 19800 ) via1
+      NEW metal1 ( 36450 22950 ) via1
+      NEW metal2 ( 36450 22500 ) via2
+      NEW metal3 ( 36450 22500 ) via3
+      NEW metal3 ( 36450 17550 ) via3
+      NEW metal1 ( 36900 12150 ) via1
+      NEW metal2 ( 36900 12600 ) via2
+      NEW metal3 ( 36450 12600 ) via3
+      NEW metal1 ( 9900 12600 ) via1
+      NEW metal1 ( 9900 19800 ) via1 ;
+  - $abc$813$new_n174 ( $abc$813$blif$813$105 ZN ) ( $abc$813$blif$813$106 A )
+    + ROUTED metal1 ( 24300 15300 ) ( 25200 15300 )
+      NEW metal1 ( 24300 14850 ) ( 24300 15300 )
+      NEW metal2 ( 25200 15300 ) ( 25200 20700 )
+      NEW metal1 ( 25160 20490 ) ( 25200 20490 )
+      NEW metal1 ( 25200 20490 ) ( 25200 20700 )
+      NEW metal1 ( 24190 14830 ) ( 24300 14830 )
+      NEW metal1 ( 24300 14830 ) ( 24300 14850 )
+      NEW metal1 ( 25200 15300 ) via1
+      NEW metal1 ( 25200 20700 ) via1 ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$764 ( $abc$813$blif$813$106 ZN ) ( $auto$ff.cc:337:slice$195 D )
+    + ROUTED metal1 ( 17550 14400 ) ( 23850 14400 )
+      NEW metal1 ( 17550 14400 ) ( 17550 14850 )
+      NEW metal1 ( 24520 15000 ) ( 23850 15000 )
+      NEW metal1 ( 23850 15000 ) ( 23850 14400 )
+      NEW metal1 ( 17680 14910 ) ( 17550 14910 )
+      NEW metal1 ( 17550 14910 ) ( 17550 14850 ) ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[8] ( $abc$813$blif$813$107 A ) ( $abc$813$blif$813$26 A1 ) ( $abc$813$blif$813$8 A ) ( $auto$ff.cc:337:slice$196 QN ) ;
+  - $abc$813$new_n118 ( $abc$813$blif$813$107 B ) ( $abc$813$blif$813$49 ZN ) ( $abc$813$blif$813$50 B2 )
+    + ROUTED metal1 ( 22950 26550 ) ( 23400 26550 )
+      NEW metal1 ( 18000 39600 ) ( 21150 39600 )
+      NEW metal1 ( 21150 40050 ) ( 22950 40050 )
+      NEW metal1 ( 18000 39600 ) ( 18000 40500 )
+      NEW metal1 ( 21150 39600 ) ( 21150 40050 )
+      NEW metal1 ( 23400 26100 ) ( 23400 26550 )
+      NEW metal2 ( 22950 26550 ) ( 22950 40050 )
+      NEW metal1 ( 23000 40100 ) ( 22950 40100 )
+      NEW metal1 ( 22950 40100 ) ( 22950 40050 )
+      NEW metal1 ( 23610 26070 ) ( 23400 26070 )
+      NEW metal1 ( 23400 26070 ) ( 23400 26100 )
+      NEW metal1 ( 18130 40380 ) ( 18000 40380 )
+      NEW metal1 ( 18000 40380 ) ( 18000 40500 )
+      NEW metal1 ( 22950 26550 ) via1
+      NEW metal1 ( 22950 40050 ) via1 ;
+  - $abc$813$new_n176 ( $abc$813$blif$813$107 ZN ) ( $abc$813$blif$813$110 B1 )
+    + ROUTED metal1 ( 23400 40050 ) ( 24300 40050 )
+      NEW metal2 ( 24300 34650 ) ( 24300 40050 )
+      NEW metal1 ( 23410 40060 ) ( 23400 40060 )
+      NEW metal1 ( 23400 40060 ) ( 23400 40050 )
+      NEW metal1 ( 24110 34780 ) ( 24300 34780 )
+      NEW metal1 ( 24300 34780 ) ( 24300 34650 )
+      NEW metal1 ( 24300 34650 ) via1
+      NEW metal1 ( 24300 40050 ) via1 ;
+  - $abc$813$new_n177 ( $abc$813$blif$813$108 ZN ) ( $abc$813$blif$813$109 A )
+    + ROUTED metal1 ( 29250 31950 ) ( 30150 31950 )
+      NEW metal1 ( 29250 31500 ) ( 29250 31950 )
+      NEW metal1 ( 30040 31940 ) ( 30150 31940 )
+      NEW metal1 ( 30150 31940 ) ( 30150 31950 )
+      NEW metal1 ( 29040 31630 ) ( 29250 31630 )
+      NEW metal1 ( 29250 31630 ) ( 29250 31500 ) ;
+  - $abc$813$new_n178 ( $abc$813$blif$813$109 ZN ) ( $abc$813$blif$813$110 A )
+    + ROUTED metal3 ( 23850 33750 ) ( 28350 33750 )
+      NEW metal2 ( 23850 33750 ) ( 23850 34200 )
+      NEW metal2 ( 28350 31500 ) ( 28350 33750 )
+      NEW metal1 ( 28550 31670 ) ( 28350 31670 )
+      NEW metal1 ( 28350 31670 ) ( 28350 31500 )
+      NEW metal1 ( 24480 34780 ) ( 23850 34780 )
+      NEW metal1 ( 23850 34780 ) ( 23850 34200 )
+      NEW metal1 ( 23850 34200 ) via1
+      NEW metal2 ( 23850 33750 ) via2
+      NEW metal2 ( 28350 33750 ) via2
+      NEW metal1 ( 28350 31500 ) via1 ;
+  - $abc$813$new_n80 ( $abc$813$blif$813$11 ZN ) ( $abc$813$blif$813$44 A )
+    + ROUTED metal1 ( 30600 20700 ) ( 31500 20700 )
+      NEW metal1 ( 30600 20250 ) ( 30600 20700 )
+      NEW metal1 ( 31360 20600 ) ( 31500 20600 )
+      NEW metal1 ( 31500 20600 ) ( 31500 20700 )
+      NEW metal1 ( 30560 20430 ) ( 30600 20430 )
+      NEW metal1 ( 30600 20430 ) ( 30600 20250 ) ;
+  - $abc$813$new_n72 ( $abc$813$blif$813$110 B2 ) ( $abc$813$blif$813$115 A1 ) ( $abc$813$blif$813$116 B2 ) ( $abc$813$blif$813$132 B2 ) ( $abc$813$blif$813$3 ZN ) ( $abc$813$blif$813$58 S ) ( $abc$813$blif$813$67 A1 ) ( $abc$813$blif$813$68 B2 ) ( $abc$813$blif$813$80 B2 ) ( $abc$813$blif$813$86 B2 ) ( $abc$813$blif$813$92 B2 ) ;
+  - $abc$813$new_n179 ( $abc$813$blif$813$110 ZN ) ( $abc$813$blif$813$112 B1 )
+    + ROUTED metal3 ( 22500 34650 ) ( 23850 34650 )
+      NEW metal1 ( 23990 34740 ) ( 23850 34740 )
+      NEW metal1 ( 23850 34740 ) ( 23850 34650 )
+      NEW metal1 ( 22580 34780 ) ( 22500 34780 )
+      NEW metal1 ( 22500 34780 ) ( 22500 34650 )
+      NEW metal1 ( 22500 34650 ) via1
+      NEW metal2 ( 22500 34650 ) via2
+      NEW metal2 ( 23850 34650 ) via2
+      NEW metal1 ( 23850 34650 ) via1 ;
+  - $abc$813$new_n180 ( $abc$813$blif$813$111 ZN ) ( $abc$813$blif$813$112 A )
+    + ROUTED metal1 ( 30600 31950 ) ( 31950 31950 )
+      NEW metal1 ( 24750 32400 ) ( 30600 32400 )
+      NEW metal1 ( 22500 32850 ) ( 24750 32850 )
+      NEW metal1 ( 22500 34200 ) ( 22950 34200 )
+      NEW metal1 ( 22950 34200 ) ( 22950 34650 )
+      NEW metal1 ( 24750 32400 ) ( 24750 32850 )
+      NEW metal1 ( 30600 31950 ) ( 30600 32400 )
+      NEW metal1 ( 31950 31500 ) ( 31950 31950 )
+      NEW metal2 ( 22500 32850 ) ( 22500 34200 )
+      NEW metal1 ( 31930 31560 ) ( 31950 31560 )
+      NEW metal1 ( 31950 31560 ) ( 31950 31500 )
+      NEW metal1 ( 22960 34780 ) ( 22950 34780 )
+      NEW metal1 ( 22950 34780 ) ( 22950 34650 )
+      NEW metal1 ( 22500 34200 ) via1
+      NEW metal1 ( 22500 32850 ) via1 ;
+  - $abc$813$new_n129 ( $abc$813$blif$813$112 B2 ) ( $abc$813$blif$813$118 B2 ) ( $abc$813$blif$813$134 B2 ) ( $abc$813$blif$813$60 ZN ) ( $abc$813$blif$813$63 B1 ) ( $abc$813$blif$813$70 B2 ) ( $abc$813$blif$813$82 B2 ) ( $abc$813$blif$813$88 B2 ) ( $abc$813$blif$813$94 B2 ) ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$762 ( $abc$813$blif$813$112 ZN ) ( $auto$ff.cc:337:slice$196 D )
+    + ROUTED metal1 ( 18450 42750 ) ( 22050 42750 )
+      NEW metal2 ( 22050 34200 ) ( 22050 42750 )
+      NEW metal1 ( 22440 34470 ) ( 22050 34470 )
+      NEW metal1 ( 22050 34470 ) ( 22050 34200 )
+      NEW metal1 ( 18440 42910 ) ( 18450 42910 )
+      NEW metal1 ( 18450 42910 ) ( 18450 42750 )
+      NEW metal1 ( 22050 42750 ) via1
+      NEW metal1 ( 22050 34200 ) via1 ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[9] ( $abc$813$blif$813$113 A ) ( $abc$813$blif$813$23 A1 ) ( $abc$813$blif$813$51 B2 ) ( $auto$ff.cc:337:slice$197 QN )
+    + ROUTED metal1 ( 14850 22950 ) ( 15750 22950 )
+      NEW metal1 ( 12150 31950 ) ( 13050 31950 )
+      NEW metal1 ( 24300 31950 ) ( 24750 31950 )
+      NEW metal3 ( 12150 31950 ) ( 24750 31950 )
+      NEW metal1 ( 24300 31500 ) ( 24300 31950 )
+      NEW metal2 ( 15750 22950 ) ( 15750 31950 )
+      NEW metal2 ( 17550 31500 ) ( 17550 31950 )
+      NEW metal1 ( 13110 31730 ) ( 13050 31730 )
+      NEW metal1 ( 13050 31730 ) ( 13050 31950 )
+      NEW metal1 ( 24480 31630 ) ( 24300 31630 )
+      NEW metal1 ( 24300 31630 ) ( 24300 31500 )
+      NEW metal1 ( 17760 31630 ) ( 17550 31630 )
+      NEW metal1 ( 17550 31630 ) ( 17550 31500 )
+      NEW metal1 ( 14650 23150 ) ( 14850 23150 )
+      NEW metal1 ( 14850 23150 ) ( 14850 22950 )
+      NEW metal1 ( 17550 31500 ) via1
+      NEW metal2 ( 17550 31950 ) via2
+      NEW metal2 ( 12150 31950 ) via2
+      NEW metal1 ( 12150 31950 ) via1
+      NEW metal1 ( 24750 31950 ) via1
+      NEW metal2 ( 24750 31950 ) via2
+      NEW metal1 ( 15750 22950 ) via1
+      NEW metal2 ( 15750 31950 ) via2 ;
+  - $abc$813$new_n119 ( $abc$813$blif$813$113 B ) ( $abc$813$blif$813$50 ZN ) ( $abc$813$blif$813$51 B1 ) ;
+  - $abc$813$new_n182 ( $abc$813$blif$813$113 Z ) ( $abc$813$blif$813$116 B1 )
+    + ROUTED metal1 ( 13950 31500 ) ( 14850 31500 )
+      NEW metal2 ( 14850 34650 ) ( 15300 34650 )
+      NEW metal2 ( 14850 31500 ) ( 14850 34650 )
+      NEW metal1 ( 13880 31660 ) ( 13950 31660 )
+      NEW metal1 ( 13950 31660 ) ( 13950 31500 )
+      NEW metal1 ( 15370 34780 ) ( 15300 34780 )
+      NEW metal1 ( 15300 34780 ) ( 15300 34650 )
+      NEW metal1 ( 15300 34650 ) via1
+      NEW metal1 ( 14850 31500 ) via1 ;
+  - $abc$813$new_n183 ( $abc$813$blif$813$114 ZN ) ( $abc$813$blif$813$115 A3 )
+    + ROUTED metal1 ( 20250 35100 ) ( 25650 35100 )
+      NEW metal1 ( 20250 34650 ) ( 20250 35100 )
+      NEW metal1 ( 25650 34650 ) ( 25650 35100 )
+      NEW metal1 ( 25510 34740 ) ( 25650 34740 )
+      NEW metal1 ( 25650 34740 ) ( 25650 34650 )
+      NEW metal1 ( 20400 34780 ) ( 20250 34780 )
+      NEW metal1 ( 20250 34780 ) ( 20250 34650 ) ;
+  - $abc$813$new_n105 ( $abc$813$blif$813$115 A2 ) ( $abc$813$blif$813$119 B2 ) ( $abc$813$blif$813$36 ZN ) ( $abc$813$blif$813$37 A2 )
+    + ROUTED metal1 ( 21150 31500 ) ( 21600 31500 )
+      NEW metal2 ( 20700 31500 ) ( 21150 31500 )
+      NEW metal3 ( 20700 30150 ) ( 29250 30150 )
+      NEW metal2 ( 20700 30150 ) ( 20700 34650 )
+      NEW metal2 ( 24750 29250 ) ( 24750 30150 )
+      NEW metal2 ( 29250 30150 ) ( 29250 34650 )
+      NEW metal1 ( 20790 34780 ) ( 20700 34780 )
+      NEW metal1 ( 20700 34780 ) ( 20700 34650 )
+      NEW metal1 ( 21550 31630 ) ( 21600 31630 )
+      NEW metal1 ( 21600 31630 ) ( 21600 31500 )
+      NEW metal1 ( 29070 34600 ) ( 29250 34600 )
+      NEW metal1 ( 29250 34600 ) ( 29250 34650 )
+      NEW metal1 ( 24590 29180 ) ( 24750 29180 )
+      NEW metal1 ( 24750 29180 ) ( 24750 29250 )
+      NEW metal1 ( 21150 31500 ) via1
+      NEW metal1 ( 20700 34650 ) via1
+      NEW metal1 ( 24750 29250 ) via1
+      NEW metal2 ( 24750 30150 ) via2
+      NEW metal2 ( 20700 30150 ) via2
+      NEW metal1 ( 29250 34650 ) via1
+      NEW metal2 ( 29250 30150 ) via2 ;
+  - $abc$813$new_n184 ( $abc$813$blif$813$115 ZN ) ( $abc$813$blif$813$116 A )
+    + ROUTED metal3 ( 15750 34650 ) ( 21150 34650 )
+      NEW metal1 ( 21100 34850 ) ( 21150 34850 )
+      NEW metal1 ( 21150 34850 ) ( 21150 34650 )
+      NEW metal1 ( 15740 34780 ) ( 15750 34780 )
+      NEW metal1 ( 15750 34780 ) ( 15750 34650 )
+      NEW metal1 ( 15750 34650 ) via1
+      NEW metal2 ( 15750 34650 ) via2
+      NEW metal2 ( 21150 34650 ) via2
+      NEW metal1 ( 21150 34650 ) via1 ;
+  - $abc$813$new_n185 ( $abc$813$blif$813$116 ZN ) ( $abc$813$blif$813$118 B1 )
+    + ROUTED metal1 ( 10800 34200 ) ( 14850 34200 )
+      NEW metal3 ( 9450 40500 ) ( 10800 40500 )
+      NEW metal2 ( 10800 34200 ) ( 10800 40500 )
+      NEW metal1 ( 15250 34740 ) ( 14850 34740 )
+      NEW metal1 ( 14850 34740 ) ( 14850 34200 )
+      NEW metal1 ( 9660 40380 ) ( 9450 40380 )
+      NEW metal1 ( 9450 40380 ) ( 9450 40500 )
+      NEW metal1 ( 9450 40500 ) via1
+      NEW metal2 ( 9450 40500 ) via2
+      NEW metal2 ( 10800 40500 ) via2
+      NEW metal1 ( 10800 34200 ) via1 ;
+  - $abc$813$new_n186 ( $abc$813$blif$813$117 ZN ) ( $abc$813$blif$813$118 A )
+    + ROUTED metal1 ( 9000 40950 ) ( 9900 40950 )
+      NEW metal1 ( 9900 40500 ) ( 9900 40950 )
+      NEW metal2 ( 9000 40950 ) ( 9000 42750 )
+      NEW metal1 ( 9130 42760 ) ( 9000 42760 )
+      NEW metal1 ( 9000 42760 ) ( 9000 42750 )
+      NEW metal1 ( 10040 40380 ) ( 9900 40380 )
+      NEW metal1 ( 9900 40380 ) ( 9900 40500 )
+      NEW metal1 ( 9000 40950 ) via1
+      NEW metal1 ( 9000 42750 ) via1 ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$760 ( $abc$813$blif$813$118 ZN ) ( $auto$ff.cc:337:slice$197 D )
+    + ROUTED metal2 ( 9450 23400 ) ( 9450 40050 )
+      NEW metal1 ( 9520 40070 ) ( 9450 40070 )
+      NEW metal1 ( 9450 40070 ) ( 9450 40050 )
+      NEW metal1 ( 9320 23500 ) ( 9450 23500 )
+      NEW metal1 ( 9450 23500 ) ( 9450 23400 )
+      NEW metal1 ( 9450 23400 ) via1
+      NEW metal1 ( 9450 40050 ) via1 ;
+  - $abc$813$new_n188 ( $abc$813$blif$813$119 ZN ) ( $abc$813$blif$813$121 A2 )
+    + ROUTED metal1 ( 20250 30150 ) ( 22050 30150 )
+      NEW metal1 ( 20250 29250 ) ( 20250 30150 )
+      NEW metal2 ( 22050 30150 ) ( 22050 31950 )
+      NEW metal1 ( 22060 31940 ) ( 22050 31940 )
+      NEW metal1 ( 22050 31940 ) ( 22050 31950 )
+      NEW metal1 ( 20300 29180 ) ( 20250 29180 )
+      NEW metal1 ( 20250 29180 ) ( 20250 29250 )
+      NEW metal1 ( 22050 30150 ) via1
+      NEW metal1 ( 22050 31950 ) via1 ;
+  - $abc$813$new_n81 ( $abc$813$blif$813$12 ZN ) ( $abc$813$blif$813$46 A )
+    + ROUTED metal1 ( 34650 25650 ) ( 35550 25650 )
+      NEW metal1 ( 34650 25650 ) ( 34650 26100 )
+      NEW metal1 ( 35550 25650 ) ( 35550 26100 )
+      NEW metal1 ( 35540 26200 ) ( 35550 26200 )
+      NEW metal1 ( 35550 26200 ) ( 35550 26100 )
+      NEW metal1 ( 34740 26030 ) ( 34650 26030 )
+      NEW metal1 ( 34650 26030 ) ( 34650 26100 ) ;
+  - $abc$813$new_n120 ( $abc$813$blif$813$120 B ) ( $abc$813$blif$813$51 ZN ) ( $abc$813$blif$813$52 B1 )
+    + ROUTED metal1 ( 17100 28800 ) ( 17550 28800 )
+      NEW metal1 ( 17100 30600 ) ( 18450 30600 )
+      NEW metal1 ( 18450 31050 ) ( 19800 31050 )
+      NEW metal1 ( 18450 30600 ) ( 18450 31500 )
+      NEW metal1 ( 19800 31050 ) ( 19800 31500 )
+      NEW metal2 ( 17100 28800 ) ( 17100 30600 )
+      NEW metal1 ( 17680 28900 ) ( 17550 28900 )
+      NEW metal1 ( 17550 28900 ) ( 17550 28800 )
+      NEW metal1 ( 18290 31670 ) ( 18450 31670 )
+      NEW metal1 ( 18450 31670 ) ( 18450 31500 )
+      NEW metal1 ( 19920 31630 ) ( 19800 31630 )
+      NEW metal1 ( 19800 31630 ) ( 19800 31500 )
+      NEW metal1 ( 17100 30600 ) via1
+      NEW metal1 ( 17100 28800 ) via1 ;
+  - $abc$813$new_n189 ( $abc$813$blif$813$120 ZN ) ( $abc$813$blif$813$121 B1 )
+    + ROUTED metal1 ( 18000 28800 ) ( 18450 28800 )
+      NEW metal1 ( 18450 29700 ) ( 19350 29700 )
+      NEW metal1 ( 18450 28800 ) ( 18450 29700 )
+      NEW metal1 ( 19350 29250 ) ( 19350 29700 )
+      NEW metal1 ( 18090 28860 ) ( 18000 28860 )
+      NEW metal1 ( 18000 28860 ) ( 18000 28800 )
+      NEW metal1 ( 19270 29180 ) ( 19350 29180 )
+      NEW metal1 ( 19350 29180 ) ( 19350 29250 ) ;
+  - $abc$813$new_n106 ( $abc$813$blif$813$121 A1 ) ( $abc$813$blif$813$124 B2 ) ( $abc$813$blif$813$37 ZN ) ( $abc$813$blif$813$38 A2 )
+    + ROUTED metal1 ( 27000 29250 ) ( 27450 29250 )
+      NEW metal3 ( 19800 29250 ) ( 27000 29250 )
+      NEW metal2 ( 25200 28800 ) ( 25200 29250 )
+      NEW metal2 ( 27000 26100 ) ( 27000 29250 )
+      NEW metal1 ( 19920 29180 ) ( 19800 29180 )
+      NEW metal1 ( 19800 29180 ) ( 19800 29250 )
+      NEW metal1 ( 27250 29180 ) ( 27450 29180 )
+      NEW metal1 ( 27450 29180 ) ( 27450 29250 )
+      NEW metal1 ( 25270 28960 ) ( 25200 28960 )
+      NEW metal1 ( 25200 28960 ) ( 25200 28800 )
+      NEW metal1 ( 26870 26030 ) ( 27000 26030 )
+      NEW metal1 ( 27000 26030 ) ( 27000 26100 )
+      NEW metal1 ( 25200 28800 ) via1
+      NEW metal2 ( 25200 29250 ) via2
+      NEW metal2 ( 19800 29250 ) via2
+      NEW metal1 ( 19800 29250 ) via1
+      NEW metal1 ( 27000 29250 ) via1
+      NEW metal2 ( 27000 29250 ) via2
+      NEW metal1 ( 27000 26100 ) via1 ;
+  - $abc$813$new_n190 ( $abc$813$blif$813$121 ZN ) ( $abc$813$blif$813$122 B2 )
+    + ROUTED metal1 ( 19350 28800 ) ( 19800 28800 )
+      NEW metal2 ( 19350 26100 ) ( 19350 28800 )
+      NEW metal1 ( 19810 28960 ) ( 19800 28960 )
+      NEW metal1 ( 19800 28960 ) ( 19800 28800 )
+      NEW metal1 ( 19230 26030 ) ( 19350 26030 )
+      NEW metal1 ( 19350 26030 ) ( 19350 26100 )
+      NEW metal1 ( 19350 26100 ) via1
+      NEW metal1 ( 19350 28800 ) via1 ;
+  - $abc$813$new_n191 ( $abc$813$blif$813$122 ZN ) ( $abc$813$blif$813$123 A )
+    + ROUTED metal1 ( 17550 25650 ) ( 18900 25650 )
+      NEW metal1 ( 17100 31050 ) ( 17550 31050 )
+      NEW metal1 ( 17100 31050 ) ( 17100 31500 )
+      NEW metal2 ( 17550 25650 ) ( 17550 31050 )
+      NEW metal1 ( 19460 26090 ) ( 18900 26090 )
+      NEW metal1 ( 18900 26090 ) ( 18900 25650 )
+      NEW metal1 ( 16970 31630 ) ( 17100 31630 )
+      NEW metal1 ( 17100 31630 ) ( 17100 31500 )
+      NEW metal1 ( 17550 31050 ) via1
+      NEW metal1 ( 17550 25650 ) via1 ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$758 ( $abc$813$blif$813$123 ZN ) ( $auto$ff.cc:337:slice$198 D )
+    + ROUTED metal1 ( 17100 12150 ) ( 18450 12150 )
+      NEW metal3 ( 17100 31050 ) ( 18450 31050 )
+      NEW metal2 ( 17100 31050 ) ( 17100 31950 )
+      NEW metal2 ( 18450 12150 ) ( 18450 31050 )
+      NEW metal1 ( 17300 31800 ) ( 17100 31800 )
+      NEW metal1 ( 17100 31800 ) ( 17100 31950 )
+      NEW metal1 ( 16920 12300 ) ( 17100 12300 )
+      NEW metal1 ( 17100 12300 ) ( 17100 12150 )
+      NEW metal1 ( 18450 12150 ) via1
+      NEW metal2 ( 18450 31050 ) via2
+      NEW metal2 ( 17100 31050 ) via2
+      NEW metal1 ( 17100 31950 ) via1 ;
+  - $abc$813$new_n193 ( $abc$813$blif$813$124 ZN ) ( $abc$813$blif$813$126 A2 )
+    + ROUTED metal1 ( 26100 26550 ) ( 27900 26550 )
+      NEW metal1 ( 26100 26100 ) ( 26100 26550 )
+      NEW metal2 ( 27900 26550 ) ( 27900 28800 )
+      NEW metal1 ( 27760 28870 ) ( 27900 28870 )
+      NEW metal1 ( 27900 28870 ) ( 27900 28800 )
+      NEW metal1 ( 26000 26030 ) ( 26100 26030 )
+      NEW metal1 ( 26100 26030 ) ( 26100 26100 )
+      NEW metal1 ( 27900 26550 ) via1
+      NEW metal1 ( 27900 28800 ) via1 ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[11] ( $abc$813$blif$813$125 A ) ( $abc$813$blif$813$26 A3 ) ( $abc$813$blif$813$53 B2 ) ( $auto$ff.cc:337:slice$199 QN )
+    + ROUTED metal1 ( 21600 25650 ) ( 22500 25650 )
+      NEW metal1 ( 16650 27000 ) ( 22500 27000 )
+      NEW metal1 ( 22050 29250 ) ( 22500 29250 )
+      NEW metal1 ( 20700 29700 ) ( 22050 29700 )
+      NEW metal1 ( 16650 26550 ) ( 16650 27000 )
+      NEW metal1 ( 20700 29250 ) ( 20700 29700 )
+      NEW metal1 ( 22050 29250 ) ( 22050 29700 )
+      NEW metal2 ( 22500 25650 ) ( 22500 29250 )
+      NEW metal1 ( 21540 25820 ) ( 21600 25820 )
+      NEW metal1 ( 21600 25820 ) ( 21600 25650 )
+      NEW metal1 ( 22690 29180 ) ( 22500 29180 )
+      NEW metal1 ( 22500 29180 ) ( 22500 29250 )
+      NEW metal1 ( 20800 29180 ) ( 20700 29180 )
+      NEW metal1 ( 20700 29180 ) ( 20700 29250 )
+      NEW metal1 ( 16550 26450 ) ( 16650 26450 )
+      NEW metal1 ( 16650 26450 ) ( 16650 26550 )
+      NEW metal1 ( 22500 29250 ) via1
+      NEW metal1 ( 22500 25650 ) via1
+      NEW metal1 ( 22500 27000 ) via1 ;
+  - $abc$813$new_n121 ( $abc$813$blif$813$125 B ) ( $abc$813$blif$813$52 ZN ) ( $abc$813$blif$813$53 B1 ) ;
+  - $abc$813$new_n194 ( $abc$813$blif$813$125 ZN ) ( $abc$813$blif$813$126 B1 )
+    + ROUTED metal3 ( 22050 26550 ) ( 24750 26550 )
+      NEW metal2 ( 24750 26100 ) ( 24750 26550 )
+      NEW metal1 ( 22270 26350 ) ( 22050 26350 )
+      NEW metal1 ( 22050 26350 ) ( 22050 26550 )
+      NEW metal1 ( 24970 26030 ) ( 24750 26030 )
+      NEW metal1 ( 24750 26030 ) ( 24750 26100 )
+      NEW metal1 ( 24750 26100 ) via1
+      NEW metal2 ( 24750 26550 ) via2
+      NEW metal2 ( 22050 26550 ) via2
+      NEW metal1 ( 22050 26550 ) via1 ;
+  - $abc$813$new_n107 ( $abc$813$blif$813$126 A1 ) ( $abc$813$blif$813$129 B2 ) ( $abc$813$blif$813$38 ZN ) ( $abc$813$blif$813$39 A2 ) ;
+  - $abc$813$new_n195 ( $abc$813$blif$813$126 ZN ) ( $abc$813$blif$813$127 B2 )
+    + ROUTED metal1 ( 25200 26100 ) ( 25650 26100 )
+      NEW metal1 ( 9000 27900 ) ( 25200 27900 )
+      NEW metal1 ( 9000 28800 ) ( 9450 28800 )
+      NEW metal2 ( 9000 27900 ) ( 9000 28800 )
+      NEW metal2 ( 25200 26100 ) ( 25200 27900 )
+      NEW metal1 ( 25510 26240 ) ( 25650 26240 )
+      NEW metal1 ( 25650 26240 ) ( 25650 26100 )
+      NEW metal1 ( 9730 29180 ) ( 9450 29180 )
+      NEW metal1 ( 9450 29180 ) ( 9450 28800 )
+      NEW metal1 ( 9000 28800 ) via1
+      NEW metal1 ( 9000 27900 ) via1
+      NEW metal1 ( 25200 27900 ) via1
+      NEW metal1 ( 25200 26100 ) via1 ;
+  - $abc$813$new_n196 ( $abc$813$blif$813$127 ZN ) ( $abc$813$blif$813$128 A )
+    + ROUTED metal1 ( 10350 28800 ) ( 11250 28800 )
+      NEW metal1 ( 9900 29250 ) ( 10350 29250 )
+      NEW metal1 ( 10350 28800 ) ( 10350 29250 )
+      NEW metal1 ( 11250 28800 ) ( 11250 29250 )
+      NEW metal1 ( 9960 29110 ) ( 9900 29110 )
+      NEW metal1 ( 9900 29110 ) ( 9900 29250 )
+      NEW metal1 ( 11270 29180 ) ( 11250 29180 )
+      NEW metal1 ( 11250 29180 ) ( 11250 29250 ) ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$756 ( $abc$813$blif$813$128 ZN ) ( $auto$ff.cc:337:slice$199 D )
+    + ROUTED metal1 ( 11250 26100 ) ( 11700 26100 )
+      NEW metal2 ( 11700 26100 ) ( 11700 28800 )
+      NEW metal1 ( 11600 29000 ) ( 11700 29000 )
+      NEW metal1 ( 11700 29000 ) ( 11700 28800 )
+      NEW metal1 ( 11220 26110 ) ( 11250 26110 )
+      NEW metal1 ( 11250 26110 ) ( 11250 26100 )
+      NEW metal1 ( 11700 26100 ) via1
+      NEW metal1 ( 11700 28800 ) via1 ;
+  - $abc$813$new_n198 ( $abc$813$blif$813$129 ZN ) ( $abc$813$blif$813$130 A2 )
+    + ROUTED metal1 ( 35550 15300 ) ( 37350 15300 )
+      NEW metal1 ( 37350 14850 ) ( 37350 15300 )
+      NEW metal2 ( 35550 15300 ) ( 35550 17550 )
+      NEW metal1 ( 35360 17670 ) ( 35550 17670 )
+      NEW metal1 ( 35550 17670 ) ( 35550 17550 )
+      NEW metal1 ( 37130 14830 ) ( 37350 14830 )
+      NEW metal1 ( 37350 14830 ) ( 37350 14850 )
+      NEW metal1 ( 35550 15300 ) via1
+      NEW metal1 ( 35550 17550 ) via1 ;
+  - $abc$813$new_n82 ( $abc$813$blif$813$13 ZN ) ( $abc$813$blif$813$52 A )
+    + ROUTED metal1 ( 20250 31950 ) ( 21150 31950 )
+      NEW metal1 ( 20250 31500 ) ( 20250 31950 )
+      NEW metal1 ( 21100 31800 ) ( 21150 31800 )
+      NEW metal1 ( 21150 31800 ) ( 21150 31950 )
+      NEW metal1 ( 20300 31630 ) ( 20250 31630 )
+      NEW metal1 ( 20250 31630 ) ( 20250 31500 ) ;
+  - $abc$813$new_n108 ( $abc$813$blif$813$130 A1 ) ( $abc$813$blif$813$135 B2 ) ( $abc$813$blif$813$39 ZN ) ( $abc$813$blif$813$40 A2 )
+    + ROUTED metal1 ( 37800 14400 ) ( 39150 14400 )
+      NEW metal1 ( 37350 18000 ) ( 37800 18000 )
+      NEW metal1 ( 37800 18450 ) ( 39600 18450 )
+      NEW metal1 ( 37800 14400 ) ( 37800 14850 )
+      NEW metal1 ( 37800 18000 ) ( 37800 18450 )
+      NEW metal1 ( 39150 14400 ) ( 39150 14850 )
+      NEW metal1 ( 39600 18000 ) ( 39600 18450 )
+      NEW metal2 ( 37800 14850 ) ( 37800 18000 )
+      NEW metal1 ( 37780 14830 ) ( 37800 14830 )
+      NEW metal1 ( 37800 14830 ) ( 37800 14850 )
+      NEW metal1 ( 37510 17980 ) ( 37350 17980 )
+      NEW metal1 ( 37350 17980 ) ( 37350 18000 )
+      NEW metal1 ( 39330 15040 ) ( 39150 15040 )
+      NEW metal1 ( 39150 15040 ) ( 39150 14850 )
+      NEW metal1 ( 39410 17980 ) ( 39600 17980 )
+      NEW metal1 ( 39600 17980 ) ( 39600 18000 )
+      NEW metal1 ( 37800 18000 ) via1
+      NEW metal1 ( 37800 14850 ) via1 ;
+  - $abc$813$new_n199 ( $abc$813$blif$813$130 ZN ) ( $abc$813$blif$813$132 A )
+    + ROUTED metal1 ( 26100 13950 ) ( 36450 13950 )
+      NEW metal1 ( 36450 14400 ) ( 37350 14400 )
+      NEW metal1 ( 26100 13950 ) ( 26100 14850 )
+      NEW metal1 ( 36450 13950 ) ( 36450 14400 )
+      NEW metal1 ( 37630 15000 ) ( 37350 15000 )
+      NEW metal1 ( 37350 15000 ) ( 37350 14400 )
+      NEW metal1 ( 26000 14830 ) ( 26100 14830 )
+      NEW metal1 ( 26100 14830 ) ( 26100 14850 ) ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[12] ( $abc$813$blif$813$131 A ) ( $abc$813$blif$813$26 A4 ) ( $abc$813$blif$813$9 A ) ( $auto$ff.cc:337:slice$200 QN )
+    + ROUTED metal1 ( 22050 18000 ) ( 24300 18000 )
+      NEW metal1 ( 21600 28800 ) ( 22050 28800 )
+      NEW metal1 ( 21600 30600 ) ( 24750 30600 )
+      NEW metal2 ( 21600 20250 ) ( 22050 20250 )
+      NEW metal1 ( 24750 30600 ) ( 24750 31500 )
+      NEW metal2 ( 21600 20250 ) ( 21600 30600 )
+      NEW metal2 ( 22050 9450 ) ( 22050 20250 )
+      NEW metal1 ( 24200 18190 ) ( 24300 18190 )
+      NEW metal1 ( 24300 18190 ) ( 24300 18000 )
+      NEW metal1 ( 22310 29180 ) ( 22050 29180 )
+      NEW metal1 ( 22050 29180 ) ( 22050 28800 )
+      NEW metal1 ( 24950 31630 ) ( 24750 31630 )
+      NEW metal1 ( 24750 31630 ) ( 24750 31500 )
+      NEW metal1 ( 22250 9650 ) ( 22050 9650 )
+      NEW metal1 ( 22050 9650 ) ( 22050 9450 )
+      NEW metal1 ( 22050 9450 ) via1
+      NEW metal1 ( 22050 18000 ) via1
+      NEW metal1 ( 21600 28800 ) via1
+      NEW metal1 ( 21600 30600 ) via1 ;
+  - $abc$813$new_n122 ( $abc$813$blif$813$131 B ) ( $abc$813$blif$813$53 ZN ) ( $abc$813$blif$813$54 B1 )
+    + ROUTED metal1 ( 23850 17550 ) ( 24300 17550 )
+      NEW metal1 ( 21150 22500 ) ( 23850 22500 )
+      NEW metal3 ( 21150 31050 ) ( 26100 31050 )
+      NEW metal2 ( 21150 22500 ) ( 21150 31050 )
+      NEW metal2 ( 23850 17550 ) ( 23850 22500 )
+      NEW metal1 ( 24520 17700 ) ( 24300 17700 )
+      NEW metal1 ( 24300 17700 ) ( 24300 17550 )
+      NEW metal1 ( 21330 29140 ) ( 21150 29140 )
+      NEW metal1 ( 21150 29140 ) ( 21150 29250 )
+      NEW metal1 ( 26380 31630 ) ( 26100 31630 )
+      NEW metal1 ( 26100 31630 ) ( 26100 31050 )
+      NEW metal1 ( 21150 29250 ) via1
+      NEW metal1 ( 21150 22500 ) via1
+      NEW metal1 ( 23850 22500 ) via1
+      NEW metal1 ( 23850 17550 ) via1
+      NEW metal1 ( 26100 31050 ) via1
+      NEW metal2 ( 26100 31050 ) via2
+      NEW metal2 ( 21150 31050 ) via2 ;
+  - $abc$813$new_n200 ( $abc$813$blif$813$131 ZN ) ( $abc$813$blif$813$132 B1 )
+    + ROUTED metal1 ( 24750 17550 ) ( 25650 17550 )
+      NEW metal2 ( 25650 14850 ) ( 25650 17550 )
+      NEW metal1 ( 24930 17660 ) ( 24750 17660 )
+      NEW metal1 ( 24750 17660 ) ( 24750 17550 )
+      NEW metal1 ( 25630 14830 ) ( 25650 14830 )
+      NEW metal1 ( 25650 14830 ) ( 25650 14850 )
+      NEW metal1 ( 25650 14850 ) via1
+      NEW metal1 ( 25650 17550 ) via1 ;
+  - $abc$813$new_n201 ( $abc$813$blif$813$132 ZN ) ( $abc$813$blif$813$134 B1 )
+    + ROUTED metal1 ( 23850 9000 ) ( 24750 9000 )
+      NEW metal1 ( 24750 14400 ) ( 25200 14400 )
+      NEW metal2 ( 24750 9000 ) ( 24750 14400 )
+      NEW metal1 ( 25510 14870 ) ( 25200 14870 )
+      NEW metal1 ( 25200 14870 ) ( 25200 14400 )
+      NEW metal1 ( 24100 9230 ) ( 23850 9230 )
+      NEW metal1 ( 23850 9230 ) ( 23850 9000 )
+      NEW metal1 ( 24750 9000 ) via1
+      NEW metal1 ( 24750 14400 ) via1 ;
+  - $abc$813$new_n202 ( $abc$813$blif$813$133 ZN ) ( $abc$813$blif$813$134 A )
+    + ROUTED metal2 ( 24300 9450 ) ( 24300 12600 )
+      NEW metal1 ( 24330 12450 ) ( 24300 12450 )
+      NEW metal1 ( 24300 12450 ) ( 24300 12600 )
+      NEW metal1 ( 24480 9230 ) ( 24300 9230 )
+      NEW metal1 ( 24300 9230 ) ( 24300 9450 )
+      NEW metal1 ( 24300 9450 ) via1
+      NEW metal1 ( 24300 12600 ) via1 ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$754 ( $abc$813$blif$813$134 ZN ) ( $auto$ff.cc:337:slice$200 D )
+    + ROUTED metal1 ( 17100 9450 ) ( 20250 9450 )
+      NEW metal1 ( 20250 9900 ) ( 23850 9900 )
+      NEW metal1 ( 20250 9450 ) ( 20250 9900 )
+      NEW metal1 ( 23850 9450 ) ( 23850 9900 )
+      NEW metal1 ( 23960 9540 ) ( 23850 9540 )
+      NEW metal1 ( 23850 9540 ) ( 23850 9450 )
+      NEW metal1 ( 16920 9310 ) ( 17100 9310 )
+      NEW metal1 ( 17100 9310 ) ( 17100 9450 ) ;
+  - $abc$813$new_n204 ( $abc$813$blif$813$135 ZN ) ( $abc$813$blif$813$137 A2 )
+    + ROUTED metal1 ( 37800 17550 ) ( 38700 17550 )
+      NEW metal2 ( 38700 17550 ) ( 38700 20250 )
+      NEW metal1 ( 38020 17670 ) ( 37800 17670 )
+      NEW metal1 ( 37800 17670 ) ( 37800 17550 )
+      NEW metal1 ( 38540 20430 ) ( 38700 20430 )
+      NEW metal1 ( 38700 20430 ) ( 38700 20250 )
+      NEW metal1 ( 38700 20250 ) via1
+      NEW metal1 ( 38700 17550 ) via1 ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[13] ( $abc$813$blif$813$136 A ) ( $abc$813$blif$813$25 A1 ) ( $abc$813$blif$813$55 B2 ) ( $auto$ff.cc:337:slice$201 QN )
+    + ROUTED metal1 ( 35100 12600 ) ( 35550 12600 )
+      NEW metal1 ( 22050 17100 ) ( 35100 17100 )
+      NEW metal1 ( 35100 20250 ) ( 35550 20250 )
+      NEW metal3 ( 35100 15300 ) ( 35550 15300 )
+      NEW metal1 ( 22050 17100 ) ( 22050 17550 )
+      NEW metal2 ( 35100 15300 ) ( 35100 20250 )
+      NEW metal2 ( 35550 12600 ) ( 35550 14850 )
+      NEW metal3 ( 35550 14850 ) ( 35550 15300 )
+      NEW metal1 ( 35600 20220 ) ( 35550 20220 )
+      NEW metal1 ( 35550 20220 ) ( 35550 20250 )
+      NEW metal1 ( 35210 12380 ) ( 35100 12380 )
+      NEW metal1 ( 35100 12380 ) ( 35100 12600 )
+      NEW metal1 ( 35620 14830 ) ( 35550 14830 )
+      NEW metal1 ( 35550 14830 ) ( 35550 14850 )
+      NEW metal1 ( 22250 17550 ) ( 22050 17550 )
+      NEW metal1 ( 35550 14850 ) via1
+      NEW metal2 ( 35550 14850 ) via2
+      NEW metal2 ( 35100 15300 ) via2
+      NEW metal1 ( 35100 20250 ) via1
+      NEW metal1 ( 35550 12600 ) via1
+      NEW metal1 ( 35100 17100 ) via1 ;
+  - $abc$813$new_n123 ( $abc$813$blif$813$136 B ) ( $abc$813$blif$813$54 ZN ) ( $abc$813$blif$813$55 B1 )
+    + ROUTED metal2 ( 36000 15300 ) ( 36450 15300 )
+      NEW metal3 ( 26100 31950 ) ( 36000 31950 )
+      NEW metal2 ( 36000 15300 ) ( 36000 31950 )
+      NEW metal2 ( 36450 14850 ) ( 36450 15300 )
+      NEW metal1 ( 35920 20710 ) ( 36000 20710 )
+      NEW metal1 ( 36000 20710 ) ( 36000 20700 )
+      NEW metal1 ( 26240 31940 ) ( 26100 31940 )
+      NEW metal1 ( 26100 31940 ) ( 26100 31950 )
+      NEW metal1 ( 36270 14830 ) ( 36450 14830 )
+      NEW metal1 ( 36450 14830 ) ( 36450 14850 )
+      NEW metal1 ( 36450 14850 ) via1
+      NEW metal1 ( 36000 20700 ) via1
+      NEW metal1 ( 26100 31950 ) via1
+      NEW metal2 ( 26100 31950 ) via2
+      NEW metal2 ( 36000 31950 ) via2 ;
+  - $abc$813$new_n205 ( $abc$813$blif$813$136 ZN ) ( $abc$813$blif$813$137 B1 )
+    + ROUTED metal1 ( 36450 20700 ) ( 37350 20700 )
+      NEW metal1 ( 37350 20250 ) ( 37350 20700 )
+      NEW metal1 ( 36330 20750 ) ( 36450 20750 )
+      NEW metal1 ( 36450 20750 ) ( 36450 20700 )
+      NEW metal1 ( 37510 20430 ) ( 37350 20430 )
+      NEW metal1 ( 37350 20430 ) ( 37350 20250 ) ;
+  - $abc$813$new_n109 ( $abc$813$blif$813$137 A1 ) ( $abc$813$blif$813$140 A2 ) ( $abc$813$blif$813$40 ZN ) ( $abc$813$blif$813$41 A2 )
+    + ROUTED metal1 ( 40050 18000 ) ( 41400 18000 )
+      NEW metal1 ( 38250 19800 ) ( 40050 19800 )
+      NEW metal1 ( 38250 19800 ) ( 38250 20250 )
+      NEW metal1 ( 39150 19800 ) ( 39150 20250 )
+      NEW metal2 ( 40050 17550 ) ( 40050 19800 )
+      NEW metal1 ( 38160 20430 ) ( 38250 20430 )
+      NEW metal1 ( 38250 20430 ) ( 38250 20250 )
+      NEW metal1 ( 39030 20430 ) ( 39150 20430 )
+      NEW metal1 ( 39150 20430 ) ( 39150 20250 )
+      NEW metal1 ( 40090 17760 ) ( 40050 17760 )
+      NEW metal1 ( 40050 17760 ) ( 40050 17550 )
+      NEW metal1 ( 41310 17980 ) ( 41400 17980 )
+      NEW metal1 ( 41400 17980 ) ( 41400 18000 )
+      NEW metal1 ( 40050 17550 ) via1
+      NEW metal1 ( 40050 19800 ) via1
+      NEW metal1 ( 40050 18000 ) via1 ;
+  - $abc$813$new_n206 ( $abc$813$blif$813$137 ZN ) ( $abc$813$blif$813$138 B2 )
+    + ROUTED metal1 ( 17550 33300 ) ( 38250 33300 )
+      NEW metal2 ( 17550 33300 ) ( 17550 34650 )
+      NEW metal2 ( 38250 20700 ) ( 38250 33300 )
+      NEW metal1 ( 38050 20640 ) ( 38250 20640 )
+      NEW metal1 ( 38250 20640 ) ( 38250 20700 )
+      NEW metal1 ( 17710 34780 ) ( 17550 34780 )
+      NEW metal1 ( 17550 34780 ) ( 17550 34650 )
+      NEW metal1 ( 17550 34650 ) via1
+      NEW metal1 ( 17550 33300 ) via1
+      NEW metal1 ( 38250 33300 ) via1
+      NEW metal1 ( 38250 20700 ) via1 ;
+  - $abc$813$new_n207 ( $abc$813$blif$813$138 ZN ) ( $abc$813$blif$813$139 A )
+    + ROUTED metal1 ( 18000 34650 ) ( 18450 34650 )
+      NEW metal1 ( 18450 35100 ) ( 19350 35100 )
+      NEW metal1 ( 18450 34650 ) ( 18450 35100 )
+      NEW metal1 ( 19350 34650 ) ( 19350 35100 )
+      NEW metal1 ( 17940 34710 ) ( 18000 34710 )
+      NEW metal1 ( 18000 34710 ) ( 18000 34650 )
+      NEW metal1 ( 19250 34780 ) ( 19350 34780 )
+      NEW metal1 ( 19350 34780 ) ( 19350 34650 ) ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$752 ( $abc$813$blif$813$139 ZN ) ( $auto$ff.cc:337:slice$201 D )
+    + ROUTED metal1 ( 17100 18000 ) ( 17550 18000 )
+      NEW metal3 ( 17550 21600 ) ( 18900 21600 )
+      NEW metal3 ( 18900 32400 ) ( 19800 32400 )
+      NEW metal2 ( 17550 18000 ) ( 17550 21600 )
+      NEW metal2 ( 19800 32400 ) ( 19800 34650 )
+      NEW metal4 ( 18900 21600 ) ( 18900 32400 )
+      NEW metal1 ( 19580 34600 ) ( 19800 34600 )
+      NEW metal1 ( 19800 34600 ) ( 19800 34650 )
+      NEW metal1 ( 16920 17900 ) ( 17100 17900 )
+      NEW metal1 ( 17100 17900 ) ( 17100 18000 )
+      NEW metal1 ( 17550 18000 ) via1
+      NEW metal2 ( 17550 21600 ) via2
+      NEW metal3 ( 18900 21600 ) via3
+      NEW metal3 ( 18900 32400 ) via3
+      NEW metal2 ( 19800 32400 ) via2
+      NEW metal1 ( 19800 34650 ) via1 ;
+  - $abc$813$new_n83 ( $abc$813$blif$813$14 ZN ) ( $abc$813$blif$813$54 A )
+    + ROUTED metal1 ( 26550 31950 ) ( 27450 31950 )
+      NEW metal1 ( 26550 31500 ) ( 26550 31950 )
+      NEW metal1 ( 27560 31800 ) ( 27450 31800 )
+      NEW metal1 ( 27450 31800 ) ( 27450 31950 )
+      NEW metal1 ( 26760 31630 ) ( 26550 31630 )
+      NEW metal1 ( 26550 31630 ) ( 26550 31500 ) ;
+  - $abc$813$new_n209 ( $abc$813$blif$813$140 ZN ) ( $abc$813$blif$813$143 A1 )
+    + ROUTED metal1 ( 40500 19800 ) ( 40950 19800 )
+      NEW metal1 ( 39600 20700 ) ( 40500 20700 )
+      NEW metal2 ( 40500 19800 ) ( 40500 20700 )
+      NEW metal1 ( 39530 20600 ) ( 39600 20600 )
+      NEW metal1 ( 39600 20600 ) ( 39600 20700 )
+      NEW metal1 ( 41200 20430 ) ( 40950 20430 )
+      NEW metal1 ( 40950 20430 ) ( 40950 19800 )
+      NEW metal1 ( 40500 19800 ) via1
+      NEW metal1 ( 40500 20700 ) via1 ;
+  - $abc$813$new_n110 ( $abc$813$blif$813$141 A2 ) ( $abc$813$blif$813$41 ZN ) ( $abc$813$blif$813$42 B )
+    + ROUTED metal1 ( 41850 15300 ) ( 42300 15300 )
+      NEW metal1 ( 42300 14850 ) ( 42300 15300 )
+      NEW metal2 ( 41850 15300 ) ( 41850 20250 )
+      NEW metal1 ( 42070 20430 ) ( 41850 20430 )
+      NEW metal1 ( 41850 20430 ) ( 41850 20250 )
+      NEW metal1 ( 41810 17800 ) ( 41850 17800 )
+      NEW metal1 ( 41850 17800 ) ( 41850 18000 )
+      NEW metal1 ( 42310 15070 ) ( 42300 15070 )
+      NEW metal1 ( 42300 15070 ) ( 42300 14850 )
+      NEW metal1 ( 41850 18000 ) via1
+      NEW metal1 ( 41850 20250 ) via1
+      NEW metal1 ( 41850 15300 ) via1 ;
+  - $abc$813$new_n210 ( $abc$813$blif$813$141 ZN ) ( $abc$813$blif$813$143 A2 )
+    + ROUTED metal1 ( 41400 20700 ) ( 42750 20700 )
+      NEW metal1 ( 41400 20250 ) ( 41400 20700 )
+      NEW metal1 ( 42570 20600 ) ( 42750 20600 )
+      NEW metal1 ( 42750 20600 ) ( 42750 20700 )
+      NEW metal1 ( 41580 20430 ) ( 41400 20430 )
+      NEW metal1 ( 41400 20430 ) ( 41400 20250 ) ;
+  - $abc$813$new_n124 ( $abc$813$blif$813$142 B ) ( $abc$813$blif$813$55 ZN ) ( $abc$813$blif$813$56 B1 )
+    + ROUTED metal1 ( 38250 9000 ) ( 39600 9000 )
+      NEW metal1 ( 39600 12150 ) ( 40500 12150 )
+      NEW metal3 ( 36000 14850 ) ( 39600 14850 )
+      NEW metal2 ( 39600 9000 ) ( 39600 14850 )
+      NEW metal1 ( 40480 12100 ) ( 40500 12100 )
+      NEW metal1 ( 40500 12100 ) ( 40500 12150 )
+      NEW metal1 ( 36150 14870 ) ( 36000 14870 )
+      NEW metal1 ( 36000 14870 ) ( 36000 14850 )
+      NEW metal1 ( 38920 9230 ) ( 38250 9230 )
+      NEW metal1 ( 38250 9230 ) ( 38250 9000 )
+      NEW metal1 ( 39600 9000 ) via1
+      NEW metal1 ( 39600 12150 ) via1
+      NEW metal1 ( 36000 14850 ) via1
+      NEW metal2 ( 36000 14850 ) via2
+      NEW metal2 ( 39600 14850 ) via2 ;
+  - $abc$813$new_n211 ( $abc$813$blif$813$142 ZN ) ( $abc$813$blif$813$143 B1 )
+    + ROUTED metal1 ( 40500 20250 ) ( 40950 20250 )
+      NEW metal2 ( 40950 12150 ) ( 40950 20250 )
+      NEW metal1 ( 40890 12060 ) ( 40950 12060 )
+      NEW metal1 ( 40950 12060 ) ( 40950 12150 )
+      NEW metal1 ( 40550 20430 ) ( 40500 20430 )
+      NEW metal1 ( 40500 20430 ) ( 40500 20250 )
+      NEW metal1 ( 40950 20250 ) via1
+      NEW metal1 ( 40950 12150 ) via1 ;
+  - $abc$813$new_n212 ( $abc$813$blif$813$143 ZN ) ( $abc$813$blif$813$144 A2 )
+    + ROUTED metal1 ( 36450 21150 ) ( 40950 21150 )
+      NEW metal1 ( 40950 20700 ) ( 40950 21150 )
+      NEW metal2 ( 36450 18000 ) ( 36450 21150 )
+      NEW metal1 ( 41090 20640 ) ( 40950 20640 )
+      NEW metal1 ( 40950 20640 ) ( 40950 20700 )
+      NEW metal1 ( 36370 17980 ) ( 36450 17980 )
+      NEW metal1 ( 36450 17980 ) ( 36450 18000 )
+      NEW metal1 ( 36450 18000 ) via1
+      NEW metal1 ( 36450 21150 ) via1 ;
+  - $abc$813$new_n213 ( $abc$813$blif$813$144 ZN ) ( $abc$813$blif$813$146 A1 )
+    + ROUTED metal1 ( 34200 18450 ) ( 36900 18450 )
+      NEW metal1 ( 34200 18000 ) ( 34200 18450 )
+      NEW metal1 ( 36900 18000 ) ( 36900 18450 )
+      NEW metal1 ( 36870 17800 ) ( 36900 17800 )
+      NEW metal1 ( 36900 17800 ) ( 36900 18000 )
+      NEW metal1 ( 34360 17980 ) ( 34200 17980 )
+      NEW metal1 ( 34200 17980 ) ( 34200 18000 ) ;
+  - $abc$813$new_n214 ( $abc$813$blif$813$145 ZN ) ( $abc$813$blif$813$146 A2 )
+    + ROUTED metal1 ( 32850 18450 ) ( 33750 18450 )
+      NEW metal1 ( 32850 18000 ) ( 32850 18450 )
+      NEW metal1 ( 33750 18000 ) ( 33750 18450 )
+      NEW metal1 ( 32690 18050 ) ( 32850 18050 )
+      NEW metal1 ( 32850 18050 ) ( 32850 18000 )
+      NEW metal1 ( 33710 17980 ) ( 33750 17980 )
+      NEW metal1 ( 33750 17980 ) ( 33750 18000 ) ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$750 ( $abc$813$blif$813$146 ZN ) ( $auto$ff.cc:337:slice$202 D )
+    + ROUTED metal1 ( 27900 12150 ) ( 32850 12150 )
+      NEW metal1 ( 32850 17550 ) ( 33750 17550 )
+      NEW metal2 ( 32850 12150 ) ( 32850 17550 )
+      NEW metal1 ( 34210 17800 ) ( 33750 17800 )
+      NEW metal1 ( 33750 17800 ) ( 33750 17550 )
+      NEW metal1 ( 27940 12300 ) ( 27900 12300 )
+      NEW metal1 ( 27900 12300 ) ( 27900 12150 )
+      NEW metal1 ( 32850 12150 ) via1
+      NEW metal1 ( 32850 17550 ) via1 ;
+  - $abc$813$new_n84 ( $abc$813$blif$813$15 ZN ) ( $abc$813$blif$813$56 A )
+    + ROUTED metal2 ( 39150 9450 ) ( 39150 12150 )
+      NEW metal1 ( 38960 12200 ) ( 39150 12200 )
+      NEW metal1 ( 39150 12200 ) ( 39150 12150 )
+      NEW metal1 ( 39300 9230 ) ( 39150 9230 )
+      NEW metal1 ( 39150 9230 ) ( 39150 9450 )
+      NEW metal1 ( 39150 9450 ) via1
+      NEW metal1 ( 39150 12150 ) via1 ;
+  - $abc$813$new_n85 ( $abc$813$blif$813$16 ZN ) ( $abc$813$blif$813$18 A1 ) ( $abc$813$blif$813$67 A2 )
+    + ROUTED metal1 ( 25650 37350 ) ( 26100 37350 )
+      NEW metal3 ( 26100 36900 ) ( 28800 36900 )
+      NEW metal3 ( 20250 37800 ) ( 26100 37800 )
+      NEW metal2 ( 20250 37350 ) ( 20250 37800 )
+      NEW metal2 ( 26100 36900 ) ( 26100 37800 )
+      NEW metal1 ( 25470 37400 ) ( 25650 37400 )
+      NEW metal1 ( 25650 37400 ) ( 25650 37350 )
+      NEW metal1 ( 29420 37230 ) ( 28800 37230 )
+      NEW metal1 ( 28800 37230 ) ( 28800 36900 )
+      NEW metal1 ( 20410 37230 ) ( 20250 37230 )
+      NEW metal1 ( 20250 37230 ) ( 20250 37350 )
+      NEW metal1 ( 28800 36900 ) via1
+      NEW metal2 ( 28800 36900 ) via2
+      NEW metal2 ( 26100 36900 ) via2
+      NEW metal1 ( 26100 37350 ) via1
+      NEW metal1 ( 20250 37350 ) via1
+      NEW metal2 ( 20250 37800 ) via2
+      NEW metal2 ( 26100 37800 ) via2 ;
+  - $abc$813$new_n86 ( $abc$813$blif$813$17 ZN ) ( $abc$813$blif$813$18 A2 )
+    + ROUTED metal1 ( 27900 37800 ) ( 28800 37800 )
+      NEW metal1 ( 27900 37350 ) ( 27900 37800 )
+      NEW metal1 ( 28800 37350 ) ( 28800 37800 )
+      NEW metal1 ( 27720 37400 ) ( 27900 37400 )
+      NEW metal1 ( 27900 37400 ) ( 27900 37350 )
+      NEW metal1 ( 28770 37230 ) ( 28800 37230 )
+      NEW metal1 ( 28800 37230 ) ( 28800 37350 ) ;
+  - $abc$813$new_n87 ( $abc$813$blif$813$18 ZN ) ( $abc$813$blif$813$29 A1 )
+    + ROUTED metal1 ( 29250 37800 ) ( 31050 37800 )
+      NEW metal1 ( 29250 37350 ) ( 29250 37800 )
+      NEW metal1 ( 31050 37350 ) ( 31050 37800 )
+      NEW metal1 ( 29270 37400 ) ( 29250 37400 )
+      NEW metal1 ( 29250 37400 ) ( 29250 37350 )
+      NEW metal1 ( 30940 37230 ) ( 31050 37230 )
+      NEW metal1 ( 31050 37230 ) ( 31050 37350 ) ;
+  - $abc$813$new_n88 ( $abc$813$blif$813$19 ZN ) ( $abc$813$blif$813$22 A1 )
+    + ROUTED metal1 ( 32400 20250 ) ( 32850 20250 )
+      NEW metal1 ( 32850 20700 ) ( 34200 20700 )
+      NEW metal1 ( 32850 20250 ) ( 32850 20700 )
+      NEW metal1 ( 34200 20250 ) ( 34200 20700 )
+      NEW metal1 ( 34020 20350 ) ( 34200 20350 )
+      NEW metal1 ( 34200 20350 ) ( 34200 20250 )
+      NEW metal1 ( 32540 20430 ) ( 32400 20430 )
+      NEW metal1 ( 32400 20430 ) ( 32400 20250 ) ;
+  - $abc$813$new_n71 ( $abc$813$blif$813$2 ZN ) ( $abc$813$blif$813$50 A )
+    + ROUTED metal1 ( 19350 40050 ) ( 19800 40050 )
+      NEW metal1 ( 19350 40050 ) ( 19350 40500 )
+      NEW metal1 ( 19960 40200 ) ( 19800 40200 )
+      NEW metal1 ( 19800 40200 ) ( 19800 40050 )
+      NEW metal1 ( 19160 40380 ) ( 19350 40380 )
+      NEW metal1 ( 19350 40380 ) ( 19350 40500 ) ;
+  - $abc$813$new_n89 ( $abc$813$blif$813$20 ZN ) ( $abc$813$blif$813$22 A2 )
+    + ROUTED metal2 ( 31950 19800 ) ( 31950 26100 )
+      NEW metal1 ( 31900 26200 ) ( 31950 26200 )
+      NEW metal1 ( 31950 26200 ) ( 31950 26100 )
+      NEW metal1 ( 32190 20430 ) ( 31950 20430 )
+      NEW metal1 ( 31950 20430 ) ( 31950 19800 )
+      NEW metal1 ( 31950 19800 ) via1
+      NEW metal1 ( 31950 26100 ) via1 ;
+  - $abc$813$new_n90 ( $abc$813$blif$813$21 ZN ) ( $abc$813$blif$813$22 A3 )
+    + ROUTED metal1 ( 30600 18000 ) ( 31050 18000 )
+      NEW metal1 ( 31050 19800 ) ( 31500 19800 )
+      NEW metal1 ( 31500 20250 ) ( 31950 20250 )
+      NEW metal1 ( 31500 19800 ) ( 31500 20250 )
+      NEW metal2 ( 31050 18000 ) ( 31050 19800 )
+      NEW metal1 ( 30760 17800 ) ( 30600 17800 )
+      NEW metal1 ( 30600 17800 ) ( 30600 18000 )
+      NEW metal1 ( 31810 20430 ) ( 31950 20430 )
+      NEW metal1 ( 31950 20430 ) ( 31950 20250 )
+      NEW metal1 ( 31050 19800 ) via1
+      NEW metal1 ( 31050 18000 ) via1 ;
+  - $abc$813$new_n91 ( $abc$813$blif$813$22 ZN ) ( $abc$813$blif$813$29 A2 )
+    + ROUTED metal1 ( 31500 37350 ) ( 32400 37350 )
+      NEW metal2 ( 32400 20700 ) ( 32400 37350 )
+      NEW metal1 ( 32470 20600 ) ( 32400 20600 )
+      NEW metal1 ( 32400 20600 ) ( 32400 20700 )
+      NEW metal1 ( 31320 37230 ) ( 31500 37230 )
+      NEW metal1 ( 31500 37230 ) ( 31500 37350 )
+      NEW metal1 ( 32400 37350 ) via1
+      NEW metal1 ( 32400 20700 ) via1 ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[5] ( $abc$813$blif$813$23 A2 ) ( $abc$813$blif$813$47 B2 ) ( $abc$813$blif$813$89 A ) ( $auto$ff.cc:337:slice$193 QN )
+    + ROUTED metal1 ( 31950 30150 ) ( 33300 30150 )
+      NEW metal3 ( 22050 32400 ) ( 31950 32400 )
+      NEW metal1 ( 33300 29250 ) ( 33300 30150 )
+      NEW metal2 ( 23850 31500 ) ( 23850 32400 )
+      NEW metal2 ( 31950 29250 ) ( 31950 32400 )
+      NEW metal4 ( 22050 22950 ) ( 22050 32400 )
+      NEW metal1 ( 23830 31630 ) ( 23850 31630 )
+      NEW metal1 ( 23850 31630 ) ( 23850 31500 )
+      NEW metal1 ( 33340 29180 ) ( 33300 29180 )
+      NEW metal1 ( 33300 29180 ) ( 33300 29250 )
+      NEW metal1 ( 31730 29080 ) ( 31950 29080 )
+      NEW metal1 ( 31950 29080 ) ( 31950 29250 )
+      NEW metal1 ( 22250 23150 ) ( 22050 23150 )
+      NEW metal1 ( 22050 23150 ) ( 22050 22950 )
+      NEW metal1 ( 31950 29250 ) via1
+      NEW metal2 ( 31950 32400 ) via2
+      NEW metal2 ( 23850 32400 ) via2
+      NEW metal1 ( 23850 31500 ) via1
+      NEW metal1 ( 31950 30150 ) via1
+      NEW metal1 ( 22050 22950 ) via1
+      NEW metal2 ( 22050 22950 ) via2
+      NEW metal3 ( 22050 22950 ) via3
+      NEW metal3 ( 22050 32400 ) via3 ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[4] ( $abc$813$blif$813$23 A3 ) ( $abc$813$blif$813$4 A ) ( $abc$813$blif$813$85 A ) ( $auto$ff.cc:337:slice$192 QN )
+    + ROUTED metal1 ( 14850 18000 ) ( 16200 18000 )
+      NEW metal1 ( 15300 31500 ) ( 16200 31500 )
+      NEW metal3 ( 16200 30600 ) ( 32850 30600 )
+      NEW metal1 ( 14850 17550 ) ( 14850 18000 )
+      NEW metal2 ( 16200 18000 ) ( 16200 31500 )
+      NEW metal2 ( 23400 30600 ) ( 23400 31500 )
+      NEW metal2 ( 32850 26100 ) ( 32850 30600 )
+      NEW metal1 ( 23450 31630 ) ( 23400 31630 )
+      NEW metal1 ( 23400 31630 ) ( 23400 31500 )
+      NEW metal1 ( 32930 26030 ) ( 32850 26030 )
+      NEW metal1 ( 32850 26030 ) ( 32850 26100 )
+      NEW metal1 ( 15460 31420 ) ( 15300 31420 )
+      NEW metal1 ( 15300 31420 ) ( 15300 31500 )
+      NEW metal1 ( 14650 17550 ) ( 14850 17550 )
+      NEW metal1 ( 16200 31500 ) via1
+      NEW metal2 ( 16200 30600 ) via2
+      NEW metal2 ( 23400 30600 ) via2
+      NEW metal1 ( 23400 31500 ) via1
+      NEW metal1 ( 16200 18000 ) via1
+      NEW metal1 ( 32850 26100 ) via1
+      NEW metal2 ( 32850 30600 ) via2 ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[1] ( $abc$813$blif$813$23 A4 ) ( $abc$813$blif$813$43 B1 ) ( $abc$813$blif$813$66 B ) ( $auto$ff.cc:337:slice$189 QN )
+    + ROUTED metal1 ( 14400 20700 ) ( 14850 20700 )
+      NEW metal1 ( 24300 27000 ) ( 29700 27000 )
+      NEW metal1 ( 22500 31950 ) ( 22950 31950 )
+      NEW metal1 ( 11250 32400 ) ( 24300 32400 )
+      NEW metal1 ( 11250 31950 ) ( 11250 32400 )
+      NEW metal1 ( 22500 31950 ) ( 22500 32400 )
+      NEW metal1 ( 22950 31500 ) ( 22950 31950 )
+      NEW metal2 ( 14400 20700 ) ( 14400 32400 )
+      NEW metal2 ( 24300 27000 ) ( 24300 32400 )
+      NEW metal2 ( 29700 25650 ) ( 29700 27000 )
+      NEW metal1 ( 23070 31630 ) ( 22950 31630 )
+      NEW metal1 ( 22950 31630 ) ( 22950 31500 )
+      NEW metal1 ( 30190 26030 ) ( 29700 26030 )
+      NEW metal1 ( 29700 26030 ) ( 29700 25650 )
+      NEW metal1 ( 11150 31870 ) ( 11250 31870 )
+      NEW metal1 ( 11250 31870 ) ( 11250 31950 )
+      NEW metal1 ( 14650 20850 ) ( 14850 20850 )
+      NEW metal1 ( 14850 20850 ) ( 14850 20700 )
+      NEW metal1 ( 29700 25650 ) via1
+      NEW metal1 ( 29700 27000 ) via1
+      NEW metal1 ( 24300 27000 ) via1
+      NEW metal1 ( 24300 32400 ) via1
+      NEW metal1 ( 14400 20700 ) via1
+      NEW metal1 ( 14400 32400 ) via1 ;
+  - $abc$813$new_n92 ( $abc$813$blif$813$23 ZN ) ( $abc$813$blif$813$24 A3 )
+    + ROUTED metal1 ( 23400 31950 ) ( 23850 31950 )
+      NEW metal2 ( 23400 31950 ) ( 23400 37350 )
+      NEW metal1 ( 23920 31800 ) ( 23850 31800 )
+      NEW metal1 ( 23850 31800 ) ( 23850 31950 )
+      NEW metal1 ( 23450 37230 ) ( 23400 37230 )
+      NEW metal1 ( 23400 37230 ) ( 23400 37350 )
+      NEW metal1 ( 23400 37350 ) via1
+      NEW metal1 ( 23400 31950 ) via1 ;
+  - $abc$813$new_n93 ( $abc$813$blif$813$24 ZN ) ( $abc$813$blif$813$29 B1 )
+    + ROUTED metal1 ( 24300 37800 ) ( 27450 37800 )
+      NEW metal1 ( 27450 38250 ) ( 30150 38250 )
+      NEW metal1 ( 24300 37350 ) ( 24300 37800 )
+      NEW metal1 ( 27450 37800 ) ( 27450 38250 )
+      NEW metal2 ( 30150 37350 ) ( 30150 38250 )
+      NEW metal1 ( 24110 37400 ) ( 24300 37400 )
+      NEW metal1 ( 24300 37400 ) ( 24300 37350 )
+      NEW metal1 ( 30290 37230 ) ( 30150 37230 )
+      NEW metal1 ( 30150 37230 ) ( 30150 37350 )
+      NEW metal1 ( 30150 37350 ) via1
+      NEW metal1 ( 30150 38250 ) via1 ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[15] ( $abc$813$blif$813$25 A3 ) ( $abc$813$blif$813$57 A ) ( $auto$ff.cc:337:slice$203 QN )
+    + ROUTED metal1 ( 33300 9450 ) ( 33750 9450 )
+      NEW metal1 ( 33750 12150 ) ( 34200 12150 )
+      NEW metal3 ( 33750 9000 ) ( 40500 9000 )
+      NEW metal2 ( 33750 9000 ) ( 33750 12150 )
+      NEW metal1 ( 34460 12380 ) ( 34200 12380 )
+      NEW metal1 ( 34200 12380 ) ( 34200 12150 )
+      NEW metal1 ( 40540 9020 ) ( 40500 9020 )
+      NEW metal1 ( 40500 9020 ) ( 40500 9000 )
+      NEW metal1 ( 33270 9650 ) ( 33300 9650 )
+      NEW metal1 ( 33300 9650 ) ( 33300 9450 )
+      NEW metal1 ( 33750 9450 ) via1
+      NEW metal1 ( 33750 12150 ) via1
+      NEW metal1 ( 40500 9000 ) via1
+      NEW metal2 ( 40500 9000 ) via2
+      NEW metal2 ( 33750 9000 ) via2 ;
+  - $abc$813$new_n94 ( $abc$813$blif$813$25 ZN ) ( $abc$813$blif$813$28 A1 )
+    + ROUTED metal1 ( 30600 14400 ) ( 34650 14400 )
+      NEW metal1 ( 29250 28350 ) ( 30600 28350 )
+      NEW metal1 ( 29250 28350 ) ( 29250 28800 )
+      NEW metal2 ( 30600 14400 ) ( 30600 28350 )
+      NEW metal2 ( 34650 12150 ) ( 34650 14400 )
+      NEW metal1 ( 35160 12450 ) ( 34650 12450 )
+      NEW metal1 ( 34650 12450 ) ( 34650 12150 )
+      NEW metal1 ( 29880 29180 ) ( 29250 29180 )
+      NEW metal1 ( 29250 29180 ) ( 29250 28800 )
+      NEW metal1 ( 30600 28350 ) via1
+      NEW metal1 ( 30600 14400 ) via1
+      NEW metal1 ( 34650 14400 ) via1
+      NEW metal1 ( 34650 12150 ) via1 ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:19$add$3.$auto$alumacc.cc:578:replace_alu$72.P[0] ( $abc$813$blif$813$26 A2 ) ( $abc$813$blif$813$64 B2 ) ( $auto$ff.cc:337:slice$188 QN )
+    + ROUTED metal1 ( 22500 29700 ) ( 22950 29700 )
+      NEW metal3 ( 10350 13050 ) ( 14850 13050 )
+      NEW metal3 ( 14850 29700 ) ( 22500 29700 )
+      NEW metal1 ( 10350 12600 ) ( 10350 13050 )
+      NEW metal1 ( 22950 29250 ) ( 22950 29700 )
+      NEW metal2 ( 14850 9450 ) ( 14850 29700 )
+      NEW metal1 ( 23070 29180 ) ( 22950 29180 )
+      NEW metal1 ( 22950 29180 ) ( 22950 29250 )
+      NEW metal1 ( 10490 12380 ) ( 10350 12380 )
+      NEW metal1 ( 10350 12380 ) ( 10350 12600 )
+      NEW metal1 ( 14650 9650 ) ( 14850 9650 )
+      NEW metal1 ( 14850 9650 ) ( 14850 9450 )
+      NEW metal1 ( 14850 9450 ) via1
+      NEW metal2 ( 14850 29700 ) via2
+      NEW metal2 ( 22500 29700 ) via2
+      NEW metal1 ( 22500 29700 ) via1
+      NEW metal1 ( 10350 13050 ) via1
+      NEW metal2 ( 10350 13050 ) via2
+      NEW metal2 ( 14850 13050 ) via2 ;
+  - $abc$813$new_n95 ( $abc$813$blif$813$26 ZN ) ( $abc$813$blif$813$28 A2 )
+    + ROUTED metal1 ( 22950 28800 ) ( 23400 28800 )
+      NEW metal1 ( 23400 29700 ) ( 29700 29700 )
+      NEW metal1 ( 23400 28800 ) ( 23400 29700 )
+      NEW metal1 ( 29700 29250 ) ( 29700 29700 )
+      NEW metal1 ( 23160 29000 ) ( 22950 29000 )
+      NEW metal1 ( 22950 29000 ) ( 22950 28800 )
+      NEW metal1 ( 29530 29180 ) ( 29700 29180 )
+      NEW metal1 ( 29700 29180 ) ( 29700 29250 ) ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[2] ( $abc$813$blif$813$27 A1 ) ( $abc$813$blif$813$6 A ) ( $auto$ff.cc:337:slice$190 QN )
+    + ROUTED metal1 ( 15300 18900 ) ( 29250 18900 )
+      NEW metal1 ( 29250 18000 ) ( 29250 18900 )
+      NEW metal2 ( 15300 15300 ) ( 15300 18900 )
+      NEW metal2 ( 28800 18900 ) ( 28800 20250 )
+      NEW metal1 ( 29420 17980 ) ( 29250 17980 )
+      NEW metal1 ( 29250 17980 ) ( 29250 18000 )
+      NEW metal1 ( 28750 20430 ) ( 28800 20430 )
+      NEW metal1 ( 28800 20430 ) ( 28800 20250 )
+      NEW metal1 ( 15410 15250 ) ( 15300 15250 )
+      NEW metal1 ( 15300 15250 ) ( 15300 15300 )
+      NEW metal1 ( 28800 20250 ) via1
+      NEW metal1 ( 28800 18900 ) via1
+      NEW metal1 ( 15300 15300 ) via1
+      NEW metal1 ( 15300 18900 ) via1 ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[3] ( $abc$813$blif$813$27 A2 ) ( $abc$813$blif$813$45 B2 ) ( $abc$813$blif$813$77 A ) ( $auto$ff.cc:337:slice$191 QN )
+    + ROUTED metal1 ( 26550 18450 ) ( 28800 18450 )
+      NEW metal3 ( 22050 20700 ) ( 26550 20700 )
+      NEW metal1 ( 26550 18000 ) ( 26550 18450 )
+      NEW metal1 ( 28800 18000 ) ( 28800 18450 )
+      NEW metal2 ( 26550 18450 ) ( 26550 20700 )
+      NEW metal1 ( 28770 17980 ) ( 28800 17980 )
+      NEW metal1 ( 28800 17980 ) ( 28800 18000 )
+      NEW metal1 ( 26500 20430 ) ( 26550 20430 )
+      NEW metal1 ( 26550 20430 ) ( 26550 20250 )
+      NEW metal1 ( 26410 17880 ) ( 26550 17880 )
+      NEW metal1 ( 26550 17880 ) ( 26550 18000 )
+      NEW metal1 ( 22250 20850 ) ( 22050 20850 )
+      NEW metal1 ( 22050 20850 ) ( 22050 20700 )
+      NEW metal1 ( 26550 20250 ) via1
+      NEW metal1 ( 26550 18450 ) via1
+      NEW metal1 ( 22050 20700 ) via1
+      NEW metal2 ( 22050 20700 ) via2
+      NEW metal2 ( 26550 20700 ) via2 ;
+  - $techmap$C:/GPT_6,3/13_EDA_Studio/examples/rtl/counter.v:21$sub$4.$auto$alumacc.cc:578:replace_alu$75.P[6] ( $abc$813$blif$813$27 A3 ) ( $abc$813$blif$813$7 A ) ( $abc$813$blif$813$95 A ) ( $auto$ff.cc:337:slice$194 QN )
+    + ROUTED metal1 ( 28350 15750 ) ( 36900 15750 )
+      NEW metal1 ( 36900 25650 ) ( 38250 25650 )
+      NEW metal1 ( 32850 15300 ) ( 32850 15750 )
+      NEW metal1 ( 38250 25650 ) ( 38250 26100 )
+      NEW metal2 ( 28350 15750 ) ( 28350 18000 )
+      NEW metal2 ( 36900 15750 ) ( 36900 25650 )
+      NEW metal1 ( 28390 17980 ) ( 28350 17980 )
+      NEW metal1 ( 28350 17980 ) ( 28350 18000 )
+      NEW metal1 ( 38250 26030 ) ( 38250 26100 )
+      NEW metal1 ( 36740 25820 ) ( 36900 25820 )
+      NEW metal1 ( 36900 25820 ) ( 36900 25650 )
+      NEW metal1 ( 32890 15250 ) ( 32850 15250 )
+      NEW metal1 ( 32850 15250 ) ( 32850 15300 )
+      NEW metal1 ( 28350 15750 ) via1
+      NEW metal1 ( 28350 18000 ) via1
+      NEW metal1 ( 36900 25650 ) via1
+      NEW metal1 ( 36900 15750 ) via1 ;
+  - $abc$813$new_n96 ( $abc$813$blif$813$27 ZN ) ( $abc$813$blif$813$28 A3 )
+    + ROUTED metal1 ( 28350 17550 ) ( 29250 17550 )
+      NEW metal2 ( 29250 17550 ) ( 29250 29250 )
+      NEW metal1 ( 28860 17800 ) ( 28350 17800 )
+      NEW metal1 ( 28350 17800 ) ( 28350 17550 )
+      NEW metal1 ( 29150 29180 ) ( 29250 29180 )
+      NEW metal1 ( 29250 29180 ) ( 29250 29250 )
+      NEW metal1 ( 29250 29250 ) via1
+      NEW metal1 ( 29250 17550 ) via1 ;
+  - $abc$813$new_n97 ( $abc$813$blif$813$28 ZN ) ( $abc$813$blif$813$29 B2 )
+    + ROUTED metal2 ( 29700 28800 ) ( 29700 37350 )
+      NEW metal1 ( 29810 29000 ) ( 29700 29000 )
+      NEW metal1 ( 29700 29000 ) ( 29700 28800 )
+      NEW metal1 ( 29910 37230 ) ( 29700 37230 )
+      NEW metal1 ( 29700 37230 ) ( 29700 37350 )
+      NEW metal1 ( 29700 37350 ) via1
+      NEW metal1 ( 29700 28800 ) via1 ;
+  - $abc$813$new_n99 ( $abc$813$blif$813$30 ZN ) ( $abc$813$blif$813$31 A2 ) ( $abc$813$blif$813$67 A3 ) ( $abc$813$blif$813$72 B2 )
+    + ROUTED metal1 ( 19350 37350 ) ( 19800 37350 )
+      NEW metal1 ( 12600 40950 ) ( 19350 40950 )
+      NEW metal1 ( 12600 40500 ) ( 12600 40950 )
+      NEW metal1 ( 14400 40500 ) ( 14400 40950 )
+      NEW metal2 ( 19350 37350 ) ( 19350 40950 )
+      NEW metal1 ( 19570 37440 ) ( 19350 37440 )
+      NEW metal1 ( 19350 37440 ) ( 19350 37350 )
+      NEW metal1 ( 14330 40380 ) ( 14400 40380 )
+      NEW metal1 ( 14400 40380 ) ( 14400 40500 )
+      NEW metal1 ( 20020 37230 ) ( 19800 37230 )
+      NEW metal1 ( 19800 37230 ) ( 19800 37350 )
+      NEW metal1 ( 12430 40380 ) ( 12600 40380 )
+      NEW metal1 ( 12600 40380 ) ( 12600 40500 )
+      NEW metal1 ( 19350 40950 ) via1
+      NEW metal1 ( 19350 37350 ) via1 ;
+  - $abc$813$new_n100 ( $abc$813$blif$813$31 ZN ) ( $abc$813$blif$813$32 A2 ) ( $abc$813$blif$813$73 B2 ) ( $abc$813$blif$813$78 B2 )
+    + ROUTED metal1 ( 10350 39600 ) ( 13500 39600 )
+      NEW metal1 ( 13500 40050 ) ( 15750 40050 )
+      NEW metal1 ( 15750 40500 ) ( 16650 40500 )
+      NEW metal3 ( 16650 40950 ) ( 24300 40950 )
+      NEW metal1 ( 10350 39600 ) ( 10350 40500 )
+      NEW metal1 ( 13500 39600 ) ( 13500 40050 )
+      NEW metal1 ( 15750 40050 ) ( 15750 40500 )
+      NEW metal2 ( 16650 40500 ) ( 16650 40950 )
+      NEW metal2 ( 24300 40500 ) ( 24300 40950 )
+      NEW metal1 ( 15010 40160 ) ( 14850 40160 )
+      NEW metal1 ( 14850 40160 ) ( 14850 40050 )
+      NEW metal1 ( 15850 40380 ) ( 15750 40380 )
+      NEW metal1 ( 15750 40380 ) ( 15750 40500 )
+      NEW metal1 ( 10530 40380 ) ( 10350 40380 )
+      NEW metal1 ( 10350 40380 ) ( 10350 40500 )
+      NEW metal1 ( 24210 40380 ) ( 24300 40380 )
+      NEW metal1 ( 24300 40380 ) ( 24300 40500 )
+      NEW metal1 ( 24300 40500 ) via1
+      NEW metal2 ( 24300 40950 ) via2
+      NEW metal2 ( 16650 40950 ) via2
+      NEW metal1 ( 16650 40500 ) via1 ;
+  - $abc$813$new_n101 ( $abc$813$blif$813$32 ZN ) ( $abc$813$blif$813$33 A2 ) ( $abc$813$blif$813$79 A1 ) ( $abc$813$blif$813$83 B2 )
+    + ROUTED metal1 ( 16200 40050 ) ( 16650 40050 )
+      NEW metal1 ( 16200 41400 ) ( 27450 41400 )
+      NEW metal1 ( 15750 42750 ) ( 16200 42750 )
+      NEW metal2 ( 16200 40050 ) ( 16200 42750 )
+      NEW metal2 ( 26550 40500 ) ( 26550 41400 )
+      NEW metal2 ( 27450 40500 ) ( 27450 41400 )
+      NEW metal1 ( 16530 40160 ) ( 16650 40160 )
+      NEW metal1 ( 16650 40160 ) ( 16650 40050 )
+      NEW metal1 ( 27250 40380 ) ( 27450 40380 )
+      NEW metal1 ( 27450 40380 ) ( 27450 40500 )
+      NEW metal1 ( 26380 40380 ) ( 26550 40380 )
+      NEW metal1 ( 26550 40380 ) ( 26550 40500 )
+      NEW metal1 ( 15850 42830 ) ( 15750 42830 )
+      NEW metal1 ( 15750 42830 ) ( 15750 42750 )
+      NEW metal1 ( 16200 42750 ) via1
+      NEW metal1 ( 16200 40050 ) via1
+      NEW metal1 ( 26550 40500 ) via1
+      NEW metal1 ( 26550 41400 ) via1
+      NEW metal1 ( 16200 41400 ) via1
+      NEW metal1 ( 27450 40500 ) via1
+      NEW metal1 ( 27450 41400 ) via1 ;
+  - $abc$813$new_n102 ( $abc$813$blif$813$33 ZN ) ( $abc$813$blif$813$34 A3 ) ( $abc$813$blif$813$84 A1 ) ( $abc$813$blif$813$90 B2 ) ( $abc$813$blif$813$91 B1 ) ( $abc$813$blif$813$97 B2 )
+    + ROUTED metal1 ( 31500 23850 ) ( 33300 23850 )
+      NEW metal1 ( 27000 40050 ) ( 27900 40050 )
+      NEW metal3 ( 17550 40500 ) ( 31500 40500 )
+      NEW metal3 ( 10350 42750 ) ( 17550 42750 )
+      NEW metal1 ( 32400 23400 ) ( 32400 23850 )
+      NEW metal1 ( 33300 23400 ) ( 33300 23850 )
+      NEW metal2 ( 10350 42300 ) ( 10350 42750 )
+      NEW metal2 ( 17550 40500 ) ( 17550 42750 )
+      NEW metal2 ( 27000 40050 ) ( 27000 40500 )
+      NEW metal4 ( 31500 23850 ) ( 31500 40500 )
+      NEW metal1 ( 27930 40160 ) ( 27900 40160 )
+      NEW metal1 ( 27900 40160 ) ( 27900 40050 )
+      NEW metal1 ( 32190 23580 ) ( 32400 23580 )
+      NEW metal1 ( 32400 23580 ) ( 32400 23400 )
+      NEW metal1 ( 17640 40380 ) ( 17550 40380 )
+      NEW metal1 ( 17550 40380 ) ( 17550 40500 )
+      NEW metal1 ( 11670 42830 ) ( 11700 42830 )
+      NEW metal1 ( 11700 42830 ) ( 11700 42750 )
+      NEW metal1 ( 10810 42830 ) ( 10350 42830 )
+      NEW metal1 ( 10350 42830 ) ( 10350 42300 )
+      NEW metal1 ( 33340 23580 ) ( 33300 23580 )
+      NEW metal1 ( 33300 23580 ) ( 33300 23400 )
+      NEW metal1 ( 17550 40500 ) via1
+      NEW metal2 ( 17550 40500 ) via2
+      NEW metal2 ( 27000 40500 ) via2
+      NEW metal1 ( 27000 40050 ) via1
+      NEW metal1 ( 11700 42750 ) via1
+      NEW metal2 ( 11700 42750 ) via2
+      NEW metal2 ( 17550 42750 ) via2
+      NEW metal1 ( 10350 42300 ) via1
+      NEW metal2 ( 10350 42750 ) via2
+      NEW metal1 ( 31500 23850 ) via1
+      NEW metal2 ( 31500 23850 ) via2
+      NEW metal3 ( 31500 23850 ) via3
+      NEW metal3 ( 31500 40500 ) via3 ;
+  - $abc$813$new_n73 ( $abc$813$blif$813$4 ZN ) ( $abc$813$blif$813$46 B2 )
+    + ROUTED metal1 ( 33300 26100 ) ( 33750 26100 )
+      NEW metal1 ( 33260 26200 ) ( 33300 26200 )
+      NEW metal1 ( 33300 26200 ) ( 33300 26100 )
+      NEW metal1 ( 33710 26030 ) ( 33750 26030 )
+      NEW metal1 ( 33750 26030 ) ( 33750 26100 ) ;
+  - $abc$813$new_n111 ( $abc$813$blif$813$42 Z ) ( $abc$813$blif$813$58 A )
+    + ROUTED metal1 ( 41850 12600 ) ( 42750 12600 )
+      NEW metal2 ( 42750 12600 ) ( 42750 14850 )
+      NEW metal1 ( 42760 14860 ) ( 42750 14860 )
+      NEW metal1 ( 42750 14860 ) ( 42750 14850 )
+      NEW metal1 ( 42070 12380 ) ( 41850 12380 )
+      NEW metal1 ( 41850 12380 ) ( 41850 12600 )
+      NEW metal1 ( 42750 12600 ) via1
+      NEW metal1 ( 42750 14850 ) via1 ;
+  - $abc$813$new_n112 ( $abc$813$blif$813$43 ZN ) ( $abc$813$blif$813$44 B1 ) ( $abc$813$blif$813$71 B )
+    + ROUTED metal2 ( 30150 20250 ) ( 30150 26100 )
+      NEW metal1 ( 30070 26070 ) ( 30150 26070 )
+      NEW metal1 ( 30150 26070 ) ( 30150 26100 )
+      NEW metal1 ( 30180 20430 ) ( 30150 20430 )
+      NEW metal1 ( 30150 20430 ) ( 30150 20250 )
+      NEW metal1 ( 30220 23300 ) ( 30150 23300 )
+      NEW metal1 ( 30150 23300 ) ( 30150 23400 )
+      NEW metal1 ( 30150 23400 ) via1
+      NEW metal1 ( 30150 26100 ) via1
+      NEW metal1 ( 30150 20250 ) via1 ;
+  - $abc$813$new_n75 ( $abc$813$blif$813$44 B2 ) ( $abc$813$blif$813$6 ZN ) ( $abc$813$blif$813$71 A )
+    + ROUTED metal1 ( 29250 20250 ) ( 29700 20250 )
+      NEW metal1 ( 29250 20700 ) ( 29700 20700 )
+      NEW metal1 ( 29250 20250 ) ( 29250 20700 )
+      NEW metal2 ( 29700 20700 ) ( 29700 23850 )
+      NEW metal1 ( 29530 20430 ) ( 29700 20430 )
+      NEW metal1 ( 29700 20430 ) ( 29700 20250 )
+      NEW metal1 ( 29080 20600 ) ( 29250 20600 )
+      NEW metal1 ( 29250 20600 ) ( 29250 20700 )
+      NEW metal1 ( 29900 23790 ) ( 29700 23790 )
+      NEW metal1 ( 29700 23790 ) ( 29700 23850 )
+      NEW metal1 ( 29700 23850 ) via1
+      NEW metal1 ( 29700 20700 ) via1 ;
+  - $abc$813$new_n113 ( $abc$813$blif$813$44 ZN ) ( $abc$813$blif$813$45 B1 ) ( $abc$813$blif$813$77 B )
+    + ROUTED metal1 ( 26550 17550 ) ( 27000 17550 )
+      NEW metal1 ( 27000 21150 ) ( 30150 21150 )
+      NEW metal1 ( 27000 20250 ) ( 27000 21150 )
+      NEW metal1 ( 30150 20700 ) ( 30150 21150 )
+      NEW metal2 ( 27000 17550 ) ( 27000 20250 )
+      NEW metal1 ( 30040 20740 ) ( 30150 20740 )
+      NEW metal1 ( 30150 20740 ) ( 30150 20700 )
+      NEW metal1 ( 27150 20430 ) ( 27000 20430 )
+      NEW metal1 ( 27000 20430 ) ( 27000 20250 )
+      NEW metal1 ( 26730 17730 ) ( 26550 17730 )
+      NEW metal1 ( 26550 17730 ) ( 26550 17550 )
+      NEW metal1 ( 27000 17550 ) via1
+      NEW metal1 ( 27000 20250 ) via1 ;
+  - $abc$813$new_n114 ( $abc$813$blif$813$45 ZN ) ( $abc$813$blif$813$46 B1 ) ( $abc$813$blif$813$85 B )
+    + ROUTED metal1 ( 26550 19800 ) ( 28350 19800 )
+      NEW metal1 ( 28350 24750 ) ( 34200 24750 )
+      NEW metal1 ( 15300 31950 ) ( 15750 31950 )
+      NEW metal3 ( 19350 24300 ) ( 28350 24300 )
+      NEW metal3 ( 15300 32850 ) ( 19350 32850 )
+      NEW metal2 ( 15300 31950 ) ( 15300 32850 )
+      NEW metal2 ( 28350 19800 ) ( 28350 24750 )
+      NEW metal2 ( 34200 24750 ) ( 34200 26100 )
+      NEW metal4 ( 19350 24300 ) ( 19350 32850 )
+      NEW metal1 ( 27030 20470 ) ( 26550 20470 )
+      NEW metal1 ( 26550 20470 ) ( 26550 19800 )
+      NEW metal1 ( 34360 26030 ) ( 34200 26030 )
+      NEW metal1 ( 34200 26030 ) ( 34200 26100 )
+      NEW metal1 ( 15780 31910 ) ( 15750 31910 )
+      NEW metal1 ( 15750 31910 ) ( 15750 31950 )
+      NEW metal1 ( 34200 26100 ) via1
+      NEW metal1 ( 34200 24750 ) via1
+      NEW metal1 ( 28350 24750 ) via1
+      NEW metal1 ( 28350 19800 ) via1
+      NEW metal1 ( 15300 31950 ) via1
+      NEW metal2 ( 15300 32850 ) via2
+      NEW metal3 ( 19350 32850 ) via3
+      NEW metal3 ( 19350 24300 ) via3
+      NEW metal2 ( 28350 24300 ) via2 ;
+  - $abc$813$new_n115 ( $abc$813$blif$813$46 ZN ) ( $abc$813$blif$813$47 B1 ) ( $abc$813$blif$813$89 B )
+    + ROUTED metal1 ( 31950 28350 ) ( 34200 28350 )
+      NEW metal1 ( 31950 28350 ) ( 31950 28800 )
+      NEW metal2 ( 34200 26550 ) ( 34200 29250 )
+      NEW metal1 ( 34220 26340 ) ( 34200 26340 )
+      NEW metal1 ( 34200 26340 ) ( 34200 26550 )
+      NEW metal1 ( 33990 29180 ) ( 34200 29180 )
+      NEW metal1 ( 34200 29180 ) ( 34200 29250 )
+      NEW metal1 ( 32050 28930 ) ( 31950 28930 )
+      NEW metal1 ( 31950 28930 ) ( 31950 28800 )
+      NEW metal1 ( 34200 29250 ) via1
+      NEW metal1 ( 34200 26550 ) via1
+      NEW metal1 ( 34200 28350 ) via1 ;
+  - $abc$813$new_n116 ( $abc$813$blif$813$47 ZN ) ( $abc$813$blif$813$48 B2 ) ( $abc$813$blif$813$95 B )
+    + ROUTED metal1 ( 33750 27000 ) ( 39150 27000 )
+      NEW metal1 ( 36900 26100 ) ( 36900 27000 )
+      NEW metal1 ( 39150 26100 ) ( 39150 27000 )
+      NEW metal2 ( 33750 27000 ) ( 33750 29250 )
+      NEW metal1 ( 33870 29140 ) ( 33750 29140 )
+      NEW metal1 ( 33750 29140 ) ( 33750 29250 )
+      NEW metal1 ( 39030 26030 ) ( 39150 26030 )
+      NEW metal1 ( 39150 26030 ) ( 39150 26100 )
+      NEW metal1 ( 37060 26310 ) ( 36900 26310 )
+      NEW metal1 ( 36900 26310 ) ( 36900 26100 )
+      NEW metal1 ( 33750 27000 ) via1
+      NEW metal1 ( 33750 29250 ) via1 ;
+  - $abc$813$new_n74 ( $abc$813$blif$813$48 A ) ( $abc$813$blif$813$5 ZN )
+    + ROUTED metal1 ( 40050 25650 ) ( 40950 25650 )
+      NEW metal1 ( 40050 25650 ) ( 40050 26100 )
+      NEW metal1 ( 40950 25650 ) ( 40950 26100 )
+      NEW metal1 ( 40060 26030 ) ( 40050 26030 )
+      NEW metal1 ( 40050 26030 ) ( 40050 26100 )
+      NEW metal1 ( 40860 26200 ) ( 40950 26200 )
+      NEW metal1 ( 40950 26200 ) ( 40950 26100 ) ;
+  - $abc$813$new_n76 ( $abc$813$blif$813$48 B1 ) ( $abc$813$blif$813$7 ZN )
+    + ROUTED metal1 ( 38700 25650 ) ( 39600 25650 )
+      NEW metal1 ( 38700 25650 ) ( 38700 26100 )
+      NEW metal1 ( 39600 25650 ) ( 39600 26100 )
+      NEW metal1 ( 39680 26030 ) ( 39600 26030 )
+      NEW metal1 ( 39600 26030 ) ( 39600 26100 )
+      NEW metal1 ( 38580 26200 ) ( 38700 26200 )
+      NEW metal1 ( 38700 26200 ) ( 38700 26100 ) ;
+  - $abc$813$new_n77 ( $abc$813$blif$813$50 B1 ) ( $abc$813$blif$813$8 ZN )
+    + ROUTED metal3 ( 18900 40050 ) ( 20700 40050 )
+      NEW metal2 ( 18900 40050 ) ( 18900 40500 )
+      NEW metal1 ( 18780 40380 ) ( 18900 40380 )
+      NEW metal1 ( 18900 40380 ) ( 18900 40500 )
+      NEW metal1 ( 20720 40200 ) ( 20700 40200 )
+      NEW metal1 ( 20700 40200 ) ( 20700 40050 )
+      NEW metal1 ( 20700 40050 ) via1
+      NEW metal2 ( 20700 40050 ) via2
+      NEW metal2 ( 18900 40050 ) via2
+      NEW metal1 ( 18900 40500 ) via1 ;
+  - $abc$813$new_n78 ( $abc$813$blif$813$54 B2 ) ( $abc$813$blif$813$9 ZN )
+    + ROUTED metal1 ( 25200 31500 ) ( 25650 31500 )
+      NEW metal1 ( 25200 31500 ) ( 25200 31950 )
+      NEW metal1 ( 25730 31630 ) ( 25650 31630 )
+      NEW metal1 ( 25650 31630 ) ( 25650 31500 )
+      NEW metal1 ( 25280 31800 ) ( 25200 31800 )
+      NEW metal1 ( 25200 31800 ) ( 25200 31950 ) ;
+  - $abc$813$new_n125 ( $abc$813$blif$813$56 ZN ) ( $abc$813$blif$813$57 B )
+    + ROUTED metal1 ( 38700 9900 ) ( 40950 9900 )
+      NEW metal1 ( 38700 9450 ) ( 38700 9900 )
+      NEW metal1 ( 40950 9450 ) ( 40950 9900 )
+      NEW metal1 ( 38780 9540 ) ( 38700 9540 )
+      NEW metal1 ( 38700 9540 ) ( 38700 9450 )
+      NEW metal1 ( 40860 9510 ) ( 40950 9510 )
+      NEW metal1 ( 40950 9510 ) ( 40950 9450 ) ;
+  - $abc$813$new_n126 ( $abc$813$blif$813$57 ZN ) ( $abc$813$blif$813$58 B )
+    + ROUTED metal1 ( 41400 9450 ) ( 43200 9450 )
+      NEW metal2 ( 43200 9450 ) ( 43200 12600 )
+      NEW metal1 ( 41270 9550 ) ( 41400 9550 )
+      NEW metal1 ( 41400 9550 ) ( 41400 9450 )
+      NEW metal1 ( 43210 12380 ) ( 43200 12380 )
+      NEW metal1 ( 43200 12380 ) ( 43200 12600 )
+      NEW metal1 ( 43200 12600 ) via1
+      NEW metal1 ( 43200 9450 ) via1 ;
+  - $abc$813$new_n127 ( $abc$813$blif$813$58 Z ) ( $abc$813$blif$813$63 B2 )
+    + ROUTED metal1 ( 42750 12150 ) ( 44100 12150 )
+      NEW metal3 ( 25200 12150 ) ( 42750 12150 )
+      NEW metal2 ( 25200 12150 ) ( 25200 12600 )
+      NEW metal1 ( 43890 12180 ) ( 44100 12180 )
+      NEW metal1 ( 44100 12180 ) ( 44100 12150 )
+      NEW metal1 ( 25350 12380 ) ( 25200 12380 )
+      NEW metal1 ( 25200 12380 ) ( 25200 12600 )
+      NEW metal1 ( 25200 12600 ) via1
+      NEW metal2 ( 25200 12150 ) via2
+      NEW metal2 ( 42750 12150 ) via2
+      NEW metal1 ( 42750 12150 ) via1 ;
+  - $abc$813$new_n131 ( $abc$813$blif$813$62 ZN ) ( $abc$813$blif$813$63 A )
+    + ROUTED metal1 ( 25650 9450 ) ( 26550 9450 )
+      NEW metal1 ( 25650 9000 ) ( 25650 9450 )
+      NEW metal2 ( 26550 9450 ) ( 26550 12600 )
+      NEW metal1 ( 25850 9160 ) ( 25650 9160 )
+      NEW metal1 ( 25650 9160 ) ( 25650 9000 )
+      NEW metal1 ( 26380 12380 ) ( 26550 12380 )
+      NEW metal1 ( 26550 12380 ) ( 26550 12600 )
+      NEW metal1 ( 26550 12600 ) via1
+      NEW metal1 ( 26550 9450 ) via1 ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$780 ( $abc$813$blif$813$63 ZN ) ( $auto$ff.cc:337:slice$203 D )
+    + ROUTED metal1 ( 27450 9450 ) ( 27900 9450 )
+      NEW metal1 ( 25650 12150 ) ( 27450 12150 )
+      NEW metal2 ( 27450 9450 ) ( 27450 12150 )
+      NEW metal1 ( 25860 12070 ) ( 25650 12070 )
+      NEW metal1 ( 25650 12070 ) ( 25650 12150 )
+      NEW metal1 ( 27940 9310 ) ( 27900 9310 )
+      NEW metal1 ( 27900 9310 ) ( 27900 9450 )
+      NEW metal1 ( 27450 9450 ) via1
+      NEW metal1 ( 27450 12150 ) via1 ;
+  - $abc$813$new_n133 ( $abc$813$blif$813$64 ZN ) ( $abc$813$blif$813$65 A )
+    + ROUTED metal1 ( 9000 12150 ) ( 10800 12150 )
+      NEW metal1 ( 8100 12600 ) ( 8550 12600 )
+      NEW metal2 ( 8550 12600 ) ( 9000 12600 )
+      NEW metal2 ( 9000 12150 ) ( 9000 12600 )
+      NEW metal1 ( 10720 12310 ) ( 10800 12310 )
+      NEW metal1 ( 10800 12310 ) ( 10800 12150 )
+      NEW metal1 ( 8230 12380 ) ( 8100 12380 )
+      NEW metal1 ( 8100 12380 ) ( 8100 12600 )
+      NEW metal1 ( 8550 12600 ) via1
+      NEW metal1 ( 9000 12150 ) via1 ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$778 ( $abc$813$blif$813$65 ZN ) ( $auto$ff.cc:337:slice$188 D )
+    + ROUTED metal1 ( 8550 9450 ) ( 9450 9450 )
+      NEW metal2 ( 8550 9450 ) ( 8550 12150 )
+      NEW metal1 ( 8560 12200 ) ( 8550 12200 )
+      NEW metal1 ( 8550 12200 ) ( 8550 12150 )
+      NEW metal1 ( 9320 9310 ) ( 9450 9310 )
+      NEW metal1 ( 9450 9310 ) ( 9450 9450 )
+      NEW metal1 ( 8550 9450 ) via1
+      NEW metal1 ( 8550 12150 ) via1 ;
+  - $abc$813$new_n135 ( $abc$813$blif$813$66 Z ) ( $abc$813$blif$813$68 B1 )
+    + ROUTED metal1 ( 11250 31500 ) ( 11700 31500 )
+      NEW metal1 ( 11250 36900 ) ( 11700 36900 )
+      NEW metal2 ( 11250 31500 ) ( 11250 36900 )
+      NEW metal1 ( 11600 31660 ) ( 11700 31660 )
+      NEW metal1 ( 11700 31660 ) ( 11700 31500 )
+      NEW metal1 ( 12330 37230 ) ( 11700 37230 )
+      NEW metal1 ( 11700 37230 ) ( 11700 36900 )
+      NEW metal1 ( 11250 36900 ) via1
+      NEW metal1 ( 11250 31500 ) via1 ;
+  - $abc$813$new_n136 ( $abc$813$blif$813$67 ZN ) ( $abc$813$blif$813$68 A )
+    + ROUTED metal1 ( 12600 38250 ) ( 20700 38250 )
+      NEW metal1 ( 12600 37350 ) ( 12600 38250 )
+      NEW metal2 ( 20700 37350 ) ( 20700 38250 )
+      NEW metal1 ( 20720 37150 ) ( 20700 37150 )
+      NEW metal1 ( 20700 37150 ) ( 20700 37350 )
+      NEW metal1 ( 12700 37230 ) ( 12600 37230 )
+      NEW metal1 ( 12600 37230 ) ( 12600 37350 )
+      NEW metal1 ( 20700 38250 ) via1
+      NEW metal1 ( 20700 37350 ) via1 ;
+  - $abc$813$new_n137 ( $abc$813$blif$813$68 ZN ) ( $abc$813$blif$813$70 B1 )
+    + ROUTED metal1 ( 10800 37800 ) ( 12150 37800 )
+      NEW metal1 ( 10800 37350 ) ( 10800 37800 )
+      NEW metal1 ( 12150 37350 ) ( 12150 37800 )
+      NEW metal1 ( 12210 37270 ) ( 12150 37270 )
+      NEW metal1 ( 12150 37270 ) ( 12150 37350 )
+      NEW metal1 ( 10800 37230 ) ( 10800 37350 ) ;
+  - $abc$813$new_n138 ( $abc$813$blif$813$69 ZN ) ( $abc$813$blif$813$70 A )
+    + ROUTED metal1 ( 9000 37350 ) ( 9900 37350 )
+      NEW metal3 ( 9900 37350 ) ( 11250 37350 )
+      NEW metal1 ( 9130 37160 ) ( 9000 37160 )
+      NEW metal1 ( 9000 37160 ) ( 9000 37350 )
+      NEW metal1 ( 11180 37230 ) ( 11250 37230 )
+      NEW metal1 ( 11250 37230 ) ( 11250 37350 )
+      NEW metal1 ( 11250 37350 ) via1
+      NEW metal2 ( 11250 37350 ) via2
+      NEW metal2 ( 9900 37350 ) via2
+      NEW metal1 ( 9900 37350 ) via1 ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$776 ( $abc$813$blif$813$70 ZN ) ( $auto$ff.cc:337:slice$189 D )
+    + ROUTED metal1 ( 9450 20700 ) ( 9900 20700 )
+      NEW metal1 ( 9900 36900 ) ( 10350 36900 )
+      NEW metal2 ( 9900 20700 ) ( 9900 36900 )
+      NEW metal1 ( 10660 37540 ) ( 10350 37540 )
+      NEW metal1 ( 10350 37540 ) ( 10350 36900 )
+      NEW metal1 ( 9320 20510 ) ( 9450 20510 )
+      NEW metal1 ( 9450 20510 ) ( 9450 20700 )
+      NEW metal1 ( 9900 20700 ) via1
+      NEW metal1 ( 9900 36900 ) via1 ;
+  - $abc$813$new_n140 ( $abc$813$blif$813$71 ZN ) ( $abc$813$blif$813$73 A2 )
+    + ROUTED metal1 ( 30600 23400 ) ( 31050 23400 )
+      NEW metal3 ( 12150 24750 ) ( 31050 24750 )
+      NEW metal2 ( 31050 23400 ) ( 31050 24750 )
+      NEW metal4 ( 12150 24750 ) ( 12150 40500 )
+      NEW metal1 ( 30630 23260 ) ( 30600 23260 )
+      NEW metal1 ( 30600 23260 ) ( 30600 23400 )
+      NEW metal1 ( 11940 40380 ) ( 12150 40380 )
+      NEW metal1 ( 12150 40380 ) ( 12150 40500 )
+      NEW metal1 ( 12150 40500 ) via1
+      NEW metal2 ( 12150 40500 ) via2
+      NEW metal3 ( 12150 40500 ) via3
+      NEW metal3 ( 12150 24750 ) via3
+      NEW metal2 ( 31050 24750 ) via2
+      NEW metal1 ( 31050 23400 ) via1 ;
+  - $abc$813$new_n141 ( $abc$813$blif$813$72 ZN ) ( $abc$813$blif$813$73 B1 )
+    + ROUTED metal1 ( 11700 40050 ) ( 13050 40050 )
+      NEW metal1 ( 10800 40500 ) ( 11250 40500 )
+      NEW metal2 ( 11250 40500 ) ( 11700 40500 )
+      NEW metal2 ( 11700 40050 ) ( 11700 40500 )
+      NEW metal1 ( 12940 40070 ) ( 13050 40070 )
+      NEW metal1 ( 13050 40070 ) ( 13050 40050 )
+      NEW metal1 ( 10910 40380 ) ( 10800 40380 )
+      NEW metal1 ( 10800 40380 ) ( 10800 40500 )
+      NEW metal1 ( 11250 40500 ) via1
+      NEW metal1 ( 11700 40050 ) via1 ;
+  - $abc$813$new_n142 ( $abc$813$blif$813$73 ZN ) ( $abc$813$blif$813$75 B1 )
+    + ROUTED metal2 ( 11250 37800 ) ( 11700 37800 )
+      NEW metal2 ( 11250 37800 ) ( 11250 40050 )
+      NEW metal2 ( 11700 34650 ) ( 11700 37800 )
+      NEW metal1 ( 11450 40160 ) ( 11250 40160 )
+      NEW metal1 ( 11250 40160 ) ( 11250 40050 )
+      NEW metal1 ( 11670 34780 ) ( 11700 34780 )
+      NEW metal1 ( 11700 34780 ) ( 11700 34650 )
+      NEW metal1 ( 11700 34650 ) via1
+      NEW metal1 ( 11250 40050 ) via1 ;
+  - $abc$813$new_n143 ( $abc$813$blif$813$74 ZN ) ( $abc$813$blif$813$76 A1 )
+    + ROUTED metal1 ( 10800 36000 ) ( 27000 36000 )
+      NEW metal1 ( 10800 34650 ) ( 10800 36000 )
+      NEW metal2 ( 27000 34650 ) ( 27000 36000 )
+      NEW metal1 ( 26990 34600 ) ( 27000 34600 )
+      NEW metal1 ( 27000 34600 ) ( 27000 34650 )
+      NEW metal1 ( 10800 34780 ) ( 10800 34650 )
+      NEW metal1 ( 27000 36000 ) via1
+      NEW metal1 ( 27000 34650 ) via1 ;
+  - $abc$813$new_n144 ( $abc$813$blif$813$75 ZN ) ( $abc$813$blif$813$76 A2 )
+    + ROUTED metal3 ( 10350 34650 ) ( 12150 34650 )
+      NEW metal1 ( 12170 34850 ) ( 12150 34850 )
+      NEW metal1 ( 12150 34850 ) ( 12150 34650 )
+      NEW metal1 ( 10150 34780 ) ( 10350 34780 )
+      NEW metal1 ( 10350 34780 ) ( 10350 34650 )
+      NEW metal1 ( 10350 34650 ) via1
+      NEW metal2 ( 10350 34650 ) via2
+      NEW metal2 ( 12150 34650 ) via2
+      NEW metal1 ( 12150 34650 ) via1 ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$774 ( $abc$813$blif$813$76 ZN ) ( $auto$ff.cc:337:slice$190 D )
+    + ROUTED metal1 ( 9900 14850 ) ( 10350 14850 )
+      NEW metal2 ( 10350 14850 ) ( 10350 34200 )
+      NEW metal1 ( 10650 34600 ) ( 10350 34600 )
+      NEW metal1 ( 10350 34600 ) ( 10350 34200 )
+      NEW metal1 ( 10080 14910 ) ( 9900 14910 )
+      NEW metal1 ( 9900 14910 ) ( 9900 14850 )
+      NEW metal1 ( 10350 14850 ) via1
+      NEW metal1 ( 10350 34200 ) via1 ;
+  - $abc$813$new_n146 ( $abc$813$blif$813$77 Z ) ( $abc$813$blif$813$80 B1 )
+    + ROUTED metal1 ( 27000 18000 ) ( 27450 18000 )
+      NEW metal1 ( 25650 28800 ) ( 26100 28800 )
+      NEW metal3 ( 25650 22950 ) ( 27450 22950 )
+      NEW metal2 ( 25650 22950 ) ( 25650 28800 )
+      NEW metal2 ( 27450 18000 ) ( 27450 22950 )
+      NEW metal1 ( 27180 17940 ) ( 27000 17940 )
+      NEW metal1 ( 27000 17940 ) ( 27000 18000 )
+      NEW metal1 ( 26390 29180 ) ( 26100 29180 )
+      NEW metal1 ( 26100 29180 ) ( 26100 28800 )
+      NEW metal1 ( 25650 28800 ) via1
+      NEW metal2 ( 25650 22950 ) via2
+      NEW metal2 ( 27450 22950 ) via2
+      NEW metal1 ( 27450 18000 ) via1 ;
+  - $abc$813$new_n147 ( $abc$813$blif$813$78 ZN ) ( $abc$813$blif$813$79 A2 )
+    + ROUTED metal1 ( 24750 40050 ) ( 25650 40050 )
+      NEW metal1 ( 25650 40050 ) ( 25650 40500 )
+      NEW metal1 ( 24720 40070 ) ( 24750 40070 )
+      NEW metal1 ( 24750 40070 ) ( 24750 40050 )
+      NEW metal1 ( 25730 40380 ) ( 25650 40380 )
+      NEW metal1 ( 25650 40380 ) ( 25650 40500 ) ;
+  - $abc$813$new_n148 ( $abc$813$blif$813$79 ZN ) ( $abc$813$blif$813$80 A )
+    + ROUTED metal1 ( 26100 40050 ) ( 26550 40050 )
+      NEW metal2 ( 26550 29250 ) ( 26550 40050 )
+      NEW metal1 ( 26230 40200 ) ( 26100 40200 )
+      NEW metal1 ( 26100 40200 ) ( 26100 40050 )
+      NEW metal1 ( 26760 29180 ) ( 26550 29180 )
+      NEW metal1 ( 26550 29180 ) ( 26550 29250 )
+      NEW metal1 ( 26550 29250 ) via1
+      NEW metal1 ( 26550 40050 ) via1 ;
+  - $abc$813$new_n149 ( $abc$813$blif$813$80 ZN ) ( $abc$813$blif$813$82 B1 ) ;
+  - $abc$813$new_n150 ( $abc$813$blif$813$81 ZN ) ( $abc$813$blif$813$82 A )
+    + ROUTED metal1 ( 13950 29700 ) ( 16200 29700 )
+      NEW metal1 ( 13950 29250 ) ( 13950 29700 )
+      NEW metal1 ( 16200 29250 ) ( 16200 29700 )
+      NEW metal1 ( 14070 29250 ) ( 13950 29250 )
+      NEW metal1 ( 16120 29180 ) ( 16200 29180 )
+      NEW metal1 ( 16200 29180 ) ( 16200 29250 ) ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$772 ( $abc$813$blif$813$82 ZN ) ( $auto$ff.cc:337:slice$191 D )
+    + ROUTED metal1 ( 16650 20700 ) ( 17100 20700 )
+      NEW metal1 ( 15750 28800 ) ( 16650 28800 )
+      NEW metal2 ( 16650 20700 ) ( 16650 28800 )
+      NEW metal1 ( 15600 28870 ) ( 15750 28870 )
+      NEW metal1 ( 15750 28870 ) ( 15750 28800 )
+      NEW metal1 ( 16920 20510 ) ( 17100 20510 )
+      NEW metal1 ( 17100 20510 ) ( 17100 20700 )
+      NEW metal1 ( 16650 20700 ) via1
+      NEW metal1 ( 16650 28800 ) via1 ;
+  - $abc$813$new_n152 ( $abc$813$blif$813$83 ZN ) ( $abc$813$blif$813$84 A2 )
+    + ROUTED metal1 ( 16200 43200 ) ( 17100 43200 )
+      NEW metal2 ( 17100 40500 ) ( 17100 43200 )
+      NEW metal1 ( 16360 43140 ) ( 16200 43140 )
+      NEW metal1 ( 16200 43140 ) ( 16200 43200 )
+      NEW metal1 ( 16990 40380 ) ( 17100 40380 )
+      NEW metal1 ( 17100 40380 ) ( 17100 40500 )
+      NEW metal1 ( 17100 40500 ) via1
+      NEW metal1 ( 17100 43200 ) via1 ;
+  - $abc$813$new_n153 ( $abc$813$blif$813$84 ZN ) ( $abc$813$blif$813$86 A )
+    + ROUTED metal1 ( 17100 40050 ) ( 17550 40050 )
+      NEW metal2 ( 17100 37350 ) ( 17100 40050 )
+      NEW metal1 ( 17490 40200 ) ( 17550 40200 )
+      NEW metal1 ( 17550 40200 ) ( 17550 40050 )
+      NEW metal1 ( 17260 37230 ) ( 17100 37230 )
+      NEW metal1 ( 17100 37230 ) ( 17100 37350 )
+      NEW metal1 ( 17100 37350 ) via1
+      NEW metal1 ( 17100 40050 ) via1 ;
+  - $abc$813$new_n154 ( $abc$813$blif$813$85 ZN ) ( $abc$813$blif$813$86 B1 )
+    + ROUTED metal1 ( 16200 31950 ) ( 16650 31950 )
+      NEW metal2 ( 16650 31950 ) ( 16650 36900 )
+      NEW metal1 ( 16190 31950 ) ( 16200 31950 )
+      NEW metal1 ( 16890 37230 ) ( 16650 37230 )
+      NEW metal1 ( 16650 37230 ) ( 16650 36900 )
+      NEW metal1 ( 16650 36900 ) via1
+      NEW metal1 ( 16650 31950 ) via1 ;
+  - $abc$813$new_n155 ( $abc$813$blif$813$86 ZN ) ( $abc$813$blif$813$88 B1 )
+    + ROUTED metal1 ( 15300 37800 ) ( 16650 37800 )
+      NEW metal1 ( 15300 37350 ) ( 15300 37800 )
+      NEW metal1 ( 16650 37350 ) ( 16650 37800 )
+      NEW metal1 ( 16770 37270 ) ( 16650 37270 )
+      NEW metal1 ( 16650 37270 ) ( 16650 37350 )
+      NEW metal1 ( 15360 37230 ) ( 15300 37230 )
+      NEW metal1 ( 15300 37230 ) ( 15300 37350 ) ;
+  - $abc$813$new_n156 ( $abc$813$blif$813$87 ZN ) ( $abc$813$blif$813$88 A )
+    + ROUTED metal3 ( 15750 36450 ) ( 22500 36450 )
+      NEW metal2 ( 15750 36450 ) ( 15750 37350 )
+      NEW metal2 ( 22500 36450 ) ( 22500 37350 )
+      NEW metal1 ( 22430 37160 ) ( 22500 37160 )
+      NEW metal1 ( 22500 37160 ) ( 22500 37350 )
+      NEW metal1 ( 15740 37230 ) ( 15750 37230 )
+      NEW metal1 ( 15750 37230 ) ( 15750 37350 )
+      NEW metal1 ( 15750 37350 ) via1
+      NEW metal2 ( 15750 36450 ) via2
+      NEW metal2 ( 22500 36450 ) via2
+      NEW metal1 ( 22500 37350 ) via1 ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$770 ( $abc$813$blif$813$88 ZN ) ( $auto$ff.cc:337:slice$192 D )
+    + ROUTED metal1 ( 9450 18000 ) ( 12600 18000 )
+      NEW metal1 ( 12600 36450 ) ( 13950 36450 )
+      NEW metal1 ( 13950 36900 ) ( 14850 36900 )
+      NEW metal1 ( 13950 36450 ) ( 13950 36900 )
+      NEW metal2 ( 12600 18000 ) ( 12600 36450 )
+      NEW metal1 ( 15220 37540 ) ( 14850 37540 )
+      NEW metal1 ( 14850 37540 ) ( 14850 36900 )
+      NEW metal1 ( 9320 17900 ) ( 9450 17900 )
+      NEW metal1 ( 9450 17900 ) ( 9450 18000 )
+      NEW metal1 ( 12600 18000 ) via1
+      NEW metal1 ( 12600 36450 ) via1 ;
+  - $abc$813$new_n158 ( $abc$813$blif$813$89 Z ) ( $abc$813$blif$813$92 B1 )
+    + ROUTED metal1 ( 30150 29700 ) ( 32400 29700 )
+      NEW metal1 ( 13500 35550 ) ( 30150 35550 )
+      NEW metal1 ( 32400 29250 ) ( 32400 29700 )
+      NEW metal2 ( 13500 35550 ) ( 13500 36900 )
+      NEW metal2 ( 30150 29700 ) ( 30150 35550 )
+      NEW metal1 ( 32500 29140 ) ( 32400 29140 )
+      NEW metal1 ( 32400 29140 ) ( 32400 29250 )
+      NEW metal1 ( 13850 37230 ) ( 13500 37230 )
+      NEW metal1 ( 13500 37230 ) ( 13500 36900 )
+      NEW metal1 ( 13500 36900 ) via1
+      NEW metal1 ( 13500 35550 ) via1
+      NEW metal1 ( 30150 35550 ) via1
+      NEW metal1 ( 30150 29700 ) via1 ;
+  - $abc$813$new_n159 ( $abc$813$blif$813$90 ZN ) ( $abc$813$blif$813$91 A )
+    + ROUTED metal1 ( 11250 43200 ) ( 12150 43200 )
+      NEW metal1 ( 11250 42750 ) ( 11250 43200 )
+      NEW metal1 ( 12180 43140 ) ( 12150 43140 )
+      NEW metal1 ( 12150 43140 ) ( 12150 43200 )
+      NEW metal1 ( 11180 42830 ) ( 11250 42830 )
+      NEW metal1 ( 11250 42830 ) ( 11250 42750 ) ;
+  - $abc$813$new_n160 ( $abc$813$blif$813$91 ZN ) ( $abc$813$blif$813$92 A )
+    + ROUTED metal1 ( 10800 42300 ) ( 14400 42300 )
+      NEW metal1 ( 10800 42300 ) ( 10800 42750 )
+      NEW metal2 ( 14400 37350 ) ( 14400 42300 )
+      NEW metal1 ( 10690 42870 ) ( 10800 42870 )
+      NEW metal1 ( 10800 42870 ) ( 10800 42750 )
+      NEW metal1 ( 14220 37230 ) ( 14400 37230 )
+      NEW metal1 ( 14400 37230 ) ( 14400 37350 )
+      NEW metal1 ( 14400 37350 ) via1
+      NEW metal1 ( 14400 42300 ) via1 ;
+  - $abc$813$new_n161 ( $abc$813$blif$813$92 ZN ) ( $abc$813$blif$813$94 B1 )
+    + ROUTED metal2 ( 13950 34650 ) ( 13950 37350 )
+      NEW metal1 ( 13730 37270 ) ( 13950 37270 )
+      NEW metal1 ( 13950 37270 ) ( 13950 37350 )
+      NEW metal1 ( 13840 34780 ) ( 13950 34780 )
+      NEW metal1 ( 13950 34780 ) ( 13950 34650 )
+      NEW metal1 ( 13950 34650 ) via1
+      NEW metal1 ( 13950 37350 ) via1 ;
+  - $abc$813$new_n162 ( $abc$813$blif$813$93 ZN ) ( $abc$813$blif$813$94 A )
+    + ROUTED metal3 ( 9000 34200 ) ( 14400 34200 )
+      NEW metal2 ( 9000 34200 ) ( 9000 34650 )
+      NEW metal2 ( 14400 34200 ) ( 14400 34650 )
+      NEW metal1 ( 9130 34850 ) ( 9000 34850 )
+      NEW metal1 ( 9000 34850 ) ( 9000 34650 )
+      NEW metal1 ( 14220 34780 ) ( 14400 34780 )
+      NEW metal1 ( 14400 34780 ) ( 14400 34650 )
+      NEW metal1 ( 14400 34650 ) via1
+      NEW metal2 ( 14400 34200 ) via2
+      NEW metal2 ( 9000 34200 ) via2
+      NEW metal1 ( 9000 34650 ) via1 ;
+  - $abc$813$auto$rtlil.cc:3445:MuxGate$768 ( $abc$813$blif$813$94 ZN ) ( $auto$ff.cc:337:slice$193 D )
+    + ROUTED metal1 ( 13500 23850 ) ( 17100 23850 )
+      NEW metal1 ( 17100 23400 ) ( 17100 23850 )
+      NEW metal2 ( 13500 23850 ) ( 13500 34650 )
+      NEW metal1 ( 13700 34470 ) ( 13500 34470 )
+      NEW metal1 ( 13500 34470 ) ( 13500 34650 )
+      NEW metal1 ( 16920 23500 ) ( 17100 23500 )
+      NEW metal1 ( 17100 23500 ) ( 17100 23400 )
+      NEW metal1 ( 13500 23850 ) via1
+      NEW metal1 ( 13500 34650 ) via1 ;
+  - $abc$813$new_n164 ( $abc$813$blif$813$95 ZN ) ( $abc$813$blif$813$96 A2 )
+    + ROUTED metal2 ( 37350 23400 ) ( 37350 26550 )
+      NEW metal1 ( 37470 26350 ) ( 37350 26350 )
+      NEW metal1 ( 37350 26350 ) ( 37350 26550 )
+      NEW metal1 ( 37510 23580 ) ( 37350 23580 )
+      NEW metal1 ( 37350 23580 ) ( 37350 23400 )
+      NEW metal1 ( 37350 23400 ) via1
+      NEW metal1 ( 37350 26550 ) via1 ;
+  - $abc$813$new_n166 ( $abc$813$blif$813$97 ZN ) ( $abc$813$blif$813$98 B2 )
+    + ROUTED metal1 ( 33750 23850 ) ( 34650 23850 )
+      NEW metal1 ( 33750 23400 ) ( 33750 23850 )
+      NEW metal1 ( 34650 23400 ) ( 34650 23850 )
+      NEW metal1 ( 33870 23540 ) ( 33750 23540 )
+      NEW metal1 ( 33750 23540 ) ( 33750 23400 )
+      NEW metal1 ( 34850 23580 ) ( 34650 23580 )
+      NEW metal1 ( 34650 23580 ) ( 34650 23400 ) ;
+  - $abc$813$new_n167 ( $abc$813$blif$813$98 ZN ) ( $abc$813$blif$813$99 A2 )
+    + ROUTED metal1 ( 35550 23850 ) ( 36450 23850 )
+      NEW metal1 ( 35550 23400 ) ( 35550 23850 )
+      NEW metal1 ( 36450 23400 ) ( 36450 23850 )
+      NEW metal1 ( 35360 23270 ) ( 35550 23270 )
+      NEW metal1 ( 35550 23270 ) ( 35550 23400 )
+      NEW metal1 ( 36370 23580 ) ( 36450 23580 )
+      NEW metal1 ( 36450 23580 ) ( 36450 23400 ) ;
+END NETS
+
+END DESIGN

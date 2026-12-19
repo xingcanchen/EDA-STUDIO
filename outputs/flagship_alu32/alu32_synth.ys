@@ -1,0 +1,18 @@
+read_verilog "C:/GPT_6,3/13_EDA_Studio/examples/rtl/alu32.v"
+hierarchy -check -top alu32
+proc
+opt
+fsm
+opt
+memory
+opt
+flatten
+techmap
+opt
+dfflibmap -liberty "C:/GPT_6,3/13_EDA_Studio/pdks/nangate45/lib/NangateOpenCellLibrary_typical.lib"
+abc -liberty "C:/GPT_6,3/13_EDA_Studio/pdks/nangate45/lib/NangateOpenCellLibrary_typical.lib"
+clean
+opt_clean -purge
+stat -liberty "C:/GPT_6,3/13_EDA_Studio/pdks/nangate45/lib/NangateOpenCellLibrary_typical.lib"
+write_json "C:/GPT_6,3/13_EDA_Studio/outputs/flagship_alu32/alu32_yosys.json"
+write_verilog -noattr "C:/GPT_6,3/13_EDA_Studio/outputs/flagship_alu32/alu32_yosys.v"

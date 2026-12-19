@@ -1,0 +1,2034 @@
+{
+  "timestamp": "2026-12-19 10:33:11",
+  "omp_threads": 24,
+  "tools": {
+    "yosys": {
+      "installed": true,
+      "version": "Yosys 0.72+34 (git sha1 f91aacab1, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)",
+      "license": "ISC"
+    },
+    "yosys-abc": {
+      "installed": true,
+      "version": "UC Berkeley, ABC 1.01 (compiled Dec 19 2026 06:17:27)",
+      "license": "MIT-like (UC Berkeley)"
+    },
+    "iverilog": {
+      "installed": true,
+      "version": "Icarus Verilog version 14.0 (devel) (s20260301-1663-geace79c57-dirty)",
+      "license": "GPL-2.0+"
+    },
+    "vvp": {
+      "installed": true,
+      "version": "Icarus Verilog runtime version 14.0 (devel) (s20260301-1663-geace79c57-dirty)",
+      "license": "GPL-2.0+"
+    },
+    "verilator": {
+      "installed": true,
+      "version": "Verilator 5.055 devel rev v5.054-663-g3dd6e3d46 (mod)",
+      "license": "LGPL-3.0 / Artistic-2.0"
+    },
+    "openroad": {
+      "installed": false,
+      "version": null,
+      "license": "BSD-3-Clause"
+    },
+    "opensta": {
+      "installed": false,
+      "version": null,
+      "license": "BSD-3-Clause"
+    },
+    "klayout": {
+      "installed": false,
+      "version": null,
+      "license": "GPL-3.0"
+    }
+  },
+  "independent_sta_ref": {
+    "ok": true,
+    "validator": "independent_verify_sta_chain",
+    "chains_found": 1,
+    "py_setup_wns_dist_ns": 4.020747,
+    "py_setup_wns_lump_ns": 4.020724,
+    "py_hold_wns_ns": 0.419253,
+    "cpp_setup_wns_ns": null,
+    "diff_dist_ns": 0.0,
+    "diff_lump_ns": 0.0,
+    "tol_ns": 0.02,
+    "chains": [
+      {
+        "startpoint": "u_ff1/CK",
+        "endpoint": "u_ff2/D",
+        "arrival_dist_ns": 0.6592533375000001,
+        "arrival_lump_ns": 0.6592761750000001,
+        "required_setup_ns": 4.68,
+        "slack_setup_dist_ns": 4.0207466625,
+        "slack_setup_lump_ns": 4.020723824999999,
+        "slack_hold_dist_ns": 0.41925333750000016,
+        "trace": [
+          "u_ff1/Q",
+          "u_inv1/A",
+          "u_inv1/Y",
+          "u_buf1/A",
+          "u_buf1/Y",
+          "u_ff2/D"
+        ]
+      }
+    ]
+  },
+  "grad_check": {
+    "LSE": {
+      "ok": true,
+      "max_rel_error": 3.38674012679533e-07,
+      "max_abs_error": 3.0910305426345985e-09,
+      "num_checked": 40
+    },
+    "WA": {
+      "ok": true,
+      "max_rel_error": 3.2061591743063145e-08,
+      "max_abs_error": 8.613313617900076e-09,
+      "num_checked": 40
+    }
+  },
+  "rtl_flagship": {
+    "adder8": {
+      "iverilog_ok": true,
+      "verilator_ok": true,
+      "verilator_warnings": 0,
+      "flow_ok": true,
+      "instances": 40,
+      "nets": 57,
+      "sequential": 0,
+      "hpwl_um": 353.649,
+      "routed_wl_um": 388.985,
+      "utilization": 0.434,
+      "wires": 492,
+      "vias": 145,
+      "stages": [
+        {
+          "stage": "rtl_load",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 103.36,
+          "summary": "Loaded Nangate45 (137 cells); Staged 1 RTL file(s) for [EXTERNAL: Yosys/ABC] synthesis"
+        },
+        {
+          "stage": "synthesis",
+          "status": "ok",
+          "provenance": "[EXTERNAL: Yosys/ABC]",
+          "runtime_ms": 520.2,
+          "summary": "[EXTERNAL: Yosys/ABC] mapped 40 cells (48.94 um^2)"
+        },
+        {
+          "stage": "netlist_check",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.75,
+          "summary": "Netlist checks clean"
+        },
+        {
+          "stage": "floorplan",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.09,
+          "summary": "[AUTONOMOUS] Floorplan (BStarTreeSA): 8 rows, 0 movable macros optimized, 26 IO pins placed, util=43.3962%"
+        },
+        {
+          "stage": "global_place",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 5.29,
+          "summary": "[AUTONOMOUS] Global Placement (AnalyticalWA, DCT-Electrostatic): HPWL 409.166 -> 356.591 um, overflow=0.123466, iters=120"
+        },
+        {
+          "stage": "legalize",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.11,
+          "summary": "Abacus legalization succeeded: 40 cells placed, avg_disp=0.307275 um, max_disp=0.68 um, 0 violations."
+        },
+        {
+          "stage": "detailed_place",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 1.45,
+          "summary": "Detailed placement complete: HPWL 362.966 -> 353.649 um (2.56704%), swaps=0, reorders=0, row_moves=5, ws_moves=11, legal=true."
+        },
+        {
+          "stage": "cts",
+          "status": "warn",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.01,
+          "summary": "No clock net or sequential clock sinks found in design."
+        },
+        {
+          "stage": "global_route",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 1.75,
+          "summary": "AStar global routing: 57/57 nets routed, WL=411.54 um, vias=131, overflow=0 (max=0)."
+        },
+        {
+          "stage": "detailed_route",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 2.13,
+          "summary": "Detailed routing: 57/57 nets routed, segments=492, vias=145, WL=388.985 um, pitch=450 DBU."
+        },
+        {
+          "stage": "drc",
+          "status": "warn",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 1.26,
+          "summary": "Educational/Research DRC only — NOT foundry sign-off DRC."
+        },
+        {
+          "stage": "sta",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.29,
+          "summary": "STA complete: nodes=154, edges=233, endpoints=9, setup_WNS=0 ns (0 viol), hold_WNS=0 ns (0 viol)"
+        },
+        {
+          "stage": "power_ir",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.4,
+          "summary": "Engineering approximation (not foundry sign-off IR/EM)."
+        },
+        {
+          "stage": "export_report",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 211.75,
+          "summary": "Exported 9 artifact(s) to C:\\GPT_6,3\\13_EDA_Studio\\outputs\\flagship_adder8"
+        }
+      ],
+      "drc": {
+        "ok": false,
+        "is_signoff": false,
+        "min_width": 0,
+        "min_spacing": 226,
+        "short": 229,
+        "open_net": 0,
+        "off_grid": 0,
+        "via_enclosure": 0,
+        "total": 455,
+        "sample_msgs": [
+          "[SHORT] Short between different nets on layer M1",
+          "[MIN_SPACING] Spacing 60 DBU < min spacing 130 DBU on layer M1",
+          "[MIN_SPACING] Spacing 60 DBU < min spacing 130 DBU on layer M1",
+          "[SHORT] Short between different nets on layer M1",
+          "[MIN_SPACING] Spacing 60 DBU < min spacing 130 DBU on layer M1",
+          "[MIN_SPACING] Spacing 40 DBU < min spacing 130 DBU on layer M1"
+        ]
+      },
+      "indep_hpwl": {
+        "ok": true,
+        "validator": "independent_verify_hpwl",
+        "py_hpwl_um": 353.6485,
+        "cpp_hpwl_um": null,
+        "abs_diff_um": 0.0,
+        "rel_diff": 0.0,
+        "nets_checked": 57,
+        "include_clock": false
+      },
+      "indep_legality": {
+        "ok": true,
+        "validator": "independent_verify_legality",
+        "total_instances": 40,
+        "unplaced": 0,
+        "out_of_bounds": 0,
+        "row_misaligned": 0,
+        "site_misaligned": 0,
+        "blockage_violations": 0,
+        "overlap_pairs": 0,
+        "samples": []
+      },
+      "indep_conn": {
+        "ok": true,
+        "validator": "independent_verify_connectivity",
+        "total_instances": 40,
+        "total_nets": 57,
+        "unknown_cells": [],
+        "duplicate_instances": [],
+        "dangling_pins": 0,
+        "floating_nets_count": 0,
+        "floating_nets_sample": [],
+        "multi_driver_nets": [],
+        "combinational_loops": 0,
+        "loop_samples": []
+      },
+      "gds_roundtrip_ok": true,
+      "gds_boundaries": 212,
+      "gds_paths": 492,
+      "total_runtime_ms": 848.82,
+      "metrics": {
+        "instances": 40,
+        "macros": 0,
+        "nets": 57,
+        "die_size_um": "18.1 × 19.2",
+        "utilization": 0.434,
+        "hpwl_um": 707297.0,
+        "legal": 1,
+        "routed_wl_um": 388.985,
+        "overflow": 0,
+        "drc_total": 455,
+        "drc_short": 229,
+        "drc_open": 0,
+        "setup_wns_ns": 0.0,
+        "setup_tns_ns": 0.0,
+        "hold_wns_ns": 0.0,
+        "hold_violations": 0,
+        "total_power_mw": 0.02238,
+        "internal_power_mw": 0.01124,
+        "switching_power_mw": 0.01001,
+        "leakage_power_mw": 0.00113,
+        "clock_power_mw": 0.0,
+        "vdd_min_v": 1.1,
+        "max_ir_drop_mv": 0.0005,
+        "avg_ir_drop_mv": 0.0002,
+        "peak_current_ma": 0.0005,
+        "clock_skew_ns": 0.0,
+        "clock_buffers": 0,
+        "total_runtime_ms": 848.82,
+        "peak_rss_mb": 691.094
+      },
+      "used_liberty_sta": true,
+      "setup_wns_ns": 0.0,
+      "setup_tns_ns": 0.0,
+      "hold_wns_ns": 0.0,
+      "total_power_mw": 0.0091,
+      "max_ir_drop_mv": 0.0003
+    },
+    "alu32": {
+      "iverilog_ok": true,
+      "verilator_ok": true,
+      "verilator_warnings": 0,
+      "flow_ok": true,
+      "instances": 1059,
+      "nets": 1148,
+      "sequential": 35,
+      "hpwl_um": 10644.269,
+      "routed_wl_um": 8234.655,
+      "utilization": 0.5395,
+      "wires": 8906,
+      "vias": 3368,
+      "stages": [
+        {
+          "stage": "rtl_load",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 122.98,
+          "summary": "Loaded Nangate45 (137 cells); Staged 1 RTL file(s) for [EXTERNAL: Yosys/ABC] synthesis"
+        },
+        {
+          "stage": "synthesis",
+          "status": "ok",
+          "provenance": "[EXTERNAL: Yosys/ABC]",
+          "runtime_ms": 800.9,
+          "summary": "[EXTERNAL: Yosys/ABC] mapped 1044 cells (1320.96 um^2)"
+        },
+        {
+          "stage": "netlist_check",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 1.49,
+          "summary": "Netlist checks clean"
+        },
+        {
+          "stage": "floorplan",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.52,
+          "summary": "[AUTONOMOUS] Floorplan (BStarTreeSA): 36 rows, 0 movable macros optimized, 104 IO pins placed, util=53.4668%"
+        },
+        {
+          "stage": "global_place",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 46.8,
+          "summary": "[AUTONOMOUS] Global Placement (AnalyticalWA, DCT-Electrostatic): HPWL 5362.91 -> 10262.6 um, overflow=0.220564, iters=120"
+        },
+        {
+          "stage": "legalize",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 3.27,
+          "summary": "Abacus legalization succeeded: 1044 cells placed, avg_disp=1.0733 um, max_disp=3.6285 um, 0 violations."
+        },
+        {
+          "stage": "detailed_place",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 452.41,
+          "summary": "Detailed placement complete: HPWL 11093.8 -> 10644.3 um (4.05188%), swaps=353, reorders=129, row_moves=102, ws_moves=50, legal=true."
+        },
+        {
+          "stage": "cts",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.23,
+          "summary": "HTree CTS complete: sinks=35, buffers=15, max_fanout=5, WL=388.76 um, skew=0.0063846 ns, power=0.173503 mW."
+        },
+        {
+          "stage": "global_route",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 31.15,
+          "summary": "AStar global routing: 1112/1112 nets routed, WL=17335.5 um, vias=1608, overflow=0 (max=0)."
+        },
+        {
+          "stage": "detailed_route",
+          "status": "warn",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 134268.79,
+          "summary": "Detailed routing: 917/1112 nets routed, segments=8906, vias=3166, WL=8234.66 um, pitch=790 DBU."
+        },
+        {
+          "stage": "drc",
+          "status": "warn",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 20.23,
+          "summary": "Educational/Research DRC only — NOT foundry sign-off DRC."
+        },
+        {
+          "stage": "sta",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 5.92,
+          "summary": "STA complete: nodes=4008, edges=7544, endpoints=70, setup_WNS=0 ns (0 viol), hold_WNS=-0.0767216 ns (35 viol)"
+        },
+        {
+          "stage": "power_ir",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 1.18,
+          "summary": "Engineering approximation (not foundry sign-off IR/EM)."
+        },
+        {
+          "stage": "export_report",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 446.78,
+          "summary": "Exported 9 artifact(s) to C:\\GPT_6,3\\13_EDA_Studio\\outputs\\flagship_alu32"
+        }
+      ],
+      "drc": {
+        "ok": false,
+        "is_signoff": false,
+        "min_width": 0,
+        "min_spacing": 1133,
+        "short": 4434,
+        "open_net": 195,
+        "off_grid": 0,
+        "via_enclosure": 0,
+        "total": 5762,
+        "sample_msgs": [
+          "[SHORT] Short between different nets on layer M1",
+          "[MIN_SPACING] Spacing 30 DBU < min spacing 130 DBU on layer M1",
+          "[MIN_SPACING] Spacing 30 DBU < min spacing 130 DBU on layer M1",
+          "[SHORT] Short between different nets on layer M1",
+          "[SHORT] Short between different nets on layer M1",
+          "[SHORT] Short between different nets on layer M1"
+        ]
+      },
+      "indep_hpwl": {
+        "ok": true,
+        "validator": "independent_verify_hpwl",
+        "py_hpwl_um": 10644.269,
+        "cpp_hpwl_um": null,
+        "abs_diff_um": 0.0,
+        "rel_diff": 0.0,
+        "nets_checked": 1112,
+        "include_clock": false
+      },
+      "indep_legality": {
+        "ok": false,
+        "validator": "independent_verify_legality",
+        "total_instances": 1059,
+        "unplaced": 0,
+        "out_of_bounds": 0,
+        "row_misaligned": 0,
+        "site_misaligned": 0,
+        "blockage_violations": 0,
+        "overlap_pairs": 13,
+        "samples": [
+          "ovl:$auto$ff.cc:337:slice$2122<->cts_buf_0",
+          "ovl:$abc$3805$blif$3805$385<->cts_buf_1",
+          "ovl:$abc$3805$blif$3805$84<->cts_buf_2",
+          "ovl:$abc$3805$blif$3805$42<->cts_buf_2",
+          "ovl:$auto$ff.cc:337:slice$2129<->cts_buf_3",
+          "ovl:$auto$ff.cc:337:slice$2111<->cts_buf_4",
+          "ovl:$auto$ff.cc:337:slice$2135<->cts_buf_5",
+          "ovl:$abc$3805$blif$3805$179<->cts_buf_7",
+          "ovl:$auto$ff.cc:337:slice$2121<->cts_buf_8",
+          "ovl:$auto$ff.cc:337:slice$2114<->cts_buf_11",
+          "ovl:$auto$ff.cc:337:slice$2143<->cts_buf_13",
+          "ovl:$abc$3805$blif$3805$504<->cts_buf_14",
+          "ovl:$abc$3805$blif$3805$505<->cts_buf_14"
+        ]
+      },
+      "indep_conn": {
+        "ok": true,
+        "validator": "independent_verify_connectivity",
+        "total_instances": 1059,
+        "total_nets": 1148,
+        "unknown_cells": [],
+        "duplicate_instances": [],
+        "dangling_pins": 0,
+        "floating_nets_count": 35,
+        "floating_nets_sample": [
+          "$auto$dfflibmap.cc:453:dfflibmap$3801",
+          "$auto$dfflibmap.cc:453:dfflibmap$3800",
+          "$auto$dfflibmap.cc:453:dfflibmap$3799",
+          "$auto$dfflibmap.cc:453:dfflibmap$3798",
+          "$auto$dfflibmap.cc:453:dfflibmap$3797",
+          "$auto$dfflibmap.cc:453:dfflibmap$3796",
+          "$auto$dfflibmap.cc:453:dfflibmap$3795",
+          "$auto$dfflibmap.cc:453:dfflibmap$3794",
+          "$auto$dfflibmap.cc:453:dfflibmap$3793",
+          "$auto$dfflibmap.cc:453:dfflibmap$3792",
+          "$auto$dfflibmap.cc:453:dfflibmap$3791",
+          "$auto$dfflibmap.cc:453:dfflibmap$3790",
+          "$auto$dfflibmap.cc:453:dfflibmap$3789",
+          "$auto$dfflibmap.cc:453:dfflibmap$3788",
+          "$auto$dfflibmap.cc:453:dfflibmap$3787",
+          "$auto$dfflibmap.cc:453:dfflibmap$3786",
+          "$auto$dfflibmap.cc:453:dfflibmap$3785",
+          "$auto$dfflibmap.cc:453:dfflibmap$3784",
+          "$auto$dfflibmap.cc:453:dfflibmap$3783",
+          "$auto$dfflibmap.cc:453:dfflibmap$3782"
+        ],
+        "multi_driver_nets": [],
+        "combinational_loops": 0,
+        "loop_samples": []
+      },
+      "gds_roundtrip_ok": true,
+      "gds_boundaries": 4532,
+      "gds_paths": 8906,
+      "total_runtime_ms": 136202.65,
+      "metrics": {
+        "instances": 1059,
+        "macros": 0,
+        "nets": 1148,
+        "die_size_um": "57.0 × 58.4",
+        "utilization": 0.5395,
+        "hpwl_um": 21288538.0,
+        "legal": 1,
+        "routed_wl_um": 8234.655,
+        "overflow": 0,
+        "drc_total": 5000,
+        "drc_short": 4434,
+        "drc_open": 195,
+        "setup_wns_ns": 0.0,
+        "setup_tns_ns": 0.0,
+        "hold_wns_ns": -0.07672,
+        "hold_violations": 35,
+        "total_power_mw": 0.73924,
+        "internal_power_mw": 0.25576,
+        "switching_power_mw": 0.28933,
+        "leakage_power_mw": 0.02817,
+        "clock_power_mw": 0.16599,
+        "vdd_min_v": 1.09996,
+        "max_ir_drop_mv": 0.0394,
+        "avg_ir_drop_mv": 0.0161,
+        "peak_current_ma": 0.0063,
+        "clock_skew_ns": 0.00638,
+        "clock_buffers": 15,
+        "total_runtime_ms": 136202.646,
+        "peak_rss_mb": 762.566
+      },
+      "used_liberty_sta": true,
+      "setup_wns_ns": 0.0,
+      "setup_tns_ns": 0.0,
+      "hold_wns_ns": -0.0767,
+      "total_power_mw": 0.3156,
+      "max_ir_drop_mv": 0.0251
+    },
+    "counter": {
+      "iverilog_ok": true,
+      "verilator_ok": true,
+      "verilator_warnings": 0,
+      "flow_ok": true,
+      "instances": 170,
+      "nets": 200,
+      "sequential": 16,
+      "hpwl_um": 1735.646,
+      "routed_wl_um": 1682.455,
+      "utilization": 0.5301,
+      "wires": 1927,
+      "vias": 763,
+      "stages": [
+        {
+          "stage": "rtl_load",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 99.29,
+          "summary": "Loaded Nangate45 (137 cells); Staged 1 RTL file(s) for [EXTERNAL: Yosys/ABC] synthesis"
+        },
+        {
+          "stage": "synthesis",
+          "status": "ok",
+          "provenance": "[EXTERNAL: Yosys/ABC]",
+          "runtime_ms": 481.93,
+          "summary": "[EXTERNAL: Yosys/ABC] mapped 163 cells (247.11 um^2)"
+        },
+        {
+          "stage": "netlist_check",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.51,
+          "summary": "Netlist checks clean"
+        },
+        {
+          "stage": "floorplan",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.15,
+          "summary": "[AUTONOMOUS] Floorplan (BStarTreeSA): 16 rows, 0 movable macros optimized, 38 IO pins placed, util=51.8415%"
+        },
+        {
+          "stage": "global_place",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 9.89,
+          "summary": "[AUTONOMOUS] Global Placement (AnalyticalWA, DCT-Electrostatic): HPWL 1178.16 -> 1178.16 um, overflow=0, iters=120"
+        },
+        {
+          "stage": "legalize",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.44,
+          "summary": "Abacus legalization succeeded: 163 cells placed, avg_disp=24.8074 um, max_disp=31.36 um, 0 violations."
+        },
+        {
+          "stage": "detailed_place",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 32.39,
+          "summary": "Detailed placement complete: HPWL 3371.83 -> 1735.65 um (48.5251%), swaps=254, reorders=116, row_moves=43, ws_moves=20, legal=true."
+        },
+        {
+          "stage": "cts",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.08,
+          "summary": "HTree CTS complete: sinks=16, buffers=7, max_fanout=4, WL=102.825 um, skew=0.0020646 ns, power=0.0799595 mW."
+        },
+        {
+          "stage": "global_route",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 5.05,
+          "summary": "AStar global routing: 199/199 nets routed, WL=2318.23 um, vias=409, overflow=0 (max=0)."
+        },
+        {
+          "stage": "detailed_route",
+          "status": "warn",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 3461.6,
+          "summary": "Detailed routing: 183/199 nets routed, segments=1927, vias=668, WL=1682.45 um, pitch=450 DBU."
+        },
+        {
+          "stage": "drc",
+          "status": "warn",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 4.32,
+          "summary": "Educational/Research DRC only — NOT foundry sign-off DRC."
+        },
+        {
+          "stage": "sta",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 1.07,
+          "summary": "STA complete: nodes=660, edges=1348, endpoints=33, setup_WNS=0 ns (0 viol), hold_WNS=-0.129475 ns (33 viol)"
+        },
+        {
+          "stage": "power_ir",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.4,
+          "summary": "Engineering approximation (not foundry sign-off IR/EM)."
+        },
+        {
+          "stage": "export_report",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 254.66,
+          "summary": "Exported 9 artifact(s) to C:\\GPT_6,3\\13_EDA_Studio\\outputs\\flagship_counter"
+        }
+      ],
+      "drc": {
+        "ok": false,
+        "is_signoff": false,
+        "min_width": 0,
+        "min_spacing": 864,
+        "short": 795,
+        "open_net": 16,
+        "off_grid": 0,
+        "via_enclosure": 0,
+        "total": 1675,
+        "sample_msgs": [
+          "[MIN_SPACING] Spacing 90 DBU < min spacing 130 DBU on layer M1",
+          "[MIN_SPACING] Spacing 50 DBU < min spacing 130 DBU on layer M1",
+          "[MIN_SPACING] Spacing 110 DBU < min spacing 130 DBU on layer M1",
+          "[MIN_SPACING] Spacing 90 DBU < min spacing 130 DBU on layer M1",
+          "[SHORT] Short between different nets on layer M1",
+          "[SHORT] Short between different nets on layer M1"
+        ]
+      },
+      "indep_hpwl": {
+        "ok": true,
+        "validator": "independent_verify_hpwl",
+        "py_hpwl_um": 1735.6455,
+        "cpp_hpwl_um": null,
+        "abs_diff_um": 0.0,
+        "rel_diff": 0.0,
+        "nets_checked": 199,
+        "include_clock": false
+      },
+      "indep_legality": {
+        "ok": false,
+        "validator": "independent_verify_legality",
+        "total_instances": 170,
+        "unplaced": 0,
+        "out_of_bounds": 0,
+        "row_misaligned": 0,
+        "site_misaligned": 0,
+        "blockage_violations": 0,
+        "overlap_pairs": 6,
+        "samples": [
+          "ovl:$auto$ff.cc:337:slice$189<->cts_buf_1",
+          "ovl:$auto$ff.cc:337:slice$192<->cts_buf_2",
+          "ovl:$auto$ff.cc:337:slice$198<->cts_buf_3",
+          "ovl:$abc$813$blif$813$120<->cts_buf_4",
+          "ovl:$auto$ff.cc:337:slice$191<->cts_buf_5",
+          "ovl:$auto$ff.cc:337:slice$192<->cts_buf_6"
+        ]
+      },
+      "indep_conn": {
+        "ok": true,
+        "validator": "independent_verify_connectivity",
+        "total_instances": 170,
+        "total_nets": 200,
+        "unknown_cells": [],
+        "duplicate_instances": [],
+        "dangling_pins": 0,
+        "floating_nets_count": 0,
+        "floating_nets_sample": [],
+        "multi_driver_nets": [],
+        "combinational_loops": 0,
+        "loop_samples": []
+      },
+      "gds_roundtrip_ok": true,
+      "gds_boundaries": 972,
+      "gds_paths": 1927,
+      "total_runtime_ms": 4351.79,
+      "metrics": {
+        "instances": 170,
+        "macros": 0,
+        "nets": 200,
+        "die_size_um": "29.3 × 30.4",
+        "utilization": 0.5301,
+        "hpwl_um": 3471291.0,
+        "legal": 1,
+        "routed_wl_um": 1682.455,
+        "overflow": 0,
+        "drc_total": 1675,
+        "drc_short": 795,
+        "drc_open": 16,
+        "setup_wns_ns": 0.0,
+        "setup_tns_ns": 0.0,
+        "hold_wns_ns": -0.12947,
+        "hold_violations": 33,
+        "total_power_mw": 0.16209,
+        "internal_power_mw": 0.0365,
+        "switching_power_mw": 0.04506,
+        "leakage_power_mw": 0.00528,
+        "clock_power_mw": 0.07525,
+        "vdd_min_v": 1.09999,
+        "max_ir_drop_mv": 0.0069,
+        "avg_ir_drop_mv": 0.0021,
+        "peak_current_ma": 0.0033,
+        "clock_skew_ns": 0.00206,
+        "clock_buffers": 7,
+        "total_runtime_ms": 4351.789,
+        "peak_rss_mb": 762.566
+      },
+      "used_liberty_sta": true,
+      "setup_wns_ns": 0.0,
+      "setup_tns_ns": 0.0,
+      "hold_wns_ns": -0.1295,
+      "total_power_mw": 0.0735,
+      "max_ir_drop_mv": 0.005
+    },
+    "fifo": {
+      "iverilog_ok": true,
+      "verilator_ok": true,
+      "verilator_warnings": 0,
+      "flow_ok": true,
+      "instances": 544,
+      "nets": 642,
+      "sequential": 149,
+      "hpwl_um": 4899.807,
+      "routed_wl_um": 4951.985,
+      "utilization": 0.5611,
+      "wires": 5384,
+      "vias": 2274,
+      "stages": [
+        {
+          "stage": "rtl_load",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 121.5,
+          "summary": "Loaded Nangate45 (137 cells); Staged 1 RTL file(s) for [EXTERNAL: Yosys/ABC] synthesis"
+        },
+        {
+          "stage": "synthesis",
+          "status": "ok",
+          "provenance": "[EXTERNAL: Yosys/ABC]",
+          "runtime_ms": 581.92,
+          "summary": "[EXTERNAL: Yosys/ABC] mapped 481 cells (1281.85 um^2)"
+        },
+        {
+          "stage": "netlist_check",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.63,
+          "summary": "Netlist checks clean"
+        },
+        {
+          "stage": "floorplan",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.26,
+          "summary": "[AUTONOMOUS] Floorplan (BStarTreeSA): 35 rows, 0 movable macros optimized, 28 IO pins placed, util=53.9944%"
+        },
+        {
+          "stage": "global_place",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 13.54,
+          "summary": "[AUTONOMOUS] Global Placement (AnalyticalWA, DCT-Electrostatic): HPWL 2363.52 -> 4515.5 um, overflow=0.235277, iters=120"
+        },
+        {
+          "stage": "legalize",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.87,
+          "summary": "Abacus legalization succeeded: 481 cells placed, avg_disp=1.45892 um, max_disp=3.732 um, 0 violations."
+        },
+        {
+          "stage": "detailed_place",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 205.6,
+          "summary": "Detailed placement complete: HPWL 5173.07 -> 4899.81 um (5.2825%), swaps=154, reorders=46, row_moves=69, ws_moves=30, legal=true."
+        },
+        {
+          "stage": "cts",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.24,
+          "summary": "HTree CTS complete: sinks=149, buffers=63, max_fanout=5, WL=991.09 um, skew=0.0026442 ns, power=0.72327 mW."
+        },
+        {
+          "stage": "global_route",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 12.97,
+          "summary": "AStar global routing: 505/505 nets routed, WL=8664.13 um, vias=602, overflow=0 (max=0)."
+        },
+        {
+          "stage": "detailed_route",
+          "status": "warn",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 18073.48,
+          "summary": "Detailed routing: 457/505 nets routed, segments=5384, vias=1432, WL=4951.99 um, pitch=780 DBU."
+        },
+        {
+          "stage": "drc",
+          "status": "warn",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 8.96,
+          "summary": "Educational/Research DRC only — NOT foundry sign-off DRC."
+        },
+        {
+          "stage": "sta",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 3.84,
+          "summary": "STA complete: nodes=2157, edges=3740, endpoints=165, setup_WNS=0 ns (0 viol), hold_WNS=-0.136393 ns (164 viol)"
+        },
+        {
+          "stage": "power_ir",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.53,
+          "summary": "Engineering approximation (not foundry sign-off IR/EM)."
+        },
+        {
+          "stage": "export_report",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 327.72,
+          "summary": "Exported 9 artifact(s) to C:\\GPT_6,3\\13_EDA_Studio\\outputs\\flagship_fifo"
+        }
+      ],
+      "drc": {
+        "ok": false,
+        "is_signoff": false,
+        "min_width": 0,
+        "min_spacing": 462,
+        "short": 1998,
+        "open_net": 48,
+        "off_grid": 0,
+        "via_enclosure": 0,
+        "total": 2508,
+        "sample_msgs": [
+          "[SHORT] Short between different nets on layer M1",
+          "[SHORT] Short between different nets on layer M1",
+          "[SHORT] Short between different nets on layer M1",
+          "[SHORT] Short between different nets on layer M1",
+          "[SHORT] Short between different nets on layer M1",
+          "[SHORT] Short between different nets on layer M1"
+        ]
+      },
+      "indep_hpwl": {
+        "ok": true,
+        "validator": "independent_verify_hpwl",
+        "py_hpwl_um": 4899.8075,
+        "cpp_hpwl_um": null,
+        "abs_diff_um": 0.0,
+        "rel_diff": 0.0,
+        "nets_checked": 505,
+        "include_clock": false
+      },
+      "indep_legality": {
+        "ok": false,
+        "validator": "independent_verify_legality",
+        "total_instances": 544,
+        "unplaced": 0,
+        "out_of_bounds": 0,
+        "row_misaligned": 0,
+        "site_misaligned": 0,
+        "blockage_violations": 0,
+        "overlap_pairs": 57,
+        "samples": [
+          "ovl:$auto$ff.cc:337:slice$1636<->cts_buf_1",
+          "ovl:$auto$ff.cc:337:slice$1636<->cts_buf_2",
+          "ovl:$auto$ff.cc:337:slice$1621<->cts_buf_4",
+          "ovl:$auto$ff.cc:337:slice$1621<->cts_buf_5",
+          "ovl:$auto$ff.cc:337:slice$1503<->cts_buf_6",
+          "ovl:$abc$2578$blif$2578$16<->cts_buf_8",
+          "ovl:$auto$ff.cc:337:slice$1567<->cts_buf_8",
+          "ovl:$abc$2578$blif$2578$166<->cts_buf_10",
+          "ovl:$auto$ff.cc:337:slice$1498<->cts_buf_10",
+          "ovl:$auto$ff.cc:337:slice$1641<->cts_buf_11",
+          "ovl:$abc$2578$blif$2578$290<->cts_buf_12",
+          "ovl:$abc$2578$blif$2578$43<->cts_buf_13",
+          "ovl:$abc$2578$blif$2578$44<->cts_buf_13",
+          "ovl:$abc$2578$blif$2578$232<->cts_buf_14",
+          "ovl:$auto$ff.cc:337:slice$1486<->cts_buf_14",
+          "ovl:$abc$2578$blif$2578$266<->cts_buf_16",
+          "ovl:$auto$ff.cc:337:slice$1633<->cts_buf_17",
+          "ovl:$abc$2578$blif$2578$193<->cts_buf_19",
+          "ovl:$auto$ff.cc:337:slice$1599<->cts_buf_19",
+          "ovl:$auto$ff.cc:337:slice$1599<->cts_buf_20"
+        ]
+      },
+      "indep_conn": {
+        "ok": true,
+        "validator": "independent_verify_connectivity",
+        "total_instances": 544,
+        "total_nets": 642,
+        "unknown_cells": [],
+        "duplicate_instances": [],
+        "dangling_pins": 0,
+        "floating_nets_count": 136,
+        "floating_nets_sample": [
+          "$auto$dfflibmap.cc:453:dfflibmap$2466",
+          "$auto$dfflibmap.cc:453:dfflibmap$2417",
+          "$auto$dfflibmap.cc:453:dfflibmap$2472",
+          "$auto$dfflibmap.cc:453:dfflibmap$2447",
+          "$auto$dfflibmap.cc:453:dfflibmap$2453",
+          "$auto$dfflibmap.cc:453:dfflibmap$2454",
+          "$auto$dfflibmap.cc:453:dfflibmap$2458",
+          "$auto$dfflibmap.cc:453:dfflibmap$2419",
+          "$auto$dfflibmap.cc:453:dfflibmap$2459",
+          "$auto$dfflibmap.cc:453:dfflibmap$2463",
+          "$auto$dfflibmap.cc:453:dfflibmap$2464",
+          "$auto$dfflibmap.cc:453:dfflibmap$2473",
+          "$auto$dfflibmap.cc:453:dfflibmap$2474",
+          "$auto$dfflibmap.cc:453:dfflibmap$2477",
+          "$auto$dfflibmap.cc:453:dfflibmap$2478",
+          "$auto$dfflibmap.cc:453:dfflibmap$2420",
+          "$auto$dfflibmap.cc:453:dfflibmap$2481",
+          "$auto$dfflibmap.cc:453:dfflibmap$2482",
+          "$auto$dfflibmap.cc:453:dfflibmap$2488",
+          "$auto$dfflibmap.cc:453:dfflibmap$2489"
+        ],
+        "multi_driver_nets": [],
+        "combinational_loops": 0,
+        "loop_samples": []
+      },
+      "gds_roundtrip_ok": true,
+      "gds_boundaries": 2847,
+      "gds_paths": 5384,
+      "total_runtime_ms": 19352.07,
+      "metrics": {
+        "instances": 544,
+        "macros": 0,
+        "nets": 642,
+        "die_size_um": "56.5 × 57.0",
+        "utilization": 0.5611,
+        "hpwl_um": 9799615.0,
+        "legal": 1,
+        "routed_wl_um": 4951.985,
+        "overflow": 0,
+        "drc_total": 2508,
+        "drc_short": 1998,
+        "drc_open": 48,
+        "setup_wns_ns": 0.0,
+        "setup_tns_ns": 0.0,
+        "hold_wns_ns": -0.13639,
+        "hold_violations": 164,
+        "total_power_mw": 0.99064,
+        "internal_power_mw": 0.10042,
+        "switching_power_mw": 0.17019,
+        "leakage_power_mw": 0.02387,
+        "clock_power_mw": 0.69616,
+        "vdd_min_v": 1.09995,
+        "max_ir_drop_mv": 0.0507,
+        "avg_ir_drop_mv": 0.0215,
+        "peak_current_ma": 0.0073,
+        "clock_skew_ns": 0.00264,
+        "clock_buffers": 63,
+        "total_runtime_ms": 19352.071,
+        "peak_rss_mb": 762.566
+      },
+      "used_liberty_sta": true,
+      "setup_wns_ns": 0.0,
+      "setup_tns_ns": 0.0,
+      "hold_wns_ns": -0.1364,
+      "total_power_mw": 0.4734,
+      "max_ir_drop_mv": 0.0369
+    },
+    "uart": {
+      "iverilog_ok": true,
+      "verilator_ok": true,
+      "verilator_warnings": 0,
+      "flow_ok": true,
+      "instances": 452,
+      "nets": 521,
+      "sequential": 72,
+      "hpwl_um": 2977.133,
+      "routed_wl_um": 3343.255,
+      "utilization": 0.5608,
+      "wires": 4664,
+      "vias": 1822,
+      "stages": [
+        {
+          "stage": "rtl_load",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 108.14,
+          "summary": "Loaded Nangate45 (137 cells); Staged 1 RTL file(s) for [EXTERNAL: Yosys/ABC] synthesis"
+        },
+        {
+          "stage": "synthesis",
+          "status": "ok",
+          "provenance": "[EXTERNAL: Yosys/ABC]",
+          "runtime_ms": 665.12,
+          "summary": "[EXTERNAL: Yosys/ABC] mapped 421 cells (768.74 um^2)"
+        },
+        {
+          "stage": "netlist_check",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 1.16,
+          "summary": "Netlist checks clean"
+        },
+        {
+          "stage": "floorplan",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.23,
+          "summary": "[AUTONOMOUS] Floorplan (BStarTreeSA): 27 rows, 0 movable macros optimized, 40 IO pins placed, util=54.3335%"
+        },
+        {
+          "stage": "global_place",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 22.38,
+          "summary": "[AUTONOMOUS] Global Placement (AnalyticalWA, DCT-Electrostatic): HPWL 1848.01 -> 2796.24 um, overflow=0.192213, iters=120"
+        },
+        {
+          "stage": "legalize",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 1.37,
+          "summary": "Abacus legalization succeeded: 421 cells placed, avg_disp=1.00793 um, max_disp=2.8495 um, 0 violations."
+        },
+        {
+          "stage": "detailed_place",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 89.1,
+          "summary": "Detailed placement complete: HPWL 3085.71 -> 2977.13 um (3.51872%), swaps=93, reorders=32, row_moves=33, ws_moves=15, legal=true."
+        },
+        {
+          "stage": "cts",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.25,
+          "summary": "HTree CTS complete: sinks=72, buffers=31, max_fanout=5, WL=570.225 um, skew=0.0025722 ns, power=0.355952 mW."
+        },
+        {
+          "stage": "global_route",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 6.56,
+          "summary": "AStar global routing: 461/461 nets routed, WL=4823.48 um, vias=479, overflow=0 (max=0)."
+        },
+        {
+          "stage": "detailed_route",
+          "status": "warn",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 5156.16,
+          "summary": "Detailed routing: 425/461 nets routed, segments=4664, vias=1405, WL=3343.26 um, pitch=630 DBU."
+        },
+        {
+          "stage": "drc",
+          "status": "warn",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 14.32,
+          "summary": "Educational/Research DRC only — NOT foundry sign-off DRC."
+        },
+        {
+          "stage": "sta",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 2.21,
+          "summary": "STA complete: nodes=1647, edges=2502, endpoints=84, setup_WNS=0 ns (0 viol), hold_WNS=-0.154581 ns (83 viol)"
+        },
+        {
+          "stage": "power_ir",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.51,
+          "summary": "Engineering approximation (not foundry sign-off IR/EM)."
+        },
+        {
+          "stage": "export_report",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 280.7,
+          "summary": "Exported 9 artifact(s) to C:\\GPT_6,3\\13_EDA_Studio\\outputs\\flagship_uart"
+        }
+      ],
+      "drc": {
+        "ok": false,
+        "is_signoff": false,
+        "min_width": 0,
+        "min_spacing": 1166,
+        "short": 2341,
+        "open_net": 36,
+        "off_grid": 0,
+        "via_enclosure": 0,
+        "total": 3543,
+        "sample_msgs": [
+          "[MIN_SPACING] Spacing 50 DBU < min spacing 130 DBU on layer M1",
+          "[SHORT] Short between different nets on layer M1",
+          "[SHORT] Short between different nets on layer M1",
+          "[SHORT] Short between different nets on layer M1",
+          "[SHORT] Short between different nets on layer M1",
+          "[SHORT] Short between different nets on layer M1"
+        ]
+      },
+      "indep_hpwl": {
+        "ok": true,
+        "validator": "independent_verify_hpwl",
+        "py_hpwl_um": 2977.133,
+        "cpp_hpwl_um": null,
+        "abs_diff_um": 0.0,
+        "rel_diff": 0.0,
+        "nets_checked": 461,
+        "include_clock": false
+      },
+      "indep_legality": {
+        "ok": false,
+        "validator": "independent_verify_legality",
+        "total_instances": 452,
+        "unplaced": 0,
+        "out_of_bounds": 0,
+        "row_misaligned": 0,
+        "site_misaligned": 0,
+        "blockage_violations": 0,
+        "overlap_pairs": 23,
+        "samples": [
+          "ovl:$auto$ff.cc:337:slice$1356<->cts_buf_1",
+          "ovl:$auto$ff.cc:337:slice$1347<->cts_buf_2",
+          "ovl:$auto$ff.cc:337:slice$1389<->cts_buf_5",
+          "ovl:$auto$ff.cc:337:slice$1348<->cts_buf_6",
+          "ovl:$auto$ff.cc:337:slice$1354<->cts_buf_7",
+          "ovl:$abc$2613$blif$2613$111<->cts_buf_8",
+          "ovl:$abc$2613$blif$2613$114<->cts_buf_8",
+          "ovl:$abc$2613$blif$2613$280<->cts_buf_9",
+          "ovl:$auto$ff.cc:337:slice$1486<->cts_buf_11",
+          "ovl:$auto$ff.cc:337:slice$1402<->cts_buf_12",
+          "ovl:$abc$2613$blif$2613$311<->cts_buf_15",
+          "ovl:$auto$ff.cc:337:slice$1376<->cts_buf_15",
+          "ovl:$auto$ff.cc:337:slice$1380<->cts_buf_17",
+          "ovl:$auto$ff.cc:337:slice$1341<->cts_buf_18",
+          "ovl:$abc$2613$blif$2613$54<->cts_buf_19",
+          "ovl:$abc$2613$blif$2613$343<->cts_buf_20",
+          "ovl:$abc$2613$blif$2613$160<->cts_buf_21",
+          "ovl:$auto$ff.cc:337:slice$1448<->cts_buf_22",
+          "ovl:$auto$ff.cc:337:slice$1484<->cts_buf_23",
+          "ovl:$abc$2613$blif$2613$79<->cts_buf_25"
+        ]
+      },
+      "indep_conn": {
+        "ok": true,
+        "validator": "independent_verify_connectivity",
+        "total_instances": 452,
+        "total_nets": 521,
+        "unknown_cells": [],
+        "duplicate_instances": [],
+        "dangling_pins": 0,
+        "floating_nets_count": 59,
+        "floating_nets_sample": [
+          "$auto$dfflibmap.cc:453:dfflibmap$2550",
+          "$auto$dfflibmap.cc:453:dfflibmap$2607",
+          "$auto$dfflibmap.cc:453:dfflibmap$2551",
+          "$auto$dfflibmap.cc:453:dfflibmap$2605",
+          "$auto$dfflibmap.cc:453:dfflibmap$2604",
+          "$auto$dfflibmap.cc:453:dfflibmap$2603",
+          "$auto$dfflibmap.cc:453:dfflibmap$2602",
+          "$auto$dfflibmap.cc:453:dfflibmap$2601",
+          "$auto$dfflibmap.cc:453:dfflibmap$2600",
+          "$auto$dfflibmap.cc:453:dfflibmap$2599",
+          "$auto$dfflibmap.cc:453:dfflibmap$2598",
+          "$auto$dfflibmap.cc:453:dfflibmap$2597",
+          "$auto$dfflibmap.cc:453:dfflibmap$2596",
+          "$auto$dfflibmap.cc:453:dfflibmap$2595",
+          "$auto$dfflibmap.cc:453:dfflibmap$2594",
+          "$auto$dfflibmap.cc:453:dfflibmap$2593",
+          "$auto$dfflibmap.cc:453:dfflibmap$2592",
+          "$auto$dfflibmap.cc:453:dfflibmap$2545",
+          "$auto$dfflibmap.cc:453:dfflibmap$2530",
+          "$auto$dfflibmap.cc:453:dfflibmap$2569"
+        ],
+        "multi_driver_nets": [],
+        "combinational_loops": 0,
+        "loop_samples": []
+      },
+      "gds_roundtrip_ok": true,
+      "gds_boundaries": 2315,
+      "gds_paths": 4664,
+      "total_runtime_ms": 6348.21,
+      "metrics": {
+        "instances": 452,
+        "macros": 0,
+        "nets": 521,
+        "die_size_um": "45.4 × 45.8",
+        "utilization": 0.5608,
+        "hpwl_um": 5954266.0,
+        "legal": 1,
+        "routed_wl_um": 3343.255,
+        "overflow": 0,
+        "drc_total": 3543,
+        "drc_short": 2341,
+        "drc_open": 36,
+        "setup_wns_ns": 0.0,
+        "setup_tns_ns": 0.0,
+        "hold_wns_ns": -0.15458,
+        "hold_violations": 83,
+        "total_power_mw": 0.56426,
+        "internal_power_mw": 0.08677,
+        "switching_power_mw": 0.12318,
+        "leakage_power_mw": 0.0154,
+        "clock_power_mw": 0.33892,
+        "vdd_min_v": 1.09998,
+        "max_ir_drop_mv": 0.024,
+        "avg_ir_drop_mv": 0.0099,
+        "peak_current_ma": 0.0049,
+        "clock_skew_ns": 0.00257,
+        "clock_buffers": 31,
+        "total_runtime_ms": 6348.211,
+        "peak_rss_mb": 762.566
+      },
+      "used_liberty_sta": true,
+      "setup_wns_ns": 0.0,
+      "setup_tns_ns": 0.0,
+      "hold_wns_ns": -0.1546,
+      "total_power_mw": 0.2636,
+      "max_ir_drop_mv": 0.0168
+    },
+    "small_cpu": {
+      "iverilog_ok": true,
+      "verilator_ok": false,
+      "verilator_warnings": 0,
+      "flow_ok": true,
+      "instances": 369,
+      "nets": 421,
+      "sequential": 48,
+      "hpwl_um": 3929.137,
+      "routed_wl_um": 3420.31,
+      "utilization": 0.5521,
+      "wires": 3764,
+      "vias": 1595,
+      "stages": [
+        {
+          "stage": "rtl_load",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 123.89,
+          "summary": "Loaded Nangate45 (137 cells); Staged 1 RTL file(s) for [EXTERNAL: Yosys/ABC] synthesis"
+        },
+        {
+          "stage": "synthesis",
+          "status": "ok",
+          "provenance": "[EXTERNAL: Yosys/ABC]",
+          "runtime_ms": 569.38,
+          "summary": "[EXTERNAL: Yosys/ABC] mapped 354 cells (604.88 um^2)"
+        },
+        {
+          "stage": "netlist_check",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 1.09,
+          "summary": "Netlist checks clean"
+        },
+        {
+          "stage": "floorplan",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.22,
+          "summary": "[AUTONOMOUS] Floorplan (BStarTreeSA): 24 rows, 0 movable macros optimized, 37 IO pins placed, util=54.1429%"
+        },
+        {
+          "stage": "global_place",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 10.48,
+          "summary": "[AUTONOMOUS] Global Placement (AnalyticalWA, DCT-Electrostatic): HPWL 1663.82 -> 1663.82 um, overflow=0, iters=120"
+        },
+        {
+          "stage": "legalize",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.97,
+          "summary": "Abacus legalization succeeded: 354 cells placed, avg_disp=35.2389 um, max_disp=45.65 um, 0 violations."
+        },
+        {
+          "stage": "detailed_place",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 68.4,
+          "summary": "Detailed placement complete: HPWL 9527.1 -> 3929.14 um (58.7583%), swaps=699, reorders=334, row_moves=137, ws_moves=57, legal=true."
+        },
+        {
+          "stage": "cts",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.12,
+          "summary": "HTree CTS complete: sinks=48, buffers=15, max_fanout=6, WL=364.33 um, skew=0.0026964 ns, power=0.180937 mW."
+        },
+        {
+          "stage": "global_route",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 11.68,
+          "summary": "AStar global routing: 371/371 nets routed, WL=5585.16 um, vias=796, overflow=0 (max=0)."
+        },
+        {
+          "stage": "detailed_route",
+          "status": "warn",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 25807.91,
+          "summary": "Detailed routing: 323/371 nets routed, segments=3764, vias=1330, WL=3420.31 um, pitch=570 DBU."
+        },
+        {
+          "stage": "drc",
+          "status": "warn",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 11.87,
+          "summary": "Educational/Research DRC only — NOT foundry sign-off DRC."
+        },
+        {
+          "stage": "sta",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 3.42,
+          "summary": "STA complete: nodes=1408, edges=2487, endpoints=66, setup_WNS=0 ns (0 viol), hold_WNS=-0.100419 ns (60 viol)"
+        },
+        {
+          "stage": "power_ir",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 0.43,
+          "summary": "Engineering approximation (not foundry sign-off IR/EM)."
+        },
+        {
+          "stage": "export_report",
+          "status": "ok",
+          "provenance": "[AUTONOMOUS]",
+          "runtime_ms": 292.04,
+          "summary": "Exported 9 artifact(s) to C:\\GPT_6,3\\13_EDA_Studio\\outputs\\flagship_small_cpu"
+        }
+      ],
+      "drc": {
+        "ok": false,
+        "is_signoff": false,
+        "min_width": 0,
+        "min_spacing": 1232,
+        "short": 1225,
+        "open_net": 48,
+        "off_grid": 0,
+        "via_enclosure": 0,
+        "total": 2505,
+        "sample_msgs": [
+          "[MIN_SPACING] Spacing 90 DBU < min spacing 130 DBU on layer M1",
+          "[MIN_SPACING] Spacing 50 DBU < min spacing 130 DBU on layer M1",
+          "[MIN_SPACING] Spacing 90 DBU < min spacing 130 DBU on layer M1",
+          "[MIN_SPACING] Spacing 60 DBU < min spacing 130 DBU on layer M1",
+          "[MIN_SPACING] Spacing 60 DBU < min spacing 130 DBU on layer M1",
+          "[MIN_SPACING] Spacing 40 DBU < min spacing 130 DBU on layer M1"
+        ]
+      },
+      "indep_hpwl": {
+        "ok": true,
+        "validator": "independent_verify_hpwl",
+        "py_hpwl_um": 3929.1375,
+        "cpp_hpwl_um": null,
+        "abs_diff_um": 0.0,
+        "rel_diff": 0.0,
+        "nets_checked": 371,
+        "include_clock": false
+      },
+      "indep_legality": {
+        "ok": false,
+        "validator": "independent_verify_legality",
+        "total_instances": 369,
+        "unplaced": 0,
+        "out_of_bounds": 0,
+        "row_misaligned": 0,
+        "site_misaligned": 0,
+        "blockage_violations": 0,
+        "overlap_pairs": 17,
+        "samples": [
+          "ovl:$auto$ff.cc:337:slice$1423<->cts_buf_0",
+          "ovl:$auto$ff.cc:337:slice$497<->cts_buf_1",
+          "ovl:$auto$ff.cc:337:slice$497<->cts_buf_2",
+          "ovl:$auto$ff.cc:337:slice$594<->cts_buf_3",
+          "ovl:$abc$1598$blif$1598$23<->cts_buf_4",
+          "ovl:$abc$1598$blif$1598$304<->cts_buf_4",
+          "ovl:$auto$ff.cc:337:slice$580<->cts_buf_5",
+          "ovl:$auto$ff.cc:337:slice$1433<->cts_buf_6",
+          "ovl:$auto$ff.cc:337:slice$587<->cts_buf_7",
+          "ovl:$abc$1598$blif$1598$15<->cts_buf_8",
+          "ovl:$abc$1598$blif$1598$50<->cts_buf_9",
+          "ovl:$abc$1598$blif$1598$269<->cts_buf_10",
+          "ovl:$abc$1598$blif$1598$189<->cts_buf_11",
+          "ovl:$abc$1598$blif$1598$116<->cts_buf_12",
+          "ovl:$abc$1598$blif$1598$152<->cts_buf_12",
+          "ovl:$auto$ff.cc:337:slice$509<->cts_buf_13",
+          "ovl:$auto$ff.cc:337:slice$498<->cts_buf_14"
+        ]
+      },
+      "indep_conn": {
+        "ok": true,
+        "validator": "independent_verify_connectivity",
+        "total_instances": 369,
+        "total_nets": 421,
+        "unknown_cells": [],
+        "duplicate_instances": [],
+        "dangling_pins": 0,
+        "floating_nets_count": 49,
+        "floating_nets_sample": [
+          "instr_in[8]",
+          "instr_in[9]",
+          "$auto$dfflibmap.cc:453:dfflibmap$1552",
+          "$auto$dfflibmap.cc:453:dfflibmap$1577",
+          "$auto$dfflibmap.cc:453:dfflibmap$1578",
+          "$auto$dfflibmap.cc:453:dfflibmap$1579",
+          "$auto$dfflibmap.cc:453:dfflibmap$1580",
+          "$auto$dfflibmap.cc:453:dfflibmap$1581",
+          "$auto$dfflibmap.cc:453:dfflibmap$1582",
+          "$auto$dfflibmap.cc:453:dfflibmap$1583",
+          "$auto$dfflibmap.cc:453:dfflibmap$1557",
+          "$auto$dfflibmap.cc:453:dfflibmap$1558",
+          "$auto$dfflibmap.cc:453:dfflibmap$1559",
+          "$auto$dfflibmap.cc:453:dfflibmap$1560",
+          "$auto$dfflibmap.cc:453:dfflibmap$1561",
+          "$auto$dfflibmap.cc:453:dfflibmap$1562",
+          "$auto$dfflibmap.cc:453:dfflibmap$1549",
+          "$auto$dfflibmap.cc:453:dfflibmap$1563",
+          "$auto$dfflibmap.cc:453:dfflibmap$1564",
+          "$auto$dfflibmap.cc:453:dfflibmap$1565"
+        ],
+        "multi_driver_nets": [],
+        "combinational_loops": 0,
+        "loop_samples": []
+      },
+      "gds_roundtrip_ok": true,
+      "gds_boundaries": 2002,
+      "gds_paths": 3764,
+      "total_runtime_ms": 26901.89,
+      "metrics": {
+        "instances": 369,
+        "macros": 0,
+        "nets": 421,
+        "die_size_um": "41.2 × 41.6",
+        "utilization": 0.5521,
+        "hpwl_um": 7858275.0,
+        "legal": 1,
+        "routed_wl_um": 3420.31,
+        "overflow": 0,
+        "drc_total": 2505,
+        "drc_short": 1225,
+        "drc_open": 48,
+        "setup_wns_ns": 0.0,
+        "setup_tns_ns": 0.0,
+        "hold_wns_ns": -0.10042,
+        "hold_violations": 60,
+        "total_power_mw": 0.41164,
+        "internal_power_mw": 0.07873,
+        "switching_power_mw": 0.10799,
+        "leakage_power_mw": 0.01229,
+        "clock_power_mw": 0.21262,
+        "vdd_min_v": 1.09998,
+        "max_ir_drop_mv": 0.0202,
+        "avg_ir_drop_mv": 0.0071,
+        "peak_current_ma": 0.0039,
+        "clock_skew_ns": 0.0027,
+        "clock_buffers": 15,
+        "total_runtime_ms": 26901.887,
+        "peak_rss_mb": 762.566
+      },
+      "used_liberty_sta": true,
+      "setup_wns_ns": 0.0,
+      "setup_tns_ns": 0.0,
+      "hold_wns_ns": -0.1004,
+      "total_power_mw": 0.1886,
+      "max_ir_drop_mv": 0.0142
+    },
+    "picorv32": {
+      "iverilog_ok": true,
+      "verilator_ok": false,
+      "verilator_warnings": 0,
+      "yosys_ok": true,
+      "yosys_runtime_ms": 4056.2,
+      "yosys_cells": 10098,
+      "yosys_area_um2": 16450.5,
+      "parse_ok": true,
+      "instances": 10098,
+      "nets": 11802,
+      "die_um": "181.1x181.6",
+      "hpwl_before_um": 65045.62,
+      "hpwl_placed_um": 76078.48,
+      "gp_ms": 132.5,
+      "gp_ovf": 0.7379,
+      "leg_ok": true,
+      "leg_ovlp": 0,
+      "leg_unplaced": 0,
+      "leg_ms": 61.0,
+      "hpwl_legal_um": 205444.96,
+      "sta_wns_ns": 0.0,
+      "sta_ms": 117.5,
+      "power_mw": 5.481,
+      "ir_drop_mv": 1.6756,
+      "indep_legality": {
+        "ok": true,
+        "validator": "independent_verify_legality",
+        "total_instances": 10098,
+        "unplaced": 0,
+        "out_of_bounds": 0,
+        "row_misaligned": 0,
+        "site_misaligned": 0,
+        "blockage_violations": 0,
+        "overlap_pairs": 0,
+        "samples": []
+      }
+    }
+  },
+  "comparisons": {
+    "floorplan": [
+      {
+        "algo": "BStarTreeSA",
+        "seed": 42,
+        "die_area_um2": 12691.03,
+        "hpwl_um": 24432.51,
+        "overlap_um2": 0.0,
+        "boundary_viol_um2": 0.0,
+        "runtime_ms": 3.55
+      },
+      {
+        "algo": "BStarTreeSA",
+        "seed": 7,
+        "die_area_um2": 12691.03,
+        "hpwl_um": 24789.44,
+        "overlap_um2": 0.0,
+        "boundary_viol_um2": 0.0,
+        "runtime_ms": 3.32
+      },
+      {
+        "algo": "BStarTreeSA",
+        "seed": 123,
+        "die_area_um2": 12691.03,
+        "hpwl_um": 24028.66,
+        "overlap_um2": 0.0,
+        "boundary_viol_um2": 0.0,
+        "runtime_ms": 2.5
+      },
+      {
+        "algo": "SequencePairSA",
+        "seed": 42,
+        "die_area_um2": 12691.03,
+        "hpwl_um": 24530.04,
+        "overlap_um2": 0.0,
+        "boundary_viol_um2": 0.0,
+        "runtime_ms": 3.36
+      },
+      {
+        "algo": "SequencePairSA",
+        "seed": 7,
+        "die_area_um2": 12691.03,
+        "hpwl_um": 24619.41,
+        "overlap_um2": 0.0,
+        "boundary_viol_um2": 0.0,
+        "runtime_ms": 3.39
+      },
+      {
+        "algo": "SequencePairSA",
+        "seed": 123,
+        "die_area_um2": 12691.03,
+        "hpwl_um": 24106.74,
+        "overlap_um2": 0.0,
+        "boundary_viol_um2": 0.0,
+        "runtime_ms": 2.92
+      }
+    ],
+    "global_placement": [
+      {
+        "design": "grid_500",
+        "algo": "Random",
+        "hpwl_before_um": 12049.61,
+        "hpwl_gp_um": 12049.61,
+        "overflow": 0.1842,
+        "gp_ms": 0.18,
+        "hpwl_legal_um": 12112.51,
+        "leg_ovlp": 0,
+        "leg_disp_um": 0.736,
+        "backend": "CPU-C++20-OpenMP"
+      },
+      {
+        "design": "grid_500",
+        "algo": "Quadratic",
+        "hpwl_before_um": 12049.61,
+        "hpwl_gp_um": 673.39,
+        "overflow": 0.1631,
+        "gp_ms": 5.37,
+        "hpwl_legal_um": 957.01,
+        "leg_ovlp": 0,
+        "leg_disp_um": 0.717,
+        "backend": "CPU-C++20-OpenMP"
+      },
+      {
+        "design": "grid_500",
+        "algo": "AnalyticalLSE",
+        "hpwl_before_um": 12049.61,
+        "hpwl_gp_um": 898.03,
+        "overflow": 0.1127,
+        "gp_ms": 10.81,
+        "hpwl_legal_um": 1069.01,
+        "leg_ovlp": 0,
+        "leg_disp_um": 0.672,
+        "backend": "CPU-C++20-OpenMP"
+      },
+      {
+        "design": "grid_500",
+        "algo": "AnalyticalWA",
+        "hpwl_before_um": 12049.61,
+        "hpwl_gp_um": 918.34,
+        "overflow": 0.119,
+        "gp_ms": 8.44,
+        "hpwl_legal_um": 1106.24,
+        "leg_ovlp": 0,
+        "leg_disp_um": 0.694,
+        "backend": "CPU-C++20-OpenMP"
+      },
+      {
+        "design": "grid_2000",
+        "algo": "Random",
+        "hpwl_before_um": 99959.17,
+        "hpwl_gp_um": 99959.17,
+        "overflow": 0.0612,
+        "gp_ms": 1.08,
+        "hpwl_legal_um": 100094.98,
+        "leg_ovlp": 0,
+        "leg_disp_um": 0.705,
+        "backend": "CPU-C++20-OpenMP"
+      },
+      {
+        "design": "grid_2000",
+        "algo": "Quadratic",
+        "hpwl_before_um": 99959.17,
+        "hpwl_gp_um": 4273.38,
+        "overflow": 0.1131,
+        "gp_ms": 19.89,
+        "hpwl_legal_um": 5449.02,
+        "leg_ovlp": 0,
+        "leg_disp_um": 0.854,
+        "backend": "CPU-C++20-OpenMP"
+      },
+      {
+        "design": "grid_2000",
+        "algo": "AnalyticalLSE",
+        "hpwl_before_um": 99959.17,
+        "hpwl_gp_um": 5895.08,
+        "overflow": 0.1092,
+        "gp_ms": 28.43,
+        "hpwl_legal_um": 6578.14,
+        "leg_ovlp": 0,
+        "leg_disp_um": 0.809,
+        "backend": "CPU-C++20-OpenMP"
+      },
+      {
+        "design": "grid_2000",
+        "algo": "AnalyticalWA",
+        "hpwl_before_um": 99959.17,
+        "hpwl_gp_um": 6182.77,
+        "overflow": 0.1166,
+        "gp_ms": 31.82,
+        "hpwl_legal_um": 6898.49,
+        "leg_ovlp": 0,
+        "leg_disp_um": 0.825,
+        "backend": "CPU-C++20-OpenMP"
+      }
+    ],
+    "legalization": [
+      {
+        "design": "grid_500",
+        "algo": "GreedyRow",
+        "ok": true,
+        "total_disp_um": 365.88,
+        "avg_disp_um": 0.732,
+        "max_disp_um": 2.236,
+        "hpwl_before_um": 691.54,
+        "hpwl_after_um": 899.64,
+        "overlaps": 0,
+        "unplaced": 0,
+        "runtime_ms": 1.28
+      },
+      {
+        "design": "grid_500",
+        "algo": "Abacus",
+        "ok": true,
+        "total_disp_um": 329.78,
+        "avg_disp_um": 0.66,
+        "max_disp_um": 2.496,
+        "hpwl_before_um": 691.54,
+        "hpwl_after_um": 882.85,
+        "overlaps": 0,
+        "unplaced": 0,
+        "runtime_ms": 1.3
+      },
+      {
+        "design": "grid_2000",
+        "algo": "GreedyRow",
+        "ok": true,
+        "total_disp_um": 1932.54,
+        "avg_disp_um": 0.966,
+        "max_disp_um": 3.511,
+        "hpwl_before_um": 6338.7,
+        "hpwl_after_um": 7170.32,
+        "overlaps": 0,
+        "unplaced": 0,
+        "runtime_ms": 9.09
+      },
+      {
+        "design": "grid_2000",
+        "algo": "Abacus",
+        "ok": true,
+        "total_disp_um": 1729.34,
+        "avg_disp_um": 0.865,
+        "max_disp_um": 3.253,
+        "hpwl_before_um": 6338.7,
+        "hpwl_after_um": 7049.57,
+        "overlaps": 0,
+        "unplaced": 0,
+        "runtime_ms": 6.75
+      }
+    ],
+    "global_routing": [
+      {
+        "algo": "Manhattan",
+        "decomp": "MST",
+        "total_wl_um": 2859.96,
+        "total_overflow": 406,
+        "max_overflow": 9,
+        "via_count": 727,
+        "routed": 148,
+        "unrouted": 0,
+        "runtime_ms": 2.67
+      },
+      {
+        "algo": "Manhattan",
+        "decomp": "SteinerApprox",
+        "total_wl_um": 2761.99,
+        "total_overflow": 417,
+        "max_overflow": 13,
+        "via_count": 689,
+        "routed": 148,
+        "unrouted": 0,
+        "runtime_ms": 4.64
+      },
+      {
+        "algo": "Lee",
+        "decomp": "MST",
+        "total_wl_um": 3083.73,
+        "total_overflow": 0,
+        "max_overflow": 0,
+        "via_count": 750,
+        "routed": 148,
+        "unrouted": 0,
+        "runtime_ms": 7.83
+      },
+      {
+        "algo": "Lee",
+        "decomp": "SteinerApprox",
+        "total_wl_um": 2940.4,
+        "total_overflow": 0,
+        "max_overflow": 0,
+        "via_count": 831,
+        "routed": 148,
+        "unrouted": 0,
+        "runtime_ms": 9.16
+      },
+      {
+        "algo": "AStar",
+        "decomp": "MST",
+        "total_wl_um": 2937.46,
+        "total_overflow": 0,
+        "max_overflow": 0,
+        "via_count": 819,
+        "routed": 148,
+        "unrouted": 0,
+        "runtime_ms": 5.24
+      },
+      {
+        "algo": "AStar",
+        "decomp": "SteinerApprox",
+        "total_wl_um": 2854.14,
+        "total_overflow": 0,
+        "max_overflow": 0,
+        "via_count": 878,
+        "routed": 148,
+        "unrouted": 0,
+        "runtime_ms": 8.16
+      },
+      {
+        "algo": "MazeRR",
+        "decomp": "MST",
+        "total_wl_um": 2937.46,
+        "total_overflow": 0,
+        "max_overflow": 0,
+        "via_count": 819,
+        "routed": 148,
+        "unrouted": 0,
+        "runtime_ms": 5.5
+      },
+      {
+        "algo": "MazeRR",
+        "decomp": "SteinerApprox",
+        "total_wl_um": 2854.14,
+        "total_overflow": 0,
+        "max_overflow": 0,
+        "via_count": 878,
+        "routed": 148,
+        "unrouted": 0,
+        "runtime_ms": 7.83
+      }
+    ],
+    "cts": [
+      {
+        "algo": "HTree",
+        "sinks": 125,
+        "buffers": 63,
+        "clock_wl_um": 660.21,
+        "max_latency_ns": 0.2829,
+        "min_latency_ns": 0.2808,
+        "skew_ns": 0.0021,
+        "clock_power_mw": 0.3942,
+        "runtime_ms": 0.19
+      },
+      {
+        "algo": "RecursiveClustering",
+        "sinks": 125,
+        "buffers": 26,
+        "clock_wl_um": 787.42,
+        "max_latency_ns": 0.1472,
+        "min_latency_ns": 0.1437,
+        "skew_ns": 0.0036,
+        "clock_power_mw": 0.2155,
+        "runtime_ms": 0.27
+      }
+    ]
+  },
+  "gpu_parity": {
+    "cuda_info": {
+      "available": true,
+      "usable": true,
+      "device_name": "NVIDIA GeForce RTX 4090",
+      "free_vram_mb": 21837.2,
+      "total_vram_mb": 24563.5,
+      "torch_version": "2.15.0+cu132",
+      "cuda_version": "13.2",
+      "reason": "CUDA ready (21837.2 MiB free / 24563.5 MiB total)"
+    },
+    "comparisons": [
+      {
+        "n_cells": 1000,
+        "cpu_backend": "CPU-C++20-OpenMP",
+        "gpu_backend": "GPU-PyTorch-CUDA (NVIDIA GeForce RTX 4090)",
+        "gpu_device_used": "cuda:0",
+        "fallback_reason": "",
+        "free_vram_mb_before": 22083.31,
+        "hpwl_initial_um": 35251.919,
+        "cpu_hpwl_um": 35251.919,
+        "gpu_hpwl_um": 31983.073,
+        "hpwl_rel_diff": 0.09272817176279116,
+        "cpu_overflow": 0.11946964654684054,
+        "gpu_overflow": 0.1358333948320224,
+        "max_pos_delta_um": 2.604995210317429,
+        "mean_pos_delta_um": 1.2995628359741354,
+        "cpu_runtime_ms": 22.4846,
+        "gpu_runtime_ms": 12058.58119999175,
+        "speedup": 0.001864614055923543,
+        "cpu_iters": 60,
+        "gpu_iters": 60,
+        "parity_note": "CPU=CPU-C++20-OpenMP (float64 DCT-II) vs GPU=GPU-PyTorch-CUDA (NVIDIA GeForce RTX 4090) (float32 mirrored rfft2, device=cuda:0); HPWL rel diff=9.27%, max_pos_delta=2.605 um."
+      },
+      {
+        "n_cells": 10000,
+        "cpu_backend": "CPU-C++20-OpenMP",
+        "gpu_backend": "GPU-PyTorch-CUDA (NVIDIA GeForce RTX 4090)",
+        "gpu_device_used": "cuda:0",
+        "fallback_reason": "",
+        "free_vram_mb_before": 18184.35,
+        "hpwl_initial_um": 1150671.435,
+        "cpu_hpwl_um": 71029.08,
+        "gpu_hpwl_um": 86451.605,
+        "hpwl_rel_diff": 0.21712973052727128,
+        "cpu_overflow": 0.11990148350501628,
+        "gpu_overflow": 0.1378706042975187,
+        "max_pos_delta_um": 67.70299644093897,
+        "mean_pos_delta_um": 13.521477539134361,
+        "cpu_runtime_ms": 42.691,
+        "gpu_runtime_ms": 5200.415500003146,
+        "speedup": 0.00820915174950428,
+        "cpu_iters": 41,
+        "gpu_iters": 33,
+        "parity_note": "CPU=CPU-C++20-OpenMP (float64 DCT-II) vs GPU=GPU-PyTorch-CUDA (NVIDIA GeForce RTX 4090) (float32 mirrored rfft2, device=cuda:0); HPWL rel diff=21.71%, max_pos_delta=67.703 um."
+      },
+      {
+        "n_cells": 50000,
+        "cpu_backend": "CPU-C++20-OpenMP",
+        "gpu_backend": "GPU-PyTorch-CUDA (NVIDIA GeForce RTX 4090)",
+        "gpu_device_used": "cuda:0",
+        "fallback_reason": "",
+        "free_vram_mb_before": 18176.03,
+        "hpwl_initial_um": 12960978.199000001,
+        "cpu_hpwl_um": 1761865.32,
+        "gpu_hpwl_um": 2278312.099,
+        "hpwl_rel_diff": 0.29312500401563035,
+        "cpu_overflow": 0.11643326551908444,
+        "gpu_overflow": 0.10850756727438182,
+        "max_pos_delta_um": 218.1519261921587,
+        "mean_pos_delta_um": 34.18206349673328,
+        "cpu_runtime_ms": 134.3717,
+        "gpu_runtime_ms": 3561.695900003542,
+        "speedup": 0.03772688735157495,
+        "cpu_iters": 21,
+        "gpu_iters": 17,
+        "parity_note": "CPU=CPU-C++20-OpenMP (float64 DCT-II) vs GPU=GPU-PyTorch-CUDA (NVIDIA GeForce RTX 4090) (float32 mirrored rfft2, device=cuda:0); HPWL rel diff=29.31%, max_pos_delta=218.152 um."
+      }
+    ]
+  },
+  "scale_benchmarks": [
+    {
+      "n_cells": 100,
+      "n_nets": 102,
+      "db_build_ms": 1.2,
+      "hpwl_ms": 0.01,
+      "hpwl_um": 1092.7,
+      "peak_rss_mb": 1988.0,
+      "fp_ms": 0.0,
+      "gp_wa_ms": 1.2,
+      "gp_ovf": 0.2856,
+      "gp_hpwl_um": 1092.7,
+      "abacus_ms": 0.1,
+      "abacus_ovlp": 0,
+      "abacus_ok": true
+    },
+    {
+      "n_cells": 1000,
+      "n_nets": 1002,
+      "db_build_ms": 5.8,
+      "hpwl_ms": 0.03,
+      "hpwl_um": 35626.5,
+      "peak_rss_mb": 1988.0,
+      "fp_ms": 0.1,
+      "gp_wa_ms": 13.8,
+      "gp_ovf": 0.1141,
+      "gp_hpwl_um": 35626.5,
+      "abacus_ms": 2.7,
+      "abacus_ovlp": 0,
+      "abacus_ok": true
+    },
+    {
+      "n_cells": 10000,
+      "n_nets": 10002,
+      "db_build_ms": 97.5,
+      "hpwl_ms": 0.68,
+      "hpwl_um": 1144083.5,
+      "peak_rss_mb": 1988.0,
+      "fp_ms": 1.0,
+      "gp_wa_ms": 53.8,
+      "gp_ovf": 0.0906,
+      "gp_hpwl_um": 856119.6,
+      "abacus_ms": 38.6,
+      "abacus_ovlp": 0,
+      "abacus_ok": true
+    },
+    {
+      "n_cells": 100000,
+      "n_nets": 100002,
+      "db_build_ms": 575.2,
+      "hpwl_ms": 4.26,
+      "hpwl_um": 36730144.0,
+      "peak_rss_mb": 1988.0,
+      "fp_ms": 12.1,
+      "gp_wa_ms": 225.6,
+      "gp_ovf": 0.0705,
+      "gp_hpwl_um": 27562644.4,
+      "abacus_ms": 293.4,
+      "abacus_ovlp": 0,
+      "abacus_ok": true
+    },
+    {
+      "n_cells": 1000000,
+      "n_nets": 1000002,
+      "db_build_ms": 5629.7,
+      "hpwl_ms": 44.65,
+      "hpwl_um": 1165311518.4,
+      "peak_rss_mb": 2836.2,
+      "validate_1m_ms": 882.8,
+      "validate_1m_overlaps": 1000000
+    }
+  ],
+  "total_wall_s": 269.32
+}
