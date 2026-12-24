@@ -1,0 +1,19 @@
+﻿EDA Studio 1.0.1（Windows 64 位）
+
+怎么打开
+1. 先把整个压缩包解压出来，不要在压缩包里直接双击。
+2. 双击 start.cmd，等 10 秒左右，窗口会自己出来。不用另装 Python，也不用另装 Yosys。
+
+先试这个
+先点右上方的“中文”，把界面换成中文；再点左边的“运行全流程”，软件自带的测试设计会一步步跑完；最后点“3D 堆叠”看金属层。
+
+命令行（用自带的工艺库跑 8 位小处理器，约 1 分钟，在这个文件夹里打开命令行运行）
+.\eda_cli.cmd flow --mode reference_yosys --rtl examples\rtl\small_cpu.v --top small_cpu --liberty pdks\nangate45\lib\NangateOpenCellLibrary_typical.lib --work-dir outputs\run_cpu
+
+要知道的
+- 只适合学习和研究：用的是教学工艺库，规则检查也是教学级，结果不能拿去造芯片。
+- 稍大的设计布线不会全通。上面那个小处理器，371 条线布通 275 条。
+- 上万个单元的设计（比如 picorv32）在窗口里打开会很久没反应，请用命令行。
+- 显卡加速没放进这个包，要用得自己装 PyTorch。
+
+包里带的第三方软件：Python、Qt/PySide6（LGPL）、NumPy、Matplotlib、PyOpenGL、Yosys/ABC（附带 readline 等库，GPL）、Nangate45 教学工艺库等，许可说明见 THIRD_PARTY_LICENSES.md、runtime 和 tools 文件夹。

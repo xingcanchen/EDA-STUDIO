@@ -10,7 +10,7 @@
 
 ---
 
-> **快速导航**：[📥 下载发行包 `v1.0.0`](https://github.com/xingcanchen/EDA-STUDIO/releases/tag/v1.0.0) · [📖 完整使用说明书 (`INSTRUCTION.md`)](INSTRUCTION.md) · [English README](README.md) · [技术报告](TECHNICAL_REPORT.md) · [基准报告](BENCHMARKS.md)
+> **快速导航**：[📥 下载发行包 `v1.0.1`](https://github.com/xingcanchen/EDA-STUDIO/releases/tag/v1.0.1) · [📖 完整使用说明书 (`INSTRUCTION.md`)](INSTRUCTION.md) · [English README](README.md) · [技术报告](TECHNICAL_REPORT.md) · [基准报告](BENCHMARKS.md)
 
 <p align="center">
   <img src="outputs/screenshots/ui_v2_cadence_dark_layout.png" alt="Cadence Dark" width="49%" />
@@ -47,15 +47,15 @@
 
 ```powershell
 # 启动桌面 IDE（工具栏支持一键切换 Cadence Dark / Quartus Light 与 中/英文）
-start.cmd
+.\start.cmd
 
 # 命令行运行完整 14 阶段 Yosys + Nangate45 流程
-eda_cli.cmd flow --mode reference_yosys --rtl examples\rtl\small_cpu.v --top small_cpu --work-dir outputs\run_cpu
+.\eda_cli.cmd flow --mode reference_yosys --rtl examples\rtl\small_cpu.v --top small_cpu --liberty pdks\nangate45\lib\NangateOpenCellLibrary_typical.lib --work-dir outputs\run_cpu
 
 # 重新编译 C++20 核心并运行单元测试
 powershell -NoProfile -ExecutionPolicy Bypass -File build.ps1 -RunTests
 ```
 
-发行包 `EDA_Studio_v1.0.0_win64.zip` 与独立手册 `INSTRUCTION.md` 见 [GitHub Releases](https://github.com/xingcanchen/EDA-STUDIO/releases/tag/v1.0.0)。
+发行包 `EDA_Studio_v1.0.1_win64.zip` 解压后双击 `start.cmd` 就能用，不用另装 Python 和 Yosys，下载见 [GitHub Releases](https://github.com/xingcanchen/EDA-STUDIO/releases/tag/v1.0.1)。
 
 详见 [INSTRUCTION.md](INSTRUCTION.md)、[ARCHITECTURE.md](ARCHITECTURE.md)、[ALGORITHMS.md](ALGORITHMS.md)、[BENCHMARKS.md](BENCHMARKS.md)、[TEST_RESULTS.md](TEST_RESULTS.md)、[KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md) 与 [CAREER_KIT.md](CAREER_KIT.md)。

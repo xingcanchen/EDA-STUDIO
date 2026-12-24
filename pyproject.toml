@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "edastudio"
-version = "1.0.0"
+version = "1.0.1"
 description = "EDA STUDIO — From RTL to Physical Intelligence (Autonomous C++20/Python EDA Platform)"
 readme = "ARCHITECTURE.md"
 requires-python = ">=3.10"

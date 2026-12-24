@@ -6,7 +6,7 @@ EDA STUDIO strictly distinguishes between **autonomous algorithms written in thi
 
 | Tool | Source / Path | License | Role in EDA STUDIO |
 |---|---|---|---|
-| Yosys + ABC | YosysHQ `oss-cad-suite-windows-x64-20261219` (`D:\eda\oss-cad-suite`) | ISC (Yosys) / MIT-like (ABC) | Optional RTL → gate-level synthesis reference flow (`[EXTERNAL: Yosys/ABC]`) |
+| Yosys + ABC | YosysHQ `oss-cad-suite-windows-x64-20261219` (Yosys + ABC are bundled in `tools/yosys` of the Release zip since v1.0.1) | ISC (Yosys) / MIT-like (ABC) | Optional RTL → gate-level synthesis reference flow (`[EXTERNAL: Yosys/ABC]`) |
 | Icarus Verilog (`iverilog`/`vvp`) | Same OSS CAD Suite | GPL-2.0+ | Optional RTL simulation cross-check (`[EXTERNAL: iverilog]`) |
 | Verilator | Same OSS CAD Suite | LGPL-3.0 / Artistic-2.0 | Optional RTL lint/check (`[EXTERNAL: Verilator]`) |
 | OpenROAD / OpenSTA | Not installed on this host (no WSL2) | BSD-3-Clause | Documented as optional external integration if installed on Linux/WSL2 |

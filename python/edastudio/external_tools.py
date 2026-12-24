@@ -421,6 +421,8 @@ def synthesize_rtl_yosys(
 
     script_text = "\n".join(lines) + "\n"
     temp_dir: Optional[tempfile.TemporaryDirectory[str]] = None
+    stage_dir: Optional[tempfile.TemporaryDirectory[str]] = None
+    junction: Optional[Path] = None
     if out_json:
         script_path = Path(out_json).resolve().parent / f"{top_module.strip()}_synth.ys"
     elif out_verilog:
@@ -435,15 +437,65 @@ def synthesize_rtl_yosys(
         base_result["script_path"] = str(script_path)
         base_result["command"] = cmd
 
+        # Yosys on Windows cannot open non-ASCII paths (e.g. Chinese folder or user names).
+        # In that case run it inside a scratch folder and refer to every file by a plain relative name.
+        run_cwd: Optional[str] = None
+        moves: List[Tuple[Path, Path]] = []
+        involved = [*rtl_list, script_path, Path(tempfile.gettempdir()), exe_path]
+        involved += [Path(p) for p in (lib_path_obj if use_liberty else None, out_json, out_verilog) if p]
+        if os.name == "nt" and not all(str(Path(p).resolve()).isascii() for p in involved):
+            ascii_bases = [
+                str(b) for b in (tempfile.gettempdir(), os.environ.get("PUBLIC"), os.environ.get("ProgramData"))
+                if b and str(b).isascii() and os.access(b, os.W_OK)
+            ]
+            stage_dir = tempfile.TemporaryDirectory(prefix="edastudio_yosys_", dir=ascii_bases[0] if ascii_bases else None)
+            stage = Path(stage_dir.name)
+            staged = script_text
+            for i, src in enumerate(rtl_list):
+                shutil.copyfile(src, stage / f"in{i}{src.suffix}")
+                staged = staged.replace(_yosys_quote(src), f"in{i}{src.suffix}")
+            if use_liberty and lib_path_obj is not None:
+                shutil.copyfile(lib_path_obj, stage / "cells.lib")
+                staged = staged.replace(_yosys_quote(lib_path_obj), "cells.lib")
+            for dst, name in ((out_json, "out.json"), (out_verilog, "out.v")):
+                if dst:
+                    staged = staged.replace(_yosys_quote(dst), name)
+                    moves.append((stage / name, Path(dst).resolve()))
+            (stage / "run.ys").write_text(staged, encoding="utf-8")
+            run_exe = Path(exe_path)
+            if not str(run_exe).isascii() and suite_root is not None:
+                # Yosys also has to find its own share/ folder: reach it through a short-lived ASCII junction.
+                import _winapi
+
+                for base in ascii_bases:
+                    link = Path(base) / f"edastudio_tools_{os.getpid()}_{time.time_ns()}"
+                    try:
+                        _winapi.CreateJunction(str(suite_root), str(link))
+                    except OSError:
+                        continue
+                    junction = link
+                    run_exe = link / run_exe.relative_to(suite_root)
+                    env = _build_tool_env(suite_root=link, bin_dir=link / "bin")
+                    env["YOSYSHQ_ROOT"] = str(link) + os.sep
+                    break
+            cmd = [str(run_exe), "-s", "run.ys"]
+            base_result["command"] = cmd
+            run_cwd = str(stage)
+            env.update({k: str(stage) for k in ("TEMP", "TMP", "TMPDIR")})
+
         proc = subprocess.run(
             cmd,
             env=env,
+            cwd=run_cwd,
             capture_output=True,
             text=True,
             encoding="utf-8",
             errors="replace",
             timeout=timeout,
         )
+        for produced, dst in moves:
+            if produced.is_file():
+                shutil.move(str(produced), str(dst))
         runtime_ms = (time.perf_counter() - t0) * 1000.0
         stdout_log = proc.stdout or ""
         stderr_log = proc.stderr or ""
@@ -493,8 +545,14 @@ def synthesize_rtl_yosys(
         base_result["error"] = f"{type(exc).__name__}: {exc}"
         return base_result
     finally:
-        if temp_dir is not None:
-            temp_dir.cleanup()
+        if junction is not None:
+            try:
+                os.rmdir(junction)  # removes the junction only, never the folder it points to
+            except OSError:
+                pass
+        for td in (stage_dir, temp_dir):
+            if td is not None:
+                td.cleanup()
 
 
 def lint_rtl_verilator(

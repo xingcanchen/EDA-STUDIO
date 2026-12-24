@@ -11,7 +11,7 @@ TRANSLATIONS: Dict[str, Dict[str, str]] = {
         # Brand & Application
         "app.title": "EDA STUDIO",
         "app.subtitle": "From RTL to Physical Intelligence",
-        "app.version": "v1.0.0",
+        "app.version": "v1.0.1",
         "app.ready": "Ready",
         "app.loading": "Loading…",
         "app.window_title": "EDA STUDIO — From RTL to Physical Intelligence",
@@ -302,7 +302,7 @@ TRANSLATIONS: Dict[str, Dict[str, str]] = {
         # Brand & Application
         "app.title": "EDA STUDIO",
         "app.subtitle": "从 RTL 到物理智能",
-        "app.version": "v1.0.0",
+        "app.version": "v1.0.1",
         "app.ready": "就绪",
         "app.loading": "加载中…",
         "app.window_title": "EDA STUDIO — 从 RTL 到物理智能",

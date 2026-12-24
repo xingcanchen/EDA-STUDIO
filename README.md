@@ -10,7 +10,7 @@ A research-grade, open-architecture **digital IC physical design & algorithm ben
 
 ---
 
-> **Quick Links:** [📥 Download Release `v1.0.0` (Windows x64)](https://github.com/xingcanchen/EDA-STUDIO/releases/tag/v1.0.0) · [📖 Complete User Manual (`INSTRUCTION.md`)](INSTRUCTION.md) · [中文说明 (`README_ZH.md`)](README_ZH.md) · [Technical Report](TECHNICAL_REPORT.md) · [Benchmarks](BENCHMARKS.md)
+> **Quick Links:** [📥 Download Release `v1.0.1` (Windows x64)](https://github.com/xingcanchen/EDA-STUDIO/releases/tag/v1.0.1) · [📖 Complete User Manual (`INSTRUCTION.md`)](INSTRUCTION.md) · [中文说明 (`README_ZH.md`)](README_ZH.md) · [Technical Report](TECHNICAL_REPORT.md) · [Benchmarks](BENCHMARKS.md)
 
 <p align="center">
   <img src="outputs/screenshots/ui_v2_cadence_dark_layout.png" alt="EDA STUDIO — Cadence Dark Theme" width="49%" />
@@ -52,20 +52,20 @@ A research-grade, open-architecture **digital IC physical design & algorithm ben
 
 ```powershell
 # Launch Desktop IDE (toggle Cadence Dark / Quartus Light & EN / 中文 in toolbar)
-start.cmd
+.\start.cmd
 
 # Headless CLI — probe external tools
-eda_cli.cmd tools
+.\eda_cli.cmd tools
 
 # Headless CLI — full 14-stage Yosys+Nangate45 flow
-eda_cli.cmd flow --mode reference_yosys --rtl examples\rtl\small_cpu.v --top small_cpu --work-dir outputs\run_cpu
+.\eda_cli.cmd flow --mode reference_yosys --rtl examples\rtl\small_cpu.v --top small_cpu --liberty pdks\nangate45\lib\NangateOpenCellLibrary_typical.lib --work-dir outputs\run_cpu
 
 # Rebuild C++20 engine & run unit tests
 powershell -NoProfile -ExecutionPolicy Bypass -File build.ps1 -RunTests
 ```
 
-### Release Package (`v1.0.0`)
-Download **`EDA_Studio_v1.0.0_win64.zip`** and standalone **`INSTRUCTION.md`** from the [GitHub Releases](https://github.com/xingcanchen/EDA-STUDIO/releases/tag/v1.0.0) page.
+### Release Package (`v1.0.1`)
+Download **`EDA_Studio_v1.0.1_win64.zip`** from the [GitHub Releases](https://github.com/xingcanchen/EDA-STUDIO/releases/tag/v1.0.1) page, unzip it, and double-click `start.cmd`. Python and Yosys are included; nothing else to install.
 
 ## Documentation Index
 

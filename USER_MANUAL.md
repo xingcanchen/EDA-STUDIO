@@ -5,17 +5,17 @@
 ### GUI (Desktop IDE)
 Double-click or run:
 ```powershell
-C:\GPT_6,3\13_EDA_Studio\start.cmd
+.\start.cmd
 ```
 Or pass headless options via CLI:
 ```powershell
-C:\GPT_6,3\13_EDA_Studio\eda_cli.cmd tools
-C:\GPT_6,3\13_EDA_Studio\eda_cli.cmd flow --mode reference_yosys --rtl examples\rtl\small_cpu.v --top small_cpu --out outputs\my_cpu
+.\eda_cli.cmd tools
+.\eda_cli.cmd flow --mode reference_yosys --rtl examples\rtl\small_cpu.v --top small_cpu --liberty pdks\nangate45\lib\NangateOpenCellLibrary_typical.lib --work-dir outputs\my_cpu
 ```
 
 ### Rebuilding C++20 Engine
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File C:\GPT_6,3\13_EDA_Studio\build.ps1 -RunTests
+powershell -NoProfile -ExecutionPolicy Bypass -File build.ps1 -RunTests
 ```
 > Note: `build.ps1` automatically routes around comma-containing Windows paths using a junction at `D:\eda\eda_studio_src` and builds in `D:\eda\eda_studio_build`.
 
@@ -47,11 +47,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File C:\GPT_6,3\13_EDA_Studio\bui
 | Command | Purpose |
 |---|---|
 | `eda_cli.cmd tools [--json]` | Probe external tools (`yosys`, `yosys-abc`, `iverilog`, `verilator`, `openroad`, `opensta`, `klayout`) |
-| `eda_cli.cmd synth --rtl ... --top ... --out ...` | Run `[EXTERNAL: Yosys/ABC]` RTL → Nangate45 synthesis |
-| `eda_cli.cmd flow --mode autonomous|reference_yosys --rtl ... --top ... --out ...` | Run full 14-stage flow + checkpoints + HTML report |
-| `eda_cli.cmd bench --cells 1000 --out ...` | Generate synthetic benchmark and run core metrics |
+| `eda_cli.cmd synth --rtl ... --top ... --nangate45 --out-dir ...` | Run `[EXTERNAL: Yosys/ABC]` RTL → Nangate45 synthesis |
+| `eda_cli.cmd flow --mode autonomous|reference_yosys --rtl ... --top ... --liberty ... --work-dir ...` | Run full 14-stage flow + checkpoints + HTML report |
+| `eda_cli.cmd bench --sizes 1000 --out-dir ...` | Generate synthetic benchmark and run core metrics |
 | `eda_cli.cmd verify --design ...` | Run independent Python validators (HPWL, legality, connectivity) |
-| `eda_cli.cmd export --design ... --format gds|svg|def|csv|bookshelf|verilog` | Export physical/netlist outputs |
+| `eda_cli.cmd export --design ... --formats def,verilog,sdc,svg,gds,csv,html` | Export physical/netlist outputs |
 | `eda_cli.cmd gui` | Launch desktop IDE |
 
 ---

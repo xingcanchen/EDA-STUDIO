@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 VERSION = __version__
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]

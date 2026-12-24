@@ -16,6 +16,10 @@ outputs/flagship_picorv32/picorv32_placed.json
 outputs/flagship_picorv32/picorv32.json
 outputs/benchmarks/exp_placement_pareto/
 
+# Bundled runtime for the release package (distributed via GitHub Releases)
+/runtime/
+/tools/
+
 # OS / Editor
 .DS_Store
 Thumbs.db

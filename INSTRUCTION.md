@@ -1,6 +1,6 @@
 # EDA STUDIO 使用说明书（Instruction Manual）
 
-> **版本**：v1.0.0 · **平台**：Windows 11 (x64) · **目录**：`C:\GPT_6,3\13_EDA_Studio`  
+> **版本**：v1.0.1 · **平台**：Windows 11 (x64)  
 > **界面风格**：深色主题借鉴 **Cadence Virtuoso / Innovus**（枪灰工作站配色 + 经典金属层色板），浅色主题借鉴 **Intel Quartus Prime**（经典工业蓝 `#0068B5` 高对比度日间界面）。  
 > **重要声明**：随附的 `Nangate45` 标准单元库（Apache-2.0）仅用于研究与教学，**不可用于真实流片**；教学级 DRC（`is_signoff=false`）**不是晶圆厂签核级 DRC**。
 
@@ -32,7 +32,7 @@
 ### 启动桌面图形界面（GUI）
 直接双击或运行：
 ```powershell
-C:\GPT_6,3\13_EDA_Studio\start.cmd
+.\start.cmd
 ```
 - 冷启动时 Python 会加载 `PySide6`、`PyOpenGL`、`Matplotlib` 与 `_edastudio_core`（24 线程 OpenMP），约 **8–11 秒**后主窗口自动显示。
 - 启动后会自动加载内置示例 `edastudio_demo_soc`（含标准单元 + 2 个 SRAM 宏），此时点击左上角 **`▶ Start Full Flow`（`▶ 运行全流程`）** 即可在一秒内跑完 14 阶段物理实现流程。
@@ -187,26 +187,26 @@ C:\GPT_6,3\13_EDA_Studio\start.cmd
 
 ```powershell
 # 1. 探测 C++20 核心与外部开源工具版本
-C:\GPT_6,3\13_EDA_Studio\eda_cli.cmd tools
-C:\GPT_6,3\13_EDA_Studio\eda_cli.cmd tools --json
+.\eda_cli.cmd tools
+.\eda_cli.cmd tools --json
 
 # 2. 单独调用 [EXTERNAL: Yosys/ABC] 综合 RTL 到 Nangate45
-C:\GPT_6,3\13_EDA_Studio\eda_cli.cmd synth --rtl examples\rtl\alu32.v --top alu32 --work-dir outputs\my_alu_synth
+.\eda_cli.cmd synth --rtl examples\rtl\alu32.v --top alu32 --nangate45 --out-dir outputs\my_alu_synth
 
 # 3. 一键跑完 14 阶段端到端流程（生成 DEF / GDSII / SVG / CSV / HTML 报告 / 全部阶段检查点）
-C:\GPT_6,3\13_EDA_Studio\eda_cli.cmd flow --mode reference_yosys --rtl examples\rtl\small_cpu.v --top small_cpu --work-dir outputs\my_cpu
+.\eda_cli.cmd flow --mode reference_yosys --rtl examples\rtl\small_cpu.v --top small_cpu --liberty pdks\nangate45\lib\NangateOpenCellLibrary_typical.lib --work-dir outputs\my_cpu
 
 # 4. 从指定检查点恢复继续运行
-C:\GPT_6,3\13_EDA_Studio\eda_cli.cmd flow --resume outputs\my_cpu\flow_state.json
+.\eda_cli.cmd flow --resume outputs\my_cpu\flow_state.json
 
 # 5. 生成合成基准（支持 100 / 1000 / 10000 / 100000 / 1000000 单元）
-C:\GPT_6,3\13_EDA_Studio\eda_cli.cmd bench --cells 10000 --work-dir outputs\my_bench
+.\eda_cli.cmd bench --sizes 10000 --out-dir outputs\my_bench
 
 # 6. 使用纯 Python 独立校验器核查网表/HPWL/合法性
-C:\GPT_6,3\13_EDA_Studio\eda_cli.cmd verify --checkpoint outputs\my_cpu\design_stage_12_power_ir.json
+.\eda_cli.cmd verify --design outputs\my_cpu\design_stage_12_power_ir.json
 
 # 7. 查看所有可用参数
-C:\GPT_6,3\13_EDA_Studio\eda_cli.cmd flow --help
+.\eda_cli.cmd flow --help
 ```
 
 ---
@@ -215,14 +215,14 @@ C:\GPT_6,3\13_EDA_Studio\eda_cli.cmd flow --help
 
 ```powershell
 # 增量编译 _edastudio_core 与 test_core.exe，并自动运行 16 组 C++ 单元测试
-powershell -NoProfile -ExecutionPolicy Bypass -File C:\GPT_6,3\13_EDA_Studio\build.ps1 -RunTests
+powershell -NoProfile -ExecutionPolicy Bypass -File build.ps1 -RunTests
 
 # 运行完整 Python 集成 / CLI / GPU / GUI 烟雾测试（13 项）
 $env:QT_QPA_PLATFORM = 'offscreen'
-C:\GPT_6,3\13_EDA_Studio\.venv\Scripts\python.exe -m pytest -v C:\GPT_6,3\13_EDA_Studio\tests\test_edastudio.py
+.venv\Scripts\python.exe -m pytest -v tests\test_edastudio.py
 
 # 重新打包纯净 Windows 发行版 zip
-powershell -NoProfile -ExecutionPolicy Bypass -File C:\GPT_6,3\13_EDA_Studio\scripts\build_release.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\build_release.ps1
 ```
 
 ---
@@ -257,8 +257,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File C:\GPT_6,3\13_EDA_Studio\scr
 
 ## 12. English Quick Reference
 
-- **Launch GUI:** Double-click `C:\GPT_6,3\13_EDA_Studio\start.cmd` (wait ~10 s for cold start). Toggle **`Quartus Light` / `Cadence Dark`** and **`中文` / `EN`** directly in the toolbar.
+- **Launch GUI:** Double-click `start.cmd` (wait ~10 s for cold start). Toggle **`Quartus Light` / `Cadence Dark`** and **`中文` / `EN`** directly in the toolbar.
 - **Run Flagship Demo:** Click **`▶ Start Full Flow`** in the left **`Tasks`** pane (or press `Ctrl+K` → *Run Full 14-Stage Flow*). Click any row in **`Timing (STA)`** to cross-probe Schematic + 2D Layout + 3D Stack.
-- **Headless CLI:** `eda_cli.cmd tools`, `eda_cli.cmd synth`, `eda_cli.cmd flow --mode reference_yosys --rtl examples\rtl\small_cpu.v --top small_cpu --work-dir outputs\my_cpu`, `eda_cli.cmd verify`.
+- **Headless CLI:** `eda_cli.cmd tools`, `eda_cli.cmd synth`, `eda_cli.cmd flow --mode reference_yosys --rtl examples\rtl\small_cpu.v --top small_cpu --liberty pdks\nangate45\lib\NangateOpenCellLibrary_typical.lib --work-dir outputs\my_cpu`, `eda_cli.cmd verify`.
 - **Rebuild & Test:** `powershell -NoProfile -ExecutionPolicy Bypass -File build.ps1 -RunTests` then `pytest -v tests\test_edastudio.py` (`QT_QPA_PLATFORM=offscreen`).
 - **Disclaimer:** Bundled `Nangate45` is strictly non-manufacturable (Apache-2.0); Educational DRC (`is_signoff=false`) is NOT foundry sign-off; external tools (`Yosys`/`ABC`/`iverilog`/`Verilator`) are clearly labeled `[EXT]`.
